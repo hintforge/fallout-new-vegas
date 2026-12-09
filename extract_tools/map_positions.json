@@ -1,0 +1,300 @@
+{
+ "frame": "picture pixels, 1024 x 1024, origin top-left; x = lng, y = 1024 - lat of the srt4rulez markers",
+ "positions": {
+  "globe:sg-1": {
+   "x": 365.5,
+   "y": 552,
+   "approx": false
+  },
+  "globe:sg-2": {
+   "x": 820,
+   "y": 505,
+   "approx": false
+  },
+  "globe:sg-3": {
+   "x": 540.25,
+   "y": 219.25,
+   "approx": false
+  },
+  "globe:sg-4": {
+   "x": 223.12,
+   "y": 274.31,
+   "approx": false
+  },
+  "globe:sg-5": {
+   "x": 662.75,
+   "y": 107.38,
+   "approx": false
+  },
+  "globe:sg-6": {
+   "x": 509.25,
+   "y": 270.5,
+   "approx": false
+  },
+  "globe:sg-7": {
+   "x": 498.62,
+   "y": 307.5,
+   "approx": false
+  },
+  "book:sb-barter-1": {
+   "x": 533,
+   "y": 411.5,
+   "approx": false
+  },
+  "book:sb-barter-2": {
+   "x": 748.5,
+   "y": 337.75,
+   "approx": false
+  },
+  "book:sb-barter-3": {
+   "x": 386.25,
+   "y": 760,
+   "approx": false
+  },
+  "book:sb-barter-4": {
+   "x": 371.25,
+   "y": 235,
+   "approx": false
+  },
+  "book:sb-energy-2": {
+   "x": 547.75,
+   "y": 971.75,
+   "approx": false
+  },
+  "book:sb-energy-3": {
+   "x": 575.75,
+   "y": 453,
+   "approx": false
+  },
+  "book:sb-energy-4": {
+   "x": 579.5,
+   "y": 448.94,
+   "approx": false
+  },
+  "book:sb-explosives-4": {
+   "x": 478,
+   "y": 556.5,
+   "approx": false
+  },
+  "book:sb-guns-2": {
+   "x": 361.5,
+   "y": 826.25,
+   "approx": false
+  },
+  "book:sb-lockpick-1": {
+   "x": 800,
+   "y": 340.25,
+   "approx": false
+  },
+  "book:sb-lockpick-2": {
+   "x": 447.5,
+   "y": 791,
+   "approx": false
+  },
+  "book:sb-lockpick-3": {
+   "x": 296.75,
+   "y": 229.5,
+   "approx": false
+  },
+  "book:sb-lockpick-4": {
+   "x": 553.5,
+   "y": 868.25,
+   "approx": false
+  },
+  "book:sb-medicine-3": {
+   "x": 283.75,
+   "y": 791.75,
+   "approx": false
+  },
+  "book:sb-melee-3": {
+   "x": 499.5,
+   "y": 840.75,
+   "approx": false
+  },
+  "book:sb-repair-2": {
+   "x": 471,
+   "y": 565,
+   "approx": false
+  },
+  "book:sb-repair-3": {
+   "x": 710.75,
+   "y": 648.75,
+   "approx": false
+  },
+  "book:sb-science-1": {
+   "x": 403.5,
+   "y": 292.5,
+   "approx": false
+  },
+  "book:sb-science-5": {
+   "x": 572.06,
+   "y": 447.38,
+   "approx": false
+  },
+  "book:sb-sneak-1": {
+   "x": 658.88,
+   "y": 899.62,
+   "approx": false
+  },
+  "book:sb-sneak-2": {
+   "x": 344.75,
+   "y": 595.75,
+   "approx": false
+  },
+  "book:sb-speech-1": {
+   "x": 375,
+   "y": 126.25,
+   "approx": false
+  },
+  "book:sb-speech-2": {
+   "x": 540.38,
+   "y": 221.88,
+   "approx": false
+  },
+  "book:sb-speech-3": {
+   "x": 749,
+   "y": 782,
+   "approx": false
+  },
+  "book:sb-survival-1": {
+   "x": 339.5,
+   "y": 686,
+   "approx": false
+  },
+  "book:sb-survival-2": {
+   "x": 596.5,
+   "y": 929.75,
+   "approx": false
+  },
+  "book:sb-survival-3": {
+   "x": 305.12,
+   "y": 858.88,
+   "approx": false
+  },
+  "book:sb-survival-4": {
+   "x": 763.5,
+   "y": 406.25,
+   "approx": false
+  },
+  "book:sb-unarmed-1": {
+   "x": 740.75,
+   "y": 375.75,
+   "approx": false
+  },
+  "book:sb-unarmed-2": {
+   "x": 342.25,
+   "y": 868.25,
+   "approx": false
+  },
+  "book:sb-energy-1": {
+   "x": 517.5,
+   "y": 599,
+   "approx": false
+  },
+  "book:sb-explosives-1": {
+   "x": 302,
+   "y": 918.5,
+   "approx": false
+  },
+  "book:sb-explosives-2": {
+   "x": 668.94,
+   "y": 127.19,
+   "approx": false
+  },
+  "book:sb-explosives-3": {
+   "x": 346.25,
+   "y": 291.5,
+   "approx": false
+  },
+  "book:sb-guns-1": {
+   "x": 498,
+   "y": 270,
+   "approx": false
+  },
+  "book:sb-guns-3": {
+   "x": 663.25,
+   "y": 252,
+   "approx": false
+  },
+  "book:sb-guns-4": {
+   "x": 637.25,
+   "y": 320.25,
+   "approx": false
+  },
+  "book:sb-medicine-1": {
+   "x": 339,
+   "y": 197,
+   "approx": false
+  },
+  "book:sb-medicine-2": {
+   "x": 646.75,
+   "y": 608.25,
+   "approx": false
+  },
+  "book:sb-medicine-4": {
+   "x": 641.5,
+   "y": 691.75,
+   "approx": false
+  },
+  "book:sb-melee-1": {
+   "x": 629,
+   "y": 338.25,
+   "approx": false
+  },
+  "book:sb-melee-2": {
+   "x": 769.5,
+   "y": 884,
+   "approx": false
+  },
+  "book:sb-melee-4": {
+   "x": 219.25,
+   "y": 273.5,
+   "approx": false
+  },
+  "book:sb-repair-1": {
+   "x": 658.25,
+   "y": 117,
+   "approx": false
+  },
+  "book:sb-science-2": {
+   "x": 766.25,
+   "y": 620.75,
+   "approx": false
+  },
+  "book:sb-science-3": {
+   "x": 638.5,
+   "y": 613.5,
+   "approx": false
+  },
+  "book:sb-science-4": {
+   "x": 463.5,
+   "y": 889.5,
+   "approx": false
+  },
+  "book:sb-sneak-3": {
+   "x": 538.25,
+   "y": 309.5,
+   "approx": false
+  },
+  "book:sb-sneak-4": {
+   "x": 452.5,
+   "y": 375.06,
+   "approx": false
+  },
+  "book:sb-speech-4": {
+   "x": 463,
+   "y": 673,
+   "approx": false
+  },
+  "book:sb-unarmed-3": {
+   "x": 507.5,
+   "y": 258,
+   "approx": false
+  },
+  "book:sb-unarmed-4": {
+   "x": 663.38,
+   "y": 505.5,
+   "approx": false
+  }
+ }
+}

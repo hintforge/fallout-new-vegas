@@ -1,0 +1,69 @@
+# Hintforge corpus .gitignore -- DENY-BY-DEFAULT.
+# Nothing ships unless whitelisted below. User state/setup and dev scaffolding
+# are excluded by NOT being listed.
+*
+!.gitignore
+!*/
+
+# --- Fixed spine (universal core per docs/corpus-format.md) ---
+# NOTE: CHECKPOINT.md is universal core too, but is DELIBERATELY excluded here --
+# it is per-user playthrough state (player name, dials, position). Do not add it.
+!architecture_manifest.md
+!items/**
+!sections/**
+!_overflow/**
+!achievements.md
+!controls.md
+!dependencies.md
+!limitations.md
+!mechanics.md
+!persona.md
+!settings.md
+!warning_tiers.md
+!CLAUDE.md
+!AGENTS.md
+!DISCLAIMER.md
+
+# --- Release presentation (README + status card) ---
+!README.md
+!assets/**
+
+# --- Interactive tools: the map page, the character planner and the scripts that rebuild them ---
+# The map's base picture is the game's own artwork (licence unclear): never committed, fetched by
+# extract_tools/fetch_fnv_map_image.py. The marker file the map data was built from is not shipped either.
+# item_status.json (the player's marks) never ships.
+!artifacts/full_map.html
+!artifacts/character_planner.html
+!artifacts/artifacts.json
+!extract_tools/build_character_planner.py
+!extract_tools/character_planner_template.html
+!extract_tools/test_character_planner.py
+!extract_tools/corpus_blocks.py
+!extract_tools/build_fnv_map_data.py
+!extract_tools/fetch_fnv_map_image.py
+!extract_tools/collectible_map.json
+!extract_tools/collectible_catalog.json
+!extract_tools/map_positions.json
+!extract_tools/THIRD_PARTY_NOTICES.md
+
+# --- Save reader (candidate fields only) and its test fixture ---
+!save_watcher.py
+!save_schema.md
+!extract_tools/build_fos_fixture.py
+!extract_tools/test_save_watcher.py
+
+# --- Declared vector-extensions ---
+!endings/**
+!factions/**
+!nav/**
+!npcs/**
+!optional_zones/**
+!paths/**
+!puzzles/**
+!reputation/**
+
+# --- Never ship, even if a whitelist above widens ---
+artifacts/shots/
+extract_tools/raw/
+save_state/
+__pycache__/

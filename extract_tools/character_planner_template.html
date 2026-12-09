@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character planner</title>
+<style>
+:root{
+  --bg:#12150f; --panel:#1a1f16; --panel2:#222919; --line:#3b4530; --line2:#586646;
+  --ink:#e8ead8; --muted:#aab295; --amber:#e8b83e; --green:#9bd36f; --red:#f08a73; --blue:#7fc0e8;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; --mono:ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px 56px}
+header.top{padding:24px 0 10px}
+header.top h1{font:700 clamp(26px,4vw,38px)/1.1 var(--sans);margin:0 0 6px;color:var(--amber);letter-spacing:.01em}
+header.top p{margin:0;color:var(--muted);max-width:760px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.card>h2{margin:0 0 4px;font:700 20px var(--sans);color:var(--amber)}
+.card>h2 .n{display:inline-block;min-width:26px;text-align:center;background:var(--amber);color:#1a1405;border-radius:6px;font-size:14px;padding:0 6px;margin-right:8px}
+.hint{color:var(--muted);font-size:14px;margin:2px 0 10px;max-width:820px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+button,select,input{font:inherit;color:var(--ink)}
+button{background:var(--panel2);border:1px solid var(--line2);border-radius:7px;padding:5px 12px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--amber)}
+button:disabled{opacity:.4;cursor:default}
+button.on{background:var(--amber);color:#1a1405;border-color:var(--amber);font-weight:600}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+select,input[type=number],input[type=text],textarea{background:#0e110b;border:1px solid var(--line2);border-radius:6px;padding:4px 6px}
+textarea{width:100%;min-height:110px;font:13px var(--mono);color:var(--ink)}
+.chk{display:inline-flex;gap:8px;align-items:center;cursor:pointer}
+.chk input{width:18px;height:18px;accent-color:var(--amber)}
+.sub{font-size:13px;color:var(--muted)}
+.grid{width:100%;border-collapse:collapse}
+.grid th,.grid td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.grid th{font:600 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.scroll{overflow-x:auto}
+.stat-row td:first-child{font-weight:600;white-space:nowrap}
+.step{display:inline-flex;align-items:center;gap:6px}
+.step button{width:32px;height:32px;padding:0;font-size:18px;line-height:1}
+.step .v{min-width:28px;text-align:center;font:700 20px var(--sans)}
+.rank{color:var(--amber);font-size:14px}
+.eff{font-size:14px;color:var(--ink)}
+.eff b{color:var(--muted);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.cardbtn{text-align:left;background:var(--panel2);border:1px solid var(--line2);border-radius:8px;padding:8px 10px;min-width:210px;max-width:300px;flex:1 1 220px}
+.cardbtn.on{background:#3a3414;color:var(--ink);border-color:var(--amber);font-weight:400}
+.cardbtn .t{font-weight:700}
+.cardbtn .b{font-size:13px;color:var(--green)}
+.cardbtn .d{font-size:13px;color:var(--red)}
+.tagbtn{min-width:120px}
+.bad{color:var(--red)} .good{color:var(--green)} .warn{color:var(--amber)} .mut{color:var(--muted)}
+.notes{margin:8px 0 0;padding:0 0 0 20px;font-size:14px}
+.notes li{margin:3px 0}
+.ptr{font:12px var(--mono);color:var(--muted)}
+.check{border-left:4px solid var(--amber);padding:6px 12px;background:#1f2314;border-radius:0 8px 8px 0;font-size:15px}
+.check.okay{border-color:var(--green)}
+.check ul{margin:4px 0 0;padding-left:20px}
+.plan th.sk,.plan td.sk{text-align:center;padding:4px 3px;min-width:56px}
+.plan th.sk{font-size:11px;letter-spacing:0;text-transform:none}
+.plan td.sk input{width:50px;text-align:center;padding:3px 2px}
+.plan td.sk .v{display:block;font-size:12px;color:var(--muted)}
+.plan td.sk .v.hi{color:var(--green)} .plan td.sk .v.over{color:var(--red)}
+.plan td.lvl{font:700 18px var(--sans);text-align:center;min-width:42px}
+.plan td.pts{min-width:98px;font-size:14px;white-space:nowrap}
+.plan td.perk{min-width:250px}
+.plan td.perk select{width:100%;max-width:300px}
+.plan tr.nopick td.perk{color:var(--muted);font-size:13px}
+.plan .why{font-size:12.5px;margin-top:3px}
+.plan .tagged{color:var(--amber)}
+.finder{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:8px}
+.prow{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px}
+.prow .n{font-weight:700;font-size:15px}
+.prow .l{color:var(--muted)}
+.prow.no{opacity:.92;border-style:dashed}
+.chip{display:inline-block;font-size:11.5px;border:1px solid var(--line2);border-radius:999px;padding:0 8px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.chip.dis{color:var(--amber);border-color:var(--amber)}
+.chip.addon{color:#1a1405;background:var(--blue);border-color:var(--blue)}
+details>summary{cursor:pointer;color:var(--amber);font-weight:600;padding:4px 0}
+.foot{margin-top:26px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:12px}
+.emptyline{border:1px dashed var(--line2);border-radius:8px;padding:10px 12px;color:var(--muted)}
+#errs{display:none}
+@media (max-width:700px){.cardbtn{max-width:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <h1>Character planner</h1>
+  <p>Plan a Fallout: New Vegas character from the guide's own tables: SPECIAL, tag skills, traits, skill points for every level and the perk you take at each even level. Every number comes from a row in the guide; the grey file:line under it says which. Gear planning is not covered.</p>
+</header>
+<div id="bar" class="card"></div>
+<div id="check"></div>
+<section class="card" id="sec-special"></section>
+<section class="card" id="sec-skills"></section>
+<section class="card" id="sec-plan"></section>
+<section class="card" id="sec-finder"></section>
+<section class="card" id="sec-implants"></section>
+<section class="card" id="sec-earned"></section>
+<section class="card" id="sec-notes"></section>
+<div class="foot" id="foot"></div>
+</div>
+<div id="errs"></div>
+<script>
+window.addEventListener('error',function(e){var d=document.getElementById('errs');d.textContent+=(e.message||'error')+' @'+(e.lineno||'')+'; ';document.title='PAGE ERROR: '+(e.message||'');});
+</script>
+<script>
+const DATA=/*DATA*/null;
+</script>
+<script>
+(function(){
+'use strict';
+const D=DATA, R=D.rules;
+const STATS=D.special.stats, STC=STATS.map(s=>s.code);
+const SK=D.skills, SKN=SK.map(s=>s.name);
+const STORY_DLC=['dead-money','honest-hearts','old-world-blues','lonesome-road'];
+const DLC_ORDER=STORY_DLC.concat(['gun-runners-arsenal']);
+const LATE_RE=new RegExp(D.lateNames,'i');
+const SKILL_MAX=100, STAT_MAX=R.special.hi, STORE='fnv-character-planner-v1';
+const PK={}, TR={};
+D.perks.forEach(p=>{PK[p.name]=p;});
+D.traits.forEach(t=>{TR[t.name]=t;});
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const fmt=n=>{n=Math.round(n*100)/100;return String(n);};
+const statName=c=>STATS.find(s=>s.code===c).name;
+
+function freshState(){
+  const sp={};STC.forEach(c=>{sp[c]=R.special.each;});
+  return {v:1,special:sp,tags:[],traits:[],addons:{},late:false,through:10,picks:{},alloc:{},implants:{},open:{addons:false,io:''},finderLevel:2,finderText:'',spendSkill:SKN[0],ioText:''};
+}
+const S=freshState();
+function setState(o){Object.keys(S).forEach(k=>delete S[k]);Object.assign(S,freshState(),o);}
+window.S=S;
+
+/* ---------- gating ---------- */
+function addonOn(k){return !!S.addons[k];}
+function rowText(r){return [r.name,r.effect,r.how,r.at,r.who,r.companion,r.benefit,r.drawback].filter(Boolean).join(' ');}
+function lateBlocked(r){return r.rank>D.defaultShowRank||LATE_RE.test(rowText(r));}
+function vis(r){
+  if(r.dlc&&!addonOn(r.dlc))return false;
+  if(!S.late&&lateBlocked(r))return false;
+  return true;
+}
+function hiddenCount(){
+  let n=0;
+  const all=[].concat(D.perks,D.traits,D.earned.companion,D.earned.challenge,D.earned.implants,D.earned.addon_companion,D.earned.addon_special,D.earned.addon_implants);
+  all.forEach(r=>{if(r.dlc&&!addonOn(r.dlc))return;if(lateBlocked(r))n++;});
+  return n;
+}
+
+/* ---------- derived plan ---------- */
+let CAP=R.cap.base,CAPI={cap:CAP,raw:CAP,lock:null},LV=[];
+function activeTraits(){return S.traits.map(n=>TR[n]).filter(t=>t&&vis(t));}
+function capInfo(){
+  let n=0;STORY_DLC.forEach(k=>{if(S.addons[k])n++;});
+  const raw=R.cap.base+R.cap.step*n;let lock=null;
+  activeTraits().forEach(t=>{if(t.capLock!=null)lock=t.capLock;});
+  return {cap:lock!=null?Math.min(raw,lock):raw,raw:raw,lock:lock};
+}
+function implantLevel(c){const v=S.implants[c];return(v===undefined||v===null||v==='')?null:+v;}
+function statsAt(L){
+  const o={};STC.forEach(c=>{o[c]=S.special[c];});
+  activeTraits().forEach(t=>{if(t.stat)for(const k in t.stat)o[k]+=t.stat[k];});
+  for(const lv in S.picks){
+    if(+lv<L){const p=S.picks[lv],P=PK[p.perk];if(P&&P.chooseStat&&p.choice&&STC.includes(p.choice)&&vis(P))o[p.choice]+=1;}
+  }
+  STC.forEach(c=>{const b=implantLevel(c);if(b!==null&&b<=L)o[c]+=1;});
+  STC.forEach(c=>{o[c]=clamp(o[c],R.special.lo,STAT_MAX);});
+  return o;
+}
+function tagsAt(L){
+  const t=S.tags.slice();
+  for(const lv in S.picks){
+    if(+lv<L){const p=S.picks[lv],P=PK[p.perk];if(P&&P.chooseTag&&p.choice&&SKN.includes(p.choice)&&vis(P)&&!t.includes(p.choice))t.push(p.choice);}
+  }
+  return t;
+}
+function takenCount(name,L){
+  let n=0;for(const lv in S.picks){if(+lv<L&&S.picks[lv].perk===name&&vis(PK[name]||{}))n++;}return n;
+}
+function pointsAt(L,st){
+  const ed=PK.Educated?PK.Educated.extraSkillPts:0;
+  const odd=(st.IN%2===1&&L%2===0)?1:0;
+  return R.skillpts.base+Math.floor(st.IN/R.skillpts.div)+odd+ed*takenCount('Educated',L);
+}
+function traitSkill(n){
+  let v=0;activeTraits().forEach(t=>{if(t.skills&&t.skills[n])v+=t.skills[n];if(t.skillsAll)v+=t.skillsAll;});return v;
+}
+function skillBase(sk,st){return R.skillstart.const+R.skillstart.mul*st[sk.stat]+Math.ceil(st.LK/R.skillstart.luck_div);}
+function computePlan(){
+  CAPI=capInfo();CAP=CAPI.cap;
+  S.through=clamp(Math.floor(+S.through||2),2,CAP);
+  LV=[];let bank=0;const cum={};SKN.forEach(n=>{cum[n]=0;});
+  for(let L=1;L<=S.through;L++){
+    const st=statsAt(L),tags=tagsAt(L);
+    let pts=0,spent=0;
+    if(L>=2){
+      pts=pointsAt(L,st);bank+=pts;
+      const a=S.alloc[L]||{};
+      SKN.forEach(n=>{const v=Math.max(0,Math.floor(+a[n]||0));cum[n]+=v;spent+=v;});
+      bank-=spent;
+    }
+    const skills={},raw={};
+    SK.forEach(sk=>{
+      const v=skillBase(sk,st)+(tags.includes(sk.name)?R.special.tag_bonus:0)+traitSkill(sk.name)+cum[sk.name];
+      raw[sk.name]=v;skills[sk.name]=clamp(v,0,SKILL_MAX);
+    });
+    LV[L]={L:L,stats:st,tags:tags,pts:pts,spent:spent,bank:bank,skills:skills,raw:raw};
+  }
+}
+
+/* ---------- requirements ---------- */
+function atomVal(a,ctx,L){
+  if(a.k==='stat'||a.k==='statlt')return ctx.stats[a.s];
+  if(a.k==='skill')return ctx.skills[a.s];
+  return takenCount(a.s,L);
+}
+function atomOk(a,ctx,L){
+  const v=atomVal(a,ctx,L);
+  if(a.k==='stat'||a.k==='skill')return v>=a.n;
+  if(a.k==='statlt')return v<a.n;
+  return v>0;
+}
+function atomText(a,ctx,L){
+  const v=atomVal(a,ctx,L);
+  if(a.k==='stat')return a.s+' '+a.n+' (plan has '+v+')';
+  if(a.k==='statlt')return a.s+' below '+a.n+' (plan has '+v+')';
+  if(a.k==='skill')return a.s+' '+a.n+' (plan has '+v+')';
+  return 'the perk '+a.s+' taken at an earlier level';
+}
+function reqEval(req,ctx,L){
+  if(req.none_stated)return {ok:true,flag:'The guide states no requirement for this perk.'};
+  if(req.asis)return {ok:true,flag:'Requirement as written: '+req.asis+' (the planner does not check it).'};
+  if(req.alts){
+    const rs=req.alts.map(a=>reqEval(a,ctx,L));
+    if(rs.some(r=>r.ok))return {ok:true,flag:'The two sources disagree on the requirement; this meets at least one.'};
+    return {ok:false,reasons:rs.map((r,i)=>'source '+(i+1)+' needs '+r.reasons.map(x=>x.replace(/^needs /,'')).join('; '))};
+  }
+  const bad=[];
+  req.clauses.forEach(cl=>{if(!cl.some(a=>atomOk(a,ctx,L)))bad.push('needs '+cl.map(a=>atomText(a,ctx,L)).join(' or '));});
+  return bad.length?{ok:false,reasons:bad}:{ok:true};
+}
+function avail(p,L){
+  const ctx=LV[L],why=[];let flag='';
+  if(p.lvl>CAP)why.push('needs level '+p.lvl+', above the current level cap of '+CAP);
+  else if(p.lvl>L)why.push('needs level '+p.lvl+' (this pick is at level '+L+')');
+  const n=takenCount(p.name,L);
+  if(n>=p.ranks)why.push(p.ranks>1?'all '+p.ranks+' ranks already taken':'already taken at an earlier level');
+  const r=reqEval(p.req,ctx,L);
+  if(!r.ok)r.reasons.forEach(x=>why.push(x));else if(r.flag)flag=r.flag;
+  return {ok:why.length===0,why:why,flag:flag,have:n};
+}
+function pickLevels(){const a=[];for(let L=R.perk.first;L<=S.through;L+=R.perk.every)a.push(L);return a;}
+
+/* ---------- persistence ---------- */
+function persist(){try{localStorage.setItem(STORE,JSON.stringify(S));}catch(e){}}
+function restore(){
+  try{const t=localStorage.getItem(STORE);if(t){const o=JSON.parse(t);if(o&&o.v===1)setState(o);}}catch(e){}
+}
+function exportText(){return JSON.stringify(S);}
+function importText(t){
+  let o;try{o=JSON.parse(t);}catch(e){return 'That text is not valid JSON.';}
+  if(!o||typeof o!=='object'||o.v!==1||!o.special)return 'That does not look like a plan saved by this page.';
+  const sp={};
+  for(const c of STC){const v=+o.special[c];if(!(v>=R.special.lo&&v<=R.special.hi))return 'SPECIAL value for '+c+' is out of range.';sp[c]=v;}
+  o.special=sp;setState(o);return '';
+}
+
+/* ---------- rendering ---------- */
+function renderBar(){
+  const nh=hiddenCount();
+  const ad=S.open.addons;
+  let h='<div class="bar">';
+  h+='<button data-act="addon-panel" aria-expanded="'+ad+'">'+(ad?'Hide add-ons':'Add-ons...')+'</button>';
+  h+='<label class="chk"><input type="checkbox" data-chg="late"'+(S.late?' checked':'')+'> Show late-game perks</label>';
+  h+='<span class="sub">'+(S.late?'Late-game and story rows are showing.':(nh?nh+' late-game or story rows are hidden.':'Nothing is hidden.'))+'</span>';
+  h+='<span style="flex:1"></span>';
+  h+='<span class="sub" id="savednote">Saved in this browser as you go.</span>';
+  h+='<button data-act="export">Export plan</button><button data-act="import-open">Import plan</button><button data-act="reset">Start over</button>';
+  h+='</div>';
+  if(ad){
+    h+='<div style="margin-top:12px"><div class="hint">Turn on the add-ons you have. Each story add-on raises the level cap by '+R.cap.step+' and adds its own perks and traits. Everything stays off until you switch it on.</div><div class="chips">';
+    DLC_ORDER.forEach(k=>{
+      const cn=R.cap.per_dlc[k];
+      h+='<label class="chk cardbtn'+(S.addons[k]?' on':'')+'"><input type="checkbox" data-chg="addon" data-k="'+k+'"'+(S.addons[k]?' checked':'')+'><span><span class="t">'+esc(D.dlcNames[k])+'</span><br><span class="sub">'+(cn?'raises the level cap by '+R.cap.step:'no level cap change')+'</span></span></label>';
+    });
+    h+='</div><div class="sub" style="margin-top:6px">Level cap now: <b>'+CAP+'</b> '+(CAPI.lock!=null?'(locked by a trait you chose)':'')+' <span class="ptr">'+esc(R.cap.cite)+' '+esc(R.cap.cite_dlc)+'</span></div></div>';
+  }
+  if(S.open.io==='export'){
+    h+='<div style="margin-top:12px"><div class="hint">Copy this text somewhere safe. To restore, paste it into Import plan.</div><textarea id="iotext" readonly>'+esc(exportText())+'</textarea><div style="margin-top:6px"><button data-act="copy">Copy</button> <button data-act="io-close">Close</button></div></div>';
+  }else if(S.open.io==='import'){
+    h+='<div style="margin-top:12px"><div class="hint">Paste a plan you exported earlier, then press Load plan.</div><textarea id="iotext" placeholder="Paste plan text here">'+esc(S.ioText||'')+'</textarea><div style="margin-top:6px"><button data-act="import-do">Load plan</button> <button data-act="io-close">Close</button> <span class="bad" id="ioerr"></span></div></div>';
+  }
+  document.getElementById('bar').innerHTML=h;
+}
+
+function renderCheck(){
+  const items=[];
+  const used=STC.reduce((a,c)=>a+S.special[c],0);
+  if(used<R.special.total)items.push((R.special.total-used)+' SPECIAL point'+(R.special.total-used===1?'':'s')+' left to spend.');
+  if(S.tags.length<R.special.tags)items.push('Pick '+(R.special.tags-S.tags.length)+' more tag skill'+(R.special.tags-S.tags.length===1?'':'s')+'.');
+  activeTraits().forEach(t=>{if(t.needs)for(const k in t.needs)if(S.special[k]<t.needs[k])items.push(t.name+' needs '+k+' '+t.needs[k]+' or more.');});
+  LV.forEach(l=>{if(l&&l.L>=2&&l.bank<0)items.push('Level '+l.L+': '+(-l.bank)+' more skill point'+(l.bank===-1?'':'s')+' spent than you have earned so far.');});
+  SKN.forEach(n=>{const l=LV[S.through];if(l&&l.raw[n]>SKILL_MAX)items.push(n+' passes '+SKILL_MAX+' by level '+S.through+' ('+(l.raw[n]-SKILL_MAX)+' points wasted).');});
+  pickLevels().forEach(L=>{
+    const p=S.picks[L];if(!p||!p.perk)return;const P=PK[p.perk];
+    if(!P||!vis(P)){items.push('Level '+L+': the perk you picked is hidden right now (an add-on is off or late-game rows are hidden).');return;}
+    const a=avail(P,L);if(!a.ok)items.push('Level '+L+': '+P.name+' no longer qualifies ('+a.why.join('; ')+').');
+    if(P.chooseStat&&!p.choice)items.push('Level '+L+': choose which stat '+P.name+' raises.');
+    if(P.chooseTag&&!p.choice)items.push('Level '+L+': choose the extra tag skill for '+P.name+'.');
+  });
+  const il=implantStatus();if(il.over>0)items.push('Implants: '+il.count+' planned but the clinic limit is '+il.limit+'.');
+  const empty=pickLevels().filter(L=>!(S.picks[L]&&S.picks[L].perk)).length;
+  let h;
+  if(items.length){h='<div class="check"><b>Still to do or check</b><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';}
+  else h='<div class="check okay"><b>Plan check:</b> nothing is wrong with the plan so far.'+(empty?' '+empty+' perk pick'+(empty===1?' is':'s are')+' still empty.':'')+'</div>';
+  document.getElementById('check').innerHTML=h;
+}
+
+function derivedFor(L){
+  const st=LV[L].stats,ts=activeTraits(),out=[];
+  D.special.derived.forEach(d=>{
+    let v=d.const+d.mul*st[d.stat]+d.level*L,extra='';
+    if(d.key==='ap'){ts.forEach(t=>{if(t.ap){v+=t.ap;extra+=' (includes +'+t.ap+' from '+t.name+')';}});}
+    if(d.key==='carry weight'){ts.forEach(t=>{if(t.carry){v+=t.carry;extra+=' (includes +'+t.carry+' from '+t.name+')';}});}
+    if(d.key==='crit %'){ts.forEach(t=>{if(t.crit){v+=t.crit;extra+=' (includes +'+t.crit+' from '+t.name+')';}});}
+    if(d.key==='skill pts/level'){v=pointsAt(L,st);extra=' (this level)';}
+    const pct=/ %$/.test(d.label);
+    out.push({label:d.label.replace(/ %$/,'').replace(/^hit points at level 1$/,'hit points'),v:v,pct:pct,extra:extra,stat:d.stat});
+  });
+  return out;
+}
+
+function renderSpecial(){
+  const used=STC.reduce((a,c)=>a+S.special[c],0),left=R.special.total-used;
+  const L=S.through,eff=LV[L].stats;
+  let h='<h2><span class="n">1</span>SPECIAL</h2>';
+  h+='<div class="hint">Each stat runs from '+R.special.lo+' to '+R.special.hi+' and the total is '+R.special.total+' ('+R.special.each+' in each plus '+R.special.free+' to spend). <span class="ptr">'+esc(R.special.cite)+'</span></div>';
+  h+='<div class="bar" style="margin-bottom:8px"><b class="'+(left===0?'good':'warn')+'" id="spleft">'+left+' point'+(left===1?'':'s')+' left</b><span class="sub">of '+R.special.total+'</span></div>';
+  h+='<div class="scroll"><table class="grid"><thead><tr><th>Stat</th><th>Value</th><th>In-game rank</th><th>What this value gives</th><th>With traits, perks and implants at level '+L+'</th></tr></thead><tbody>';
+  STATS.forEach(s=>{
+    const v=S.special[s.code];
+    const ds=D.special.derived.filter(d=>d.stat===s.code);
+    let effs=ds.map(d=>{const val=d.const+d.mul*v+d.level*1,pc=/ %$/.test(d.label);return '<span><b>'+esc(d.label.replace(/ %$/,'').replace(/^hit points at level 1$/,'hit points'))+'</b> '+fmt(val)+(pc?'%':'')+(d.level?' (level 1)':'')+'</span>';}).join(' &middot; ');
+    if(!ds.length)effs='<span class="mut">'+esc(D.special.pe_note)+'</span>';
+    h+='<tr class="stat-row"><td>'+esc(s.name)+' <span class="mut">('+s.code+')</span></td>';
+    h+='<td><span class="step"><button data-act="sp-dec" data-c="'+s.code+'" aria-label="Lower '+esc(s.name)+'"'+(v<=R.special.lo?' disabled':'')+'>&minus;</button><span class="v" id="v-'+s.code+'">'+v+'</span><button data-act="sp-inc" data-c="'+s.code+'" aria-label="Raise '+esc(s.name)+'"'+(v>=R.special.hi||left<=0?' disabled':'')+'>+</button></span></td>';
+    h+='<td class="rank">'+esc(D.special.ranks[s.name][v-1])+'</td><td class="eff">'+effs+'</td>';
+    h+='<td class="eff">'+(eff[s.code]!==v?'<b class="warn">'+eff[s.code]+'</b>':'<span class="mut">same, '+v+'</span>')+'</td></tr>';
+  });
+  h+='</tbody></table></div>';
+  h+='<div class="ptr">formulas: '+esc(D.special.formulas_cite)+' &middot; per-value rows: '+esc(D.special.table_cite)+' (the page uses the printed formulas; the build checks them against every row of that table)</div>';
+  document.getElementById('sec-special').innerHTML=h;
+}
+
+function renderSkills(){
+  const L1=LV[1];
+  let h='<h2><span class="n">2</span>Tag skills and traits</h2>';
+  h+='<div class="hint">Tag '+R.special.tags+' skills (+'+R.special.tag_bonus+' each). A skill starts at '+R.skillstart.const+' + '+R.skillstart.mul+' x its stat + half of Luck, rounded up. <span class="ptr">'+esc(R.skillstart.cite)+'</span></div>';
+  h+='<div class="scroll"><table class="grid"><thead><tr><th>Tag</th><th>Skill</th><th>Stat</th><th>Starts at</th><th>How</th><th>What it governs</th></tr></thead><tbody>';
+  SK.forEach(sk=>{
+    const tg=S.tags.includes(sk.name),st=L1.stats,base=skillBase(sk,st),tm=traitSkill(sk.name);
+    const how=R.skillstart.const+' + '+R.skillstart.mul+'x'+st[sk.stat]+' + '+Math.ceil(st.LK/R.skillstart.luck_div)+(tg?' + '+R.special.tag_bonus+' tag':'')+(tm?' '+(tm>0?'+ ':'- ')+Math.abs(tm)+' traits':'');
+    h+='<tr><td><button class="tagbtn'+(tg?' on':'')+'" data-act="tag" data-s="'+esc(sk.name)+'" aria-pressed="'+tg+'"'+(!tg&&S.tags.length>=R.special.tags?' disabled':'')+'>'+(tg?'Tagged':'Tag')+'</button></td>';
+    h+='<td><b>'+esc(sk.name)+'</b></td><td>'+sk.stat+'</td><td><b>'+L1.skills[sk.name]+'</b></td><td class="sub">'+how+'</td><td class="sub">'+esc(sk.governs)+'</td></tr>';
+  });
+  h+='</tbody></table></div>';
+  h+='<div class="ptr">skills: '+esc(SK[0].cite)+' to '+esc(SK[SK.length-1].cite)+'</div>';
+  h+='<h2 style="margin-top:16px;font-size:17px">Traits (pick 0 to 2)</h2><div class="hint">A trait has a benefit and a drawback. Where the guide gives a number, the planner applies it: stat changes feed the table above, skill changes feed the skill values, and Action Points, carry weight and critical chance show in the derived stats.</div><div class="chips">';
+  D.traits.filter(vis).forEach(t=>{
+    const on=S.traits.includes(t.name),full=S.traits.filter(n=>TR[n]&&vis(TR[n])).length>=2;
+    const cond=t.conditional?'<div class="sub">Depends on place, time or health: shown but not applied.</div>':'';
+    h+='<button class="cardbtn'+(on?' on':'')+'" data-act="trait" data-t="'+esc(t.name)+'" aria-pressed="'+on+'"'+(!on&&full?' disabled':'')+'><span class="t">'+esc(t.name)+'</span><div class="b">+ '+esc(t.benefit)+'</div><div class="d">- '+esc(t.drawback)+'</div>'+cond+'<div class="ptr">'+esc(t.cite)+'</div></button>';
+  });
+  h+='</div>';
+  document.getElementById('sec-skills').innerHTML=h;
+}
+
+function skillOptions(sel){return SKN.map(n=>'<option'+(n===sel?' selected':'')+'>'+esc(n)+'</option>').join('');}
+const SHORT={'Energy Weapons':'Energy','Explosives':'Explos.','Lockpick':'Lock-pick','Medicine':'Medicine','Melee Weapons':'Melee','Survival':'Survival'};
+
+function renderPlan(){
+  const L=S.through,picks=pickLevels();
+  const ed=PK.Educated?PK.Educated.extraSkillPts:0;
+  let h='<h2><span class="n">3</span>Level plan</h2>';
+  h+='<div class="hint">Each level up to the cap gives skill points: '+R.skillpts.base+' + half your Intelligence (an odd Intelligence gives the extra point on even levels). A regular perk is picked at every even level from level '+R.perk.first+'. The perk list only offers perks you qualify for at that level. <span class="ptr">'+esc(R.skillpts.cite)+' &middot; '+esc(R.perk.cite)+'</span></div>';
+  h+='<div class="bar" style="margin-bottom:8px"><label>Plan through level <input type="number" id="through" data-chg="through" min="2" max="'+CAP+'" value="'+S.through+'" style="width:64px"></label>';
+  h+='<span class="sub">Level cap: <b>'+CAP+'</b></span>';
+  [10,20].forEach(n=>{if(n<CAP)h+='<button data-act="through" data-n="'+n+'">'+n+'</button>';});
+  h+='<button data-act="through" data-n="'+CAP+'">To the cap ('+CAP+')</button>';
+  h+='<span style="flex:1"></span><label>Put every level\'s leftover points on <select data-chg="spendSkill" id="spendSkill">'+skillOptions(S.spendSkill)+'</select></label><button data-act="spend">Do it</button></div>';
+  if(CAP>R.cap.base&&!CAPI.lock)h+='<div class="sub warn" style="margin-bottom:6px">Above level '+R.cap.base+' the guide only assumes the perk rule is unchanged: '+esc(R.perk.addon_note)+' <span class="ptr">'+esc(R.perk.addon_cite)+'</span></div>';
+  if(CAPI.lock!=null&&CAPI.raw>CAPI.lock)h+='<div class="sub warn" style="margin-bottom:6px">A trait you chose locks the level cap at '+CAPI.lock+'.</div>';
+  h+='<div class="scroll"><table class="grid plan"><thead><tr><th>Lvl</th><th>Skill points</th><th>Perk</th>';
+  SK.forEach(sk=>{h+='<th class="sk" title="'+esc(sk.name)+' ('+sk.stat+')">'+esc(SHORT[sk.name]||sk.name)+'<br><span class="mut">'+sk.stat+'</span></th>';});
+  h+='</tr></thead><tbody>';
+  // level 1 row
+  h+='<tr><td class="lvl">1</td><td class="pts mut">start</td><td class="perk mut">no perk at level 1</td>';
+  SK.forEach(sk=>{const t=LV[1].tags.includes(sk.name);h+='<td class="sk"><span class="v '+(t?'tagged':'')+'" style="font-size:15px;font-weight:700;color:'+(t?'var(--amber)':'var(--ink)')+'">'+LV[1].skills[sk.name]+'</span></td>';});
+  h+='</tr>';
+  for(let l=2;l<=S.through;l++){
+    const lv=LV[l],isPick=picks.includes(l),p=S.picks[l]||{};
+    h+='<tr class="'+(isPick?'':'nopick')+'"><td class="lvl">'+l+'</td>';
+    h+='<td class="pts">+'+lv.pts+' <span class="'+(lv.bank<0?'bad':'mut')+'">'+(lv.bank<0?'over by '+(-lv.bank):'bank '+lv.bank)+'</span></td>';
+    h+='<td class="perk">'+(isPick?perkCell(l,p):'skill points only')+'</td>';
+    const a=S.alloc[l]||{};
+    SK.forEach(sk=>{
+      const val=Math.max(0,Math.floor(+a[sk.name]||0)),shown=lv.skills[sk.name],over=lv.raw[sk.name]>SKILL_MAX;
+      h+='<td class="sk"><input type="number" min="0" max="99" data-chg="alloc" data-l="'+l+'" data-s="'+esc(sk.name)+'" data-k="a-'+l+'-'+sk.name.replace(/\W/g,'')+'" value="'+(val||'')+'" placeholder="0" aria-label="Level '+l+' points on '+esc(sk.name)+'"><span class="v'+(over?' over':(val?' hi':''))+'">'+shown+(over?'*':'')+'</span></td>';
+    });
+    h+='</tr>';
+  }
+  h+='</tbody></table></div>';
+  h+='<div class="sub" style="margin-top:6px">Type points into a cell; the small number under it is that skill\'s value at that level (an asterisk means it passed '+SKILL_MAX+'). Educated adds '+ed+' points per level after you take it.</div>';
+  // derived
+  const dv=derivedFor(L);
+  h+='<h2 style="margin-top:16px;font-size:17px">Derived stats at level '+L+'</h2><div class="chips">';
+  dv.forEach(d=>{h+='<div class="cardbtn" style="cursor:default;min-width:170px;flex:0 1 190px"><div class="sub">'+esc(d.label)+'</div><div style="font:700 20px var(--sans)">'+fmt(d.v)+(d.pct?'%':'')+'</div><div class="sub">'+esc(d.extra)+'</div></div>';});
+  h+='</div><div class="ptr">'+esc(D.special.formulas_cite)+'; hit points use the level-1 formula with your level: 95 + Endurance x 20 + level x 5, before perks and gear.</div>';
+  document.getElementById('sec-plan').innerHTML=h;
+}
+
+function perkCell(L,p){
+  const opts=[],cur=p.perk;
+  const list=D.perks.filter(vis).filter(P=>avail(P,L).ok).sort((a,b)=>a.name.localeCompare(b.name));
+  let h='<select data-chg="pick" data-l="'+L+'" data-k="p-'+L+'" aria-label="Perk at level '+L+'"><option value="">(choose a perk)</option>';
+  let curBad='';
+  list.forEach(P=>{h+='<option value="'+esc(P.name)+'"'+(P.name===cur?' selected':'')+'>'+esc(P.name)+(P.ranks>1?' (rank '+(takenCount(P.name,L)+1)+' of '+P.ranks+')':'')+'</option>';});
+  if(cur&&!list.some(P=>P.name===cur)){
+    const P=PK[cur];
+    if(P&&vis(P)){const a=avail(P,L);curBad=a.why.join('; ');h+='<option value="'+esc(cur)+'" selected>'+esc(cur)+' (does not qualify)</option>';}
+    else h+='<option value="'+esc(cur)+'" selected>(hidden pick)</option>';
+  }
+  h+='</select>';
+  const P=PK[cur];
+  if(P&&vis(P)){
+    if(P.chooseStat)h+='<div class="why">Raises: <select data-chg="choice" data-l="'+L+'" data-k="c-'+L+'"><option value="">(choose a stat)</option>'+STATS.map(s=>'<option value="'+s.code+'"'+(p.choice===s.code?' selected':'')+'>'+esc(s.name)+'</option>').join('')+'</select></div>';
+    if(P.chooseTag)h+='<div class="why">Extra tag: <select data-chg="choice" data-l="'+L+'" data-k="c-'+L+'"><option value="">(choose a skill)</option>'+SKN.filter(n=>!S.tags.includes(n)).map(n=>'<option'+(p.choice===n?' selected':'')+'>'+esc(n)+'</option>').join('')+'</select></div>';
+    if(curBad)h+='<div class="why bad">Does not qualify: '+esc(curBad)+'</div>';
+    else h+='<div class="why mut">'+esc(P.effect.length>110?P.effect.slice(0,108)+'...':P.effect)+'</div>';
+    if(P.extraLevel)h+='<div class="why warn">The extra level is not worked into this plan.</div>';
+  }else if(cur)h+='<div class="why bad">This pick is hidden: its add-on is off, or it is a late-game row.</div>';
+  return h;
+}
+
+function perkRow(P,L){
+  const a=avail(P,L);
+  let h='<div class="prow'+(a.ok?'':' no')+'"><span class="n">'+esc(P.name)+'</span> <span class="l">level '+P.lvl+(P.ranks>1?', '+P.ranks+' ranks':'')+'</span>';
+  if(P.dlc)h+='<span class="chip addon">'+esc(D.dlcNames[P.dlc])+'</span>';
+  if(P.group==='disputed'||P.group==='addon-disputed')h+='<span class="chip dis">sources disagree</span>';
+  h+='<div class="l">Needs: '+esc(P.req_text==null?'not stated in the guide':P.req_text)+'</div>';
+  h+='<div>'+esc(P.effect)+'</div>';
+  if(a.ok){
+    if(a.flag)h+='<div class="warn" style="font-size:13px">'+esc(a.flag)+'</div>';
+    h+='<div style="margin-top:4px"><button data-act="take" data-p="'+esc(P.name)+'" data-l="'+L+'">Take at level '+L+'</button></div>';
+  }else h+='<div class="bad" style="font-size:13px;margin-top:3px">Not available: '+esc(a.why.join('; '))+'</div>';
+  h+='<div class="ptr">'+esc(P.cite)+'</div></div>';
+  return h;
+}
+function finderList(){
+  const L=clamp(S.finderLevel||2,2,S.through),q=(S.finderText||'').trim().toLowerCase();
+  let list=D.perks.filter(vis).filter(P=>!q||(P.name+' '+P.effect).toLowerCase().includes(q));
+  const ok=[],no=[];list.forEach(P=>{(avail(P,L).ok?ok:no).push(P);});
+  const byLvl=(a,b)=>a.lvl-b.lvl||a.name.localeCompare(b.name);
+  ok.sort(byLvl);no.sort(byLvl);
+  let h='<h3 style="margin:10px 0 6px;font-size:16px" class="good">Available at level '+L+' ('+ok.length+')</h3><div class="finder">'+ok.map(P=>perkRow(P,L)).join('')+'</div>';
+  if(!ok.length)h+='<div class="emptyline">Nothing matches at this level.</div>';
+  h+='<h3 style="margin:14px 0 6px;font-size:16px" class="bad">Not available at level '+L+' ('+no.length+')</h3><div class="finder">'+no.map(P=>perkRow(P,L)).join('')+'</div>';
+  return h;
+}
+function renderFinder(){
+  const picks=pickLevels();
+  S.finderLevel=picks.length?clamp(S.finderLevel,picks[0],picks[picks.length-1]):2;
+  if(picks.length&&!picks.includes(S.finderLevel))S.finderLevel=picks[0];
+  let h='<h2><span class="n">4</span>Perk finder: what can I take, and why not</h2><div class="hint">Pick a level to see every perk, what it needs and, for the ones you cannot take yet, which requirement is missing. This reads your SPECIAL and skill plan above.</div>';
+  h+='<div class="bar"><label>Check at level <select data-chg="finderLevel" id="finderLevel">'+picks.map(l=>'<option'+(l===S.finderLevel?' selected':'')+'>'+l+'</option>').join('')+'</select></label>';
+  h+='<label>Search <input type="text" id="finderText" data-input="finderText" value="'+esc(S.finderText)+'" placeholder="name or effect" style="width:200px"></label></div>';
+  h+='<div id="finderList">'+finderList()+'</div>';
+  document.getElementById('sec-finder').innerHTML=h;
+}
+
+function implantStatus(){
+  const imps=D.earned.implants.filter(vis);
+  const base=S.special.EN,enImp=implantLevel('EN')!==null?1:0;
+  const limit=base-enImp;
+  let count=0,cost=0;
+  imps.forEach(i=>{const k=i.stat||i.name;const b=S.implants[k];if(b!==undefined&&b!==null&&b!==''){count++;cost+=i.price;}});
+  return {limit:limit,count:count,cost:cost,over:count-limit};
+}
+function renderImplants(){
+  const imps=D.earned.implants.filter(vis),st=implantStatus();
+  let h='<h2><span class="n">5</span>Implants (medical clinic)</h2><div class="hint">'+esc(D.earned.implant_limit.text)+' <span class="ptr">'+esc(D.earned.implant_limit.cite)+'</span></div>';
+  h+='<div class="bar" style="margin-bottom:8px"><b class="'+(st.over>0?'bad':'good')+'">'+st.count+' planned of '+st.limit+' allowed</b><span class="sub">Cost of the plan: '+st.cost.toLocaleString('en-US')+' caps</span></div>';
+  h+='<div class="scroll"><table class="grid"><thead><tr><th>Implant</th><th>Effect</th><th>Price (caps)</th><th>Have it by level</th></tr></thead><tbody>';
+  imps.forEach(i=>{
+    const k=i.stat||i.name,v=S.implants[k];
+    h+='<tr><td><b>'+esc(i.name)+'</b></td><td>'+esc(i.effect)+'</td><td>'+i.price.toLocaleString('en-US')+'</td><td><input type="number" min="1" max="'+CAP+'" style="width:70px" data-chg="implant" data-c="'+esc(k)+'" data-k="i-'+esc(k.replace(/\W/g,''))+'" value="'+(v===undefined||v===null?'':v)+'" placeholder="no"> <span class="ptr">'+esc(i.cite)+'</span></td></tr>';
+  });
+  h+='</tbody></table></div><div class="sub" style="margin-top:6px">A stat implant adds 1 to that stat from the level you give. The other implants have no number the planner uses; they are listed for the cost.</div>';
+  const ai=D.earned.addon_implants.filter(vis);
+  if(ai.length){
+    h+='<h3 style="font-size:16px;margin:12px 0 4px">Add-on implants</h3><div class="hint">'+esc(D.earned.addon_implants_note||'')+'</div><div class="scroll"><table class="grid"><thead><tr><th>Implant</th><th>Effect</th><th>Price (caps)</th></tr></thead><tbody>'+ai.map(i=>'<tr><td><b>'+esc(i.name)+'</b> <span class="chip addon">'+esc(D.dlcNames[i.dlc])+'</span></td><td>'+esc(i.effect)+'</td><td>'+i.price.toLocaleString('en-US')+' <span class="ptr">'+esc(i.cite)+'</span></td></tr>').join('')+'</tbody></table></div>';
+  }
+  document.getElementById('sec-implants').innerHTML=h;
+}
+
+function renderEarned(){
+  let h='<h2><span class="n">6</span>Perks you earn instead of pick</h2><div class="hint">These come from companions, challenges or special events, not from the level-up list. They are here for reference and are not part of the plan above.</div>';
+  const comp=D.earned.companion.filter(vis),chal=D.earned.challenge.filter(vis);
+  h+='<details open><summary>Companion perks ('+comp.length+')</summary><div class="scroll"><table class="grid"><thead><tr><th>Companion</th><th>Perk</th><th>Effect</th><th>Where</th></tr></thead><tbody>'+comp.map(c=>'<tr><td>'+esc(c.companion)+'</td><td><b>'+esc(c.name)+'</b></td><td>'+esc(c.effect)+'</td><td>'+esc(c.at)+' <span class="ptr">'+esc(c.cite)+'</span></td></tr>').join('')+'</tbody></table></div></details>';
+  h+='<details open><summary>Challenge perks ('+chal.length+')</summary><div class="scroll"><table class="grid"><thead><tr><th>Perk</th><th>How it is earned</th><th>Effect</th></tr></thead><tbody>'+chal.map(c=>'<tr><td><b>'+esc(c.name)+'</b></td><td>'+esc(c.how)+'</td><td>'+esc(c.effect)+' <span class="ptr">'+esc(c.cite)+'</span></td></tr>').join('')+'</tbody></table></div></details>';
+  const ac=D.earned.addon_companion.filter(vis),as=D.earned.addon_special.filter(vis);
+  if(ac.length||as.length){
+    h+='<details open><summary>Add-on companion, special and challenge perks ('+(ac.length+as.length)+')</summary><div class="scroll"><table class="grid"><thead><tr><th>Perk</th><th>Add-on</th><th>How it is earned</th><th>Effect</th></tr></thead><tbody>'+ac.map(c=>'<tr><td><b>'+esc(c.name)+'</b></td><td>'+esc(D.dlcNames[c.dlc])+'</td><td>with '+esc(c.who)+'</td><td>'+esc(c.effect)+' <span class="ptr">'+esc(c.cite)+'</span></td></tr>').join('')+as.map(c=>'<tr><td><b>'+esc(c.name)+'</b></td><td>'+esc(D.dlcNames[c.dlc])+'</td><td>'+esc(c.how)+'</td><td>'+esc(c.effect)+' <span class="ptr">'+esc(c.cite)+'</span></td></tr>').join('')+'</tbody></table></div></details>';
+  }
+  if(addonOn('gun-runners-arsenal')){
+    h+='<div class="sub" style="margin-top:8px">'+esc(D.earned.mad_bomber.name)+': the guide holds only the name (no level, requirement or effect), so it cannot be placed in the plan. <span class="ptr">'+esc(D.earned.mad_bomber.cite)+'</span></div>';
+  }
+  document.getElementById('sec-earned').innerHTML=h;
+}
+
+function renderNotes(){
+  const as=D.assumptions.filter(a=>!a.addon||addonOn(a.addon));
+  let h='<h2><span class="n">7</span>Where the guide is silent or disagrees</h2><div class="hint">The planner does not guess. These are the places it had to make a choice, or where the guide itself carries a conflict.</div>';
+  h+='<div style="font-weight:600;margin-top:6px">Choices the planner made because the guide says nothing</div><ul class="notes">'+as.map(a=>'<li>'+esc(a.text)+'</li>').join('')+'</ul>';
+  const ns=D.notes.filter(n=>!n.addon||addonOn(n.addon));
+  h+='<div style="font-weight:600;margin-top:10px">Conflicts the guide already records</div><ul class="notes">'+ns.map(n=>'<li>'+esc(n.text)+' <span class="ptr">'+esc(n.cite)+'</span></li>').join('')+'</ul>';
+  const unp=D.perks.filter(p=>vis(p)&&(p.req.asis||p.req.none_stated));
+  if(unp.length)h+='<div style="font-weight:600;margin-top:10px">Perks whose requirement is shown as written</div><ul class="notes">'+unp.map(p=>'<li><b>'+esc(p.name)+'</b>: '+(p.req.asis?esc(p.req_text)+' (not checked)':'the guide states no requirement')+' <span class="ptr">'+esc(p.cite)+'</span></li>').join('')+'</ul>';
+  document.getElementById('sec-notes').innerHTML=h;
+}
+
+function renderFoot(){
+  document.getElementById('foot').innerHTML='<div>Gear planning (weapons and armour) is not covered: the guide\'s gear tables are not clean data yet.</div><div style="margin-top:4px">Data: items/abilities.md'+(STORY_DLC.concat(['gun-runners-arsenal']).some(addonOn)?' and items/abilities_dlc.md':'')+'. Rebuild this page with extract_tools/build_character_planner.py after any change to those tables.</div>';
+}
+
+function renderAll(){
+  computePlan();
+  renderBar();renderCheck();renderSpecial();renderSkills();renderPlan();renderFinder();renderImplants();renderEarned();renderNotes();renderFoot();
+  persist();
+}
+window.renderAll=renderAll;
+window.PLANNER={S:S,computePlan:computePlan,LV:()=>LV,CAP:()=>CAP,avail:avail,PK:PK,vis:vis,setState:setState,importText:importText,exportText:exportText,statsAt:statsAt,pointsAt:pointsAt,implantStatus:implantStatus,hiddenCount:hiddenCount};
+
+/* ---------- events ---------- */
+function afterChange(){
+  setTimeout(function(){
+    const ae=document.activeElement,k=ae&&ae.getAttribute&&ae.getAttribute('data-k');
+    renderAll();
+    if(k){const el=document.querySelector('[data-k="'+k+'"]');if(el)el.focus();}
+  },0);
+}
+document.addEventListener('click',function(e){
+  const b=e.target.closest('[data-act]');if(!b)return;
+  const a=b.getAttribute('data-act');
+  if(a==='sp-inc'||a==='sp-dec'){
+    const c=b.getAttribute('data-c'),used=STC.reduce((x,k)=>x+S.special[k],0);
+    if(a==='sp-inc'&&S.special[c]<R.special.hi&&used<R.special.total)S.special[c]++;
+    if(a==='sp-dec'&&S.special[c]>R.special.lo)S.special[c]--;
+  }else if(a==='tag'){
+    const s=b.getAttribute('data-s'),i=S.tags.indexOf(s);
+    if(i>=0)S.tags.splice(i,1);else if(S.tags.length<R.special.tags)S.tags.push(s);
+  }else if(a==='trait'){
+    const t=b.getAttribute('data-t'),i=S.traits.indexOf(t);
+    if(i>=0)S.traits.splice(i,1);else if(S.traits.filter(n=>TR[n]&&vis(TR[n])).length<2)S.traits.push(t);
+  }else if(a==='addon-panel'){S.open.addons=!S.open.addons;}
+  else if(a==='through'){S.through=+b.getAttribute('data-n');}
+  else if(a==='take'){const L=+b.getAttribute('data-l');S.picks[L]={perk:b.getAttribute('data-p'),choice:''};}
+  else if(a==='spend'){
+    for(let l=2;l<=S.through;l++){
+      const give=LV[l].pts-LV[l].spent;
+      if(give>0){S.alloc[l]=S.alloc[l]||{};S.alloc[l][S.spendSkill]=(+S.alloc[l][S.spendSkill]||0)+give;}
+      computePlan();
+    }
+  }
+  else if(a==='export'){S.open.io=S.open.io==='export'?'':'export';}
+  else if(a==='import-open'){S.open.io=S.open.io==='import'?'':'import';}
+  else if(a==='io-close'){S.open.io='';}
+  else if(a==='copy'){const t=document.getElementById('iotext');if(t){t.select();try{document.execCommand('copy');}catch(x){}}return;}
+  else if(a==='import-do'){
+    const t=document.getElementById('iotext').value;const err=importText(t);
+    if(err){document.getElementById('ioerr').textContent=err;S.ioText=t;return;}
+    S.open.io='';
+  }
+  else if(a==='reset'){if(!window.confirm||window.confirm('Clear the whole plan and start over?'))setState({});}
+  renderAll();
+});
+document.addEventListener('change',function(e){
+  const t=e.target,c=t.getAttribute&&t.getAttribute('data-chg');if(!c)return;
+  if(c==='late')S.late=t.checked;
+  else if(c==='addon')S.addons[t.getAttribute('data-k')]=t.checked;
+  else if(c==='through')S.through=+t.value||2;
+  else if(c==='alloc'){const l=t.getAttribute('data-l'),s=t.getAttribute('data-s');S.alloc[l]=S.alloc[l]||{};S.alloc[l][s]=Math.max(0,Math.floor(+t.value||0));}
+  else if(c==='pick'){const l=t.getAttribute('data-l');if(t.value)S.picks[l]={perk:t.value,choice:''};else delete S.picks[l];}
+  else if(c==='choice'){const l=t.getAttribute('data-l');if(S.picks[l])S.picks[l].choice=t.value;}
+  else if(c==='implant'){const k=t.getAttribute('data-c');if(t.value==='')delete S.implants[k];else S.implants[k]=clamp(Math.floor(+t.value)||1,1,CAP);}
+  else if(c==='spendSkill'){S.spendSkill=t.value;persist();return;}
+  else if(c==='finderLevel'){S.finderLevel=+t.value;}
+  afterChange();
+});
+document.addEventListener('input',function(e){
+  const t=e.target;
+  if(t.getAttribute&&t.getAttribute('data-input')==='finderText'){S.finderText=t.value;document.getElementById('finderList').innerHTML=finderList();persist();}
+});
+
+restore();
+renderAll();
+})();
+</script>
+</body>
+</html>

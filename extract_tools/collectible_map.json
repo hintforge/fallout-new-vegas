@@ -1,0 +1,69 @@
+{
+  "guide": "fallout_new_vegas",
+  "storage_key": "fnv_collectible_map",
+  "catalog": "extract_tools/collectible_catalog.json",
+  "status": "extract_tools/item_status.json",
+  "out": "artifacts/full_map.html",
+  "image": {"file": "artifacts/shots/mojave-wasteland-map.jpg", "size": [1024, 1024]},
+  "coords": {"kind": "pixels", "positions": "extract_tools/map_positions.json"},
+  "grid": {"x0": 0, "y0": 0, "cell": 128, "cols": "ABCDEFGH", "rows": 8},
+  "numbering": {"mode": "source"},
+  "categories": [
+    {"category": "Snow globe", "letter": "G", "name": "Snow globes", "title": "Snow globe", "color": [120, 200, 255], "shape": "square"},
+    {"category": "Skill book", "letter": "B", "name": "Skill books", "title": "Skill book", "color": [240, 190, 60], "shape": "circle"},
+    {"category": "Skill magazine", "letter": "M", "name": "Skill magazines", "title": "Skill magazine", "color": [235, 130, 70], "shape": "circle"},
+    {"category": "Unique weapon", "letter": "W", "name": "Unique weapons", "title": "Unique weapon", "color": [225, 90, 90], "shape": "square"},
+    {"category": "Unique armour", "letter": "A", "name": "Unique armour", "title": "Unique armour", "color": [100, 205, 165], "shape": "circle"}
+  ],
+  "fields": {"source_url": "source_url"},
+  "spoilers": [
+    {"when": {"truthy": "dlc"}, "action": "fold", "why": "add-on content"},
+    {"when": {"regex": "^(late-game|story)$", "field": "tier"}, "action": "fold", "why": "a late-game or story detail"},
+    {"when": {"regex": "(?i)\\b(Caesar|Legate|Lanius|Ulysses|Elijah|Joshua Graham|Burned Man|Lonesome Road|Divide|Hopeville|Sierra Madre|Big MT|Dead Money|Honest Hearts|Old World Blues|Kimball|Benny)\\b"}, "action": "fold", "why": "a late-game or story name"},
+    {"when": {"regex": "(?i)\\b(Deathclaws?|Nightkin|Cazadors?|Centaurs?|Super Mutants?|Yao Guai|Radscorpions?|Geckos?|Mantis|Mantises|Ghouls?|Feral|Mole Rats?(?! Ranch)|Bark Scorpions?|Bighorners?|Ants?(?! Misbehavin))\\b"}, "action": "fold", "why": "an enemy"}
+  ],
+  "detail_shows_where": true,
+  "row_text_max": 92,
+  "groups": {
+    "rules": [
+      {"when": {"truthy": "dlc"}, "name": "{dlc_name}", "rank": 9, "order_field": "dlc",
+       "order": ["dead-money", "honest-hearts", "old-world-blues", "lonesome-road", "gun-runners-arsenal"],
+       "hidden": ["dead-money", "honest-hearts", "old-world-blues", "lonesome-road", "gun-runners-arsenal"],
+       "hidden_name": "Add-on content"},
+      {"when": {"category": ["Skill book"]}, "name": "Skill books", "rank": 1},
+      {"when": {"category": ["Unique weapon"]}, "name": "Unique weapons", "rank": 2},
+      {"when": {"category": ["Unique armour"]}, "name": "Unique armour", "rank": 3},
+      {"when": {"category": ["Skill magazine"]}, "name": "Skill magazines", "rank": 4},
+      {"when": {"category": ["Snow globe"]}, "name": "Snow globes", "rank": 5}
+    ],
+    "hidden_why": "add-on content"
+  },
+  "sort": ["group", "number"],
+  "no_position": [
+    {"when": {"regex": "^book:sb-repair-4$", "field": "id"}, "text": "its add-on status is unsettled, so it is kept off the base-game map"},
+    {"when": {"truthy": "dlc"}, "text": "add-on content: positions were never researched"},
+    {"when": {"category": ["Skill magazine"]}, "text": "the position source has no magazine markers"},
+    {"when": {"category": ["Unique weapon", "Unique armour"]}, "text": "the position source has no markers for gear"},
+    {"text": "no marker in the position source"}
+  ],
+  "views": [
+    {"label": "Whole map", "box": {"grid_pad": 44}},
+    {"label": "New Vegas and north", "box": {"coords": [330, 60, 850, 480]}},
+    {"label": "South-west", "box": {"coords": [60, 380, 560, 880]}},
+    {"label": "East and Hoover Dam", "box": {"coords": [540, 380, 1000, 840]}}
+  ],
+  "start_view": "Whole map",
+  "zoom_limits": [100, 2500],
+  "style": {"sidebar_width": 360, "map_bg": "#101010"},
+  "text": {
+    "title": "Fallout: New Vegas collectible map",
+    "subtitle": "Skill books, snow globes, skill magazines, unique weapons and unique armour. A dot appears only where a source gave a position.",
+    "credit": "Positions: srt4rulez/fallout-new-vegas-interactive-map (MIT License, Copyright (c) 2020 Jake Dennison), github.com/srt4rulez/fallout-new-vegas-interactive-map. Location wording: adapted from the Fallout Wiki on Fandom (fallout.fandom.com), licensed CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0/); the map's location text here is shared under the same licence. Base picture: the game's world-map artwork as used there, fetched onto this machine by extract_tools/fetch_fnv_map_image.py and not shipped with the guide.",
+    "source_link": "Fallout wiki page"
+  },
+  "test": {
+    "hidden_words": ["Caesar", "Ulysses", "Elijah", "Lanius", "Lonesome Road", "Hopeville", "The Divide", "Sierra Madre", "Big MT", "Dead Money", "Old World Blues", "Honest Hearts", "Kimball", "Benny", "Joshua Graham"],
+    "folded_words": ["Blade of the East", "Gannon", "Viva Las Vegas", "Legate Helmet", "Red Victory", "Great Bear", "Dr. Klein", "Compliance Regulator", "Survivalist", "Greased Lightning", "Zion National Park", "Junction 7", "Chinese Stealth Armor", "General Oliver", "Brotherhood Elder"],
+    "min_nopos_rows": 150
+  }
+}

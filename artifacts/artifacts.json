@@ -1,0 +1,21 @@
+[
+  {
+    "file": "full_map.html",
+    "name": "Collectible map",
+    "kind": "map",
+    "spoiler_class": "progression",
+    "spoiler_note": "Late-game, story and add-on names stay folded until clicked.",
+    "writes_state": "extract_tools/item_status.json"
+  },
+  {
+    "file": "character_planner.html",
+    "name": "Character planner",
+    "kind": "planner",
+    "spoiler_class": "progression",
+    "spoiler_note": "Rows tagged late-game or story, and rows naming late-game characters or places, stay hidden behind one 'Show late-game perks' switch. Companion and implant perks show at their corpus tier (progression). With every add-on off, no add-on perk, trait or name appears.",
+    "writes_state": null,
+    "browser_state": "localStorage key fnv-character-planner-v1 (the plan); export and import as JSON text",
+    "sources": ["items/abilities.md", "items/abilities_dlc.md", "warning_tiers.md"],
+    "notes": "Built by extract_tools/build_character_planner.py from the corpus tables; rebuild after any change to them. Checked by extract_tools/test_character_planner.py. Gear is not covered (gear tables are not clean data yet)."
+  }
+]
