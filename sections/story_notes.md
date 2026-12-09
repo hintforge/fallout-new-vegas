@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-09
 **research_run:** first pass 2026-12-08, second pass 2026-12-08 (one researcher each)
 
-Aggregated catalog of lore claims. Lore is hidden unless the player opts in. the first two research passes were systems, collectibles and navigation passes and read no lore pages, so only a handful of lore-category claims exist; story-tier endgame facts (not lore as such) are in `paths/faction_endgame.md` and `endings/ending_slides.md`, behind the story spoiler tier.
+Aggregated catalog of lore claims. Lore is hidden unless the player opts in. The first two research passes were systems, collectibles and navigation passes and read no lore pages, so only a handful of lore-category claims exist; story-tier endgame facts (not lore as such) are in `paths/faction_endgame.md` and `endings/ending_slides.md`, behind the story spoiler tier.
 
 - Design trivia: the designer Joshua Sawyer is quoted on the wiki as calling Hardcore mode "basically" a copy of the survival loop in S.T.A.L.K.E.R.: Call of Pripyat. (Home: `mechanics.md`, Hardcore mode.)
 _source: https://fallout.fandom.com/wiki/Hardcore_mode 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: lore · spoiler: none_ [Single source -- verify · class:community-wiki]

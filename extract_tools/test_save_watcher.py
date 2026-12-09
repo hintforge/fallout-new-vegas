@@ -1,7 +1,7 @@
 """Tests for save_watcher.py on SYNTHETIC saves built by build_fos_fixture.py.
 
-CAVEAT, stated plainly: the fixtures are modelled on save_schema.md, not taken from a real save (none
-existed when this was written). Passing proves the reader agrees with the schema and with itself, and
+CAVEAT, stated plainly: the fixtures are modelled on save_schema.md, not taken from a real save. No real save has been
+read; the layout comes from public notes. Passing proves the reader agrees with the schema and with itself, and
 that bad input is rejected cleanly. It does NOT prove a real New Vegas save parses.
 
     python extract_tools/test_save_watcher.py

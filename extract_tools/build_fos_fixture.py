@@ -1,7 +1,7 @@
 """Builds SYNTHETIC Fallout: New Vegas .fos saves for the save_watcher tests.
 
-IMPORTANT: this fixture is MODELLED ON save_schema.md, not copied from any real save (no real save
-existed when it was written; the game had never been launched). A reader that passes tests built from
+IMPORTANT: this fixture is MODELLED ON save_schema.md, not copied from any real save. No real save has
+been read; the layout comes from public notes. A reader that passes tests built from
 it has shown only that it agrees with the schema and with itself. It has NOT been shown to parse a real
 save. Every value below (name "Courier", location "Goodsprings", the plugin list) is made up.
 

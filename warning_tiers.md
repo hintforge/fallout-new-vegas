@@ -2,7 +2,7 @@
 
 Two independent tier flags control how much info the guide volunteers *preemptively*, before the player asks. Higher tiers include everything from lower. Each set independently.
 
-## the player's current settings
+## The player's current settings
 
 - **Enemies: Tier 0** -- set 2026-12-08
 - **Puzzles: Tier 1** -- set 2026-12-08
@@ -65,7 +65,7 @@ A "Lvl 2" or "Lvl 3" request on a specific puzzle is a **one-off escalation** fo
 
 ## Implementation note
 
-Before delivering preemptive info, check **both** tier settings here. When in doubt between tiers, err stricter. the player can always raise.
+Before delivering preemptive info, check **both** tier settings here. When in doubt between tiers, err stricter. The player can always raise.
 
 For multi-contributor / GitHub-distributed guides, every claim and section carries explicit tier metadata (`enemy-tier` and `puzzle-tier`) plus a `category` field so the aggregator can render reader-tier-appropriate output.
 

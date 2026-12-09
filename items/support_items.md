@@ -5,4 +5,4 @@
 **deferred-reason:** The first research pass read no page on repair items, lockpick-related items, doctor and repair bags, mines or other deployables. The only related facts read are the skills table in `items/abilities.md` and the Hardcore doctor's-bag rules in `mechanics.md`. Nothing is claimed here.
 **last_reconciled:** 2026-12-09
 
-Repair items, lockpick-related items, doctor and repair bags, mines and other deployables. Populate when a brief for them runs.
+Repair items, lockpick-related items, doctor and repair bags, mines and other deployables.

@@ -12,22 +12,22 @@ This file is the corpus's roster for named individual NPCs regardless of `entity
 
 The first research pass gave the eight base-game companions and six story characters. Other named vendors and quest-givers seen in the first research pass (Jane, James Garret, Julie Farkas, Cliff Briscoe, Torres, Festus, Red Lucy, Gloria Van Graff, Tommy Torini, Cassandra Moore, Carrie Boyd, Mother Pearl and others) stay as inline mentions in the files where they appear; they have no page. Per-entity pages for later phases are added as claims accumulate.
 
-| entity-id | display name | entity-status | status | first-encounter zone | missable |
-|---|---|---|---|---|---|
-| arcade-gannon | Arcade Gannon | party | research-integrated | old-mormon-fort | no |
-| cass | Cass | party | research-integrated | mojave-outpost | yes (leaves at Evil Karma) |
-| craig-boone | Craig Boone | party | research-integrated | novac | no |
-| ed-e | ED-E | party | research-integrated | primm | no |
-| lily-bowen | Lily Bowen | party | research-integrated | jacobstown | no |
-| raul-tejada | Raul Tejada | party | research-integrated | black-mountain | no |
-| rex | Rex | party | research-integrated | freeside.kings-school | no |
-| veronica-santangelo | Veronica Santangelo | party | research-integrated | 188-trading-post | no |
-| benny | Benny | hostile | research-integrated | strip.the-tops | yes (a unique weapon) |
-| mr-house | Mr. House | unspecified | research-integrated | strip.lucky-38 | yes (snow-globe sales) |
-| victor | Victor | friendly | research-integrated | goodsprings.town | no |
-| doctor-usanagi | Doctor Usanagi | neutral | research-integrated | new-vegas-medical-clinic | no |
-| caesar | Caesar | unspecified | research-integrated | the-fort | yes (point of no return) |
-| legate-lanius | Legate Lanius | hostile | research-integrated | hoover-dam | yes (a unique weapon) |
+| entity-id | display name | entity-status | status | first-encounter zone | missable | tier |
+|---|---|---|---|---|---|---|
+| arcade-gannon | Arcade Gannon | party | research-integrated | old-mormon-fort | no | progression |
+| cass | Cass | party | research-integrated | mojave-outpost | yes (leaves at Evil Karma) | progression |
+| craig-boone | Craig Boone | party | research-integrated | novac | no | progression |
+| ed-e | ED-E | party | research-integrated | primm | no | progression |
+| lily-bowen | Lily Bowen | party | research-integrated | jacobstown | no | progression |
+| raul-tejada | Raul Tejada | party | research-integrated | black-mountain | no | progression |
+| rex | Rex | party | research-integrated | freeside.kings-school | no | progression |
+| veronica-santangelo | Veronica Santangelo | party | research-integrated | 188-trading-post | no | progression |
+| benny | Benny | hostile | research-integrated | strip.the-tops | yes (a unique weapon) | story |
+| mr-house | Mr. House | unspecified | research-integrated | strip.lucky-38 | yes (snow-globe sales) | story |
+| victor | Victor | friendly | research-integrated | goodsprings.town | no | progression |
+| doctor-usanagi | Doctor Usanagi | neutral | research-integrated | new-vegas-medical-clinic | no | progression |
+| caesar | Caesar | unspecified | research-integrated | the-fort | yes (point of no return) | story |
+| legate-lanius | Legate Lanius | hostile | research-integrated | hoover-dam | yes (a unique weapon) | story |
 
 ## Add-on characters
 
@@ -53,7 +53,7 @@ The Lonesome Road duplicate ED-E and its companion perk are in `ed-e.md`.
 
 - Per-entity detail lives in `npcs/<entity-id>.md`. This file is the index, not the answer surface.
 - Claims about an entity continue to route to their primary-vector destination. The entity overlay aggregates the claim into the per-entity file in parallel.
-- Hidden entities (`entity-hidden: yes`: Benny, Legate Lanius and the add-on characters marked story in the table above) keep their full content in the per-entity file; read-time tier gating handles concealment.
+- Hidden entities (`entity-hidden: yes`) are among the rows marked story in the tier column of the tables above. They keep their full content in the per-entity file; read-time tier gating handles concealment.
 
 ## Sources
 

@@ -1,6 +1,6 @@
 # Persona -- toggle (Mr. New Vegas or Victor)
 
-the player can toggle between two in-game-themed voices for guide responses inside this folder. Same content, same harness rules -- only the voice changes.
+The player can toggle between two in-game-themed voices for guide responses inside this folder. Same content, same harness rules -- only the voice changes.
 
 ## Current active persona
 

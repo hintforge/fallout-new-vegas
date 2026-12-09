@@ -5,9 +5,8 @@ of what the save header holds: save number, player name, karma title, level,
 location, play time, form version, plugin (load order) list, screenshot size.
 Read-only: it never writes into the Saves folder or the game folder.
 
-Every field is a CANDIDATE. The layout comes from public notes and code read on
-2026-12-08 (see save_schema.md, same folder), and NO real save has been read yet:
-the game had never been launched when this was written. The tests in
+Every field is a CANDIDATE. No real save has been read; the layout comes from public
+notes and code read on 2026-12-08 (see save_schema.md, same folder). The tests in
 extract_tools/test_save_watcher.py run against a SYNTHETIC fixture
 (extract_tools/build_fos_fixture.py) that is modelled on that same schema, so a
 passing test proves self-consistency only, not that real saves parse. Treat

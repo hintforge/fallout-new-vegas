@@ -438,12 +438,12 @@ def read_regular_perks(skill_names):
     for ln, c in rows:
         d = dict(zip(hd, c))
         text = plain(d["detail in dispute"])
-        alts = re.findall(r"\[(\d)\] requires (.*?)(?=, \[\d\] requires|$)", text)
+        alts = re.findall(r"(the Fallout wiki|StrategyWiki) requires (.*?)(?=, (?:the Fallout wiki|StrategyWiki) requires|$)", text)
         row = dict(name=d["perk"], lvl=int(d["lvl"]), ranks=int(d["ranks"]), effect=text, dlc=None, rank=0, cite=cite(ABIL, ln), group="disputed",
                    enemy_tier=0)
         if len(alts) >= 2:
             row["alts"] = [a[1] for a in alts]
-            row["req_text"] = " / ".join("[%s] %s" % (a[0], a[1]) for a in alts)
+            row["req_text"] = " / ".join("%s: %s" % (a[0].replace("the ", "", 1), a[1]) for a in alts)
         else:
             m = re.search(r"requires ([^;\[]+?)(?:;|$)", text)
             if m:

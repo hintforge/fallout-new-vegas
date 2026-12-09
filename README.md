@@ -48,7 +48,8 @@ The map and the planner hide rows from view only. The data behind a hidden row i
 - Weapons, armour, ammo, consumables, crafting materials and item packs, and add-on gear (without stats).
 - Factions, reputation and their consequences, companions and other key characters, endings and the points of no return.
 - The Mojave zone graph, locks and keys, and per-zone files for the main towns and the add-on areas.
-- All 75 achievements with their triggers, controls and PC stability settings.
+- All 75 achievements with their triggers.
+- Controls and PC stability settings.
 - A list of every place where sources disagree, kept with both values instead of guessed.
 
 Lines that rest on one publication say so.
