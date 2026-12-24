@@ -24,7 +24,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, http
 - Maria cannot be obtained if Benny is crucified; stealing it and then killing him gives a challenge. Crucifying Benny also costs Karma, and Benny is one of the two characters who can reset the NCR or Caesar's Legion reputation.
 _source: https://steamcommunity.com/sharedfiles/filedetails/?id=200499325, https://fallout.fandom.com/wiki/Karma_(Fallout:_New_Vegas), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: benny · entity-status: hostile · entity-hidden: yes · missable: yes_ [Single source -- verify · class:community-wiki]
 
-## Added in the second research pass
+## More details
 
 - If Benny is spoken to and The Tops is left unresolved he flees the Strip; if he escapes with the chip he is later "caught by the Legion and can be found at the Fort" (edge E09). His presidential-suite key comes from him or his corpse and his own suite key from the casino's manager; the sub-basement elevator unlocks only when he leaves, through the forgive or sleep-with branches, and killing him after sparing him opens it only if it was unlocked when he left. (Home: `nav/strip.md`.)
 _source: https://fallout.fandom.com/wiki/Ring-a-Ding-Ding!, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_keys, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_player_character_housing 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · missable: yes · entity: benny · entity-status: hostile · entity-hidden: yes_ [Single source -- verify · class:community-wiki]

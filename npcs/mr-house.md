@@ -31,7 +31,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_endings 2026-12-08 �
 - The Meat of Champions challenge perk requires eating the corpses of Mr. House, Caesar, the King and Aaron Kimball.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strategywiki.org/wiki/Fallout:_New_Vegas/Perks 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: mr-house · entity-status: unspecified_ [Confirmed: 2 sources, 1 language]
 
-## Added in the second research pass
+## More details
 
 - The Lucky 38 penthouse has a "secret door to the owner's inner sanctum", controlled from a terminal that needs the Lucky 38 VIP keycard; killing him or siding against him permanently fails or changes the quest arcs that depend on him. (Home: `nav/strip.md`.)
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_keys, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_quests, https://www.speedrun.com/fallout_nv/guides/6q5d0 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · missable: yes · entity: mr-house · entity-status: unspecified_ [Single source -- verify · class:community-wiki]

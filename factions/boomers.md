@@ -20,7 +20,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-
 - The snow globe at Nellis Air Force Base is in the Boomer Museum; reaching it means crossing artillery fire and speaking to Mother Pearl. Several skill-book and unique-weapon locations are also at Nellis AFB (`items/collectibles.md`, `items/weapons.md`).
 _source: https://www.gamesradar.com/fallout-new-vegas-snow-globe-guide/, https://fallout.fandom.com/wiki/Snow_globe_(Fallout:_New_Vegas) 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: boomers · entity-status: unspecified_ [Confirmed: 2 sources, 1 language]
 
-## Added in the second research pass
+## More details
 
 - Nellis Air Force Base is entered on foot through the destroyed town, or through a train tunnel with two "very hard" locks; artillery fire stops at the gate and does not hit the player by the perimeter fence. (Home: `nav/nellis-afb.md`; edges E05 and E25.)
 _source: https://game8.co/games/Fallout-New-Vegas/archives/454153, https://www.gamebanshee.com/falloutnewvegas/locations/nellisairforcebase.php, https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-ne.php 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: boomers · entity-status: unspecified_ [Confirmed: 2 sources, 1 language]
@@ -32,7 +32,7 @@ _source: https://www.gamebanshee.com/falloutnewvegas/locations/nellisairforcebas
 - The Boomers have an ending slide; its conditions were not read.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_endings 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: boomers · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 
-## Added in the gear research pass (2026-12-09)
+## Gear and reputation details
 
 - Fame: Accepted, Mother Pearl lets Janet in (the quest Young Hearts); Liked, trade with Argyll and the munitions manager; Idolized, the final phase of Volare! needs fame 40 (as printed; the page's level 3 is 50 points).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: boomers · entity-status: unspecified_ [Single source -- verify · class:community-wiki]

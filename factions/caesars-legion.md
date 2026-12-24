@@ -25,12 +25,12 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strat
 - The Legion endgame quest is Veni, Vidi, Vici, with the sub-quest Et Tumor, Brute? (see `npcs/caesar.md`).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_endings 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: caesars-legion · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 
-## Added in the second research pass
+## More details
 
 - Ranger Station Charlie, south of Novac, is attacked by the Legion after the player speaks to the ranger in Novac; before the attack it is "minimally inhabited", and an "average" safe inside is reachable only before the attack. (Home: `nav/novac.md`; edge E18.)
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-se.php, https://www.gamebanshee.com/falloutnewvegas/locations/novac.php 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes · entity: caesars-legion · entity-status: unspecified_ [Single source -- verify · class:editorial-en]
 
-## Added in the gear research pass (2026-12-09)
+## Gear and reputation details
 
 - Fame: Accepted, Lucius teaches Legion Assault (Unarmed 50); Liked, Lucius gives the safehouse key; Idolized, unique greetings.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: caesars-legion · entity-status: unspecified_ [Single source -- verify · class:community-wiki]

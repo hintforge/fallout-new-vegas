@@ -42,7 +42,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-
 
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · entity: fame-infamy · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 
-## Added in the second research pass
+## More details
 
 - The Novac motel room key is free once the player's reputation with Novac is at Accepted; otherwise the room costs 100 caps. (Home: `nav/novac.md`.)
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/novac.php, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_player_character_housing 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · entity: fame-infamy · entity-status: unspecified_ [Confirmed: 2 sources, 1 language]

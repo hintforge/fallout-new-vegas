@@ -167,7 +167,7 @@ _source: https://www.pcgamingwiki.com/wiki/Fallout:_New_Vegas, https://www.speed
 - Fast travel needs the destination to be discovered and visited (see `nav/architecture.md`, Fast-travel network). A practice console command, `tmm 1`, marks all locations as discovered; the source does not say whether it affects achievements.
 _source: https://fallout.fandom.com/wiki/Fast_travel, https://www.speedrun.com/fallout_nv/guides/6q5d0 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
 
-## Achievement triggers read in the first research pass (counters and flags)
+## Achievement triggers (counters and flags)
 
 Triggers are paraphrased, never copied from the platform. The quest-named achievements are in `achievements.md`; this section holds the 29 that were resolved here. None has a missable window except Hardcore. Hidden status is unknown for all of them.
 

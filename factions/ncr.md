@@ -25,12 +25,12 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strat
 - The NCR endgame quest is Eureka!; the NCR ending slide has a Karma-dependent variant (the "Golden Branch"). The NCR Rangers and the NCR Misfits also have ending slides.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_endings 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: ncr · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 
-## Added in the second research pass
+## More details
 
 - The monorail from Camp McCarran to the Strip needs NCR approval; a liked-or-better NCR reputation or a faction disguise also lets the player bypass Freeside. (Home: `nav/freeside.md`, `nav/strip.md`; edges E03 and E23.)
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/newvegasstrip.php, https://fallout.fandom.com/wiki/Ring-a-Ding-Ding! 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: ncr · entity-status: unspecified_ [Confirmed: 2 sources, 1 language]
 
-## Added in the gear research pass (2026-12-09)
+## Gear and reputation details
 
 - Fame: Smiling Troublemaker or better, an Emergency Radio Ranger approaches, HELIOS One opens without skill checks, and Silus can be interrogated; Idolized, Unfriendly Persuasion needs no payment.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: ncr · entity-status: unspecified_ [Single source -- verify · class:community-wiki]

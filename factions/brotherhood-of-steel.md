@@ -25,7 +25,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, http
 - A quest outcome for Veronica Santangelo (whether she stays with the Brotherhood of Steel) decides her companion perk (`npcs/veronica-santangelo.md`).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: brotherhood-of-steel · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 
-## Added in the second research pass
+## More details
 
 - Hidden Valley's bunker door opens freely with Veronica in the party; without her, entry is by a password found on dead Brotherhood patrols or a "very hard" door lock, which brings three armored guards who take weapons and armor and start the quest Still in the Dark. A fence gap south-east of the bunker leads to Scorpion Gulch. (Home: `nav/hidden-valley.md`; edge E27.)
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/hiddenvalley.php, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_keys 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: brotherhood-of-steel · entity-status: unspecified_ [Single source -- verify · class:editorial-en]
@@ -39,7 +39,7 @@ _source: https://www.gamebanshee.com/falloutnewvegas/locations/hiddenvalley.php,
 - The Brotherhood of Steel has an ending slide; its conditions were not read.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_endings 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: brotherhood-of-steel · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 
-## Added in the gear research pass (2026-12-09)
+## Gear and reputation details
 
 - Fame: Smiling Troublemaker or better, an energy-ammo restock crate and the Hidden Valley bunker's vendor sells an extended stock; a Brotherhood safehouse key comes with positive reputation; Veronica can join.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes · entity: brotherhood-of-steel · entity-status: unspecified_ [Single source -- verify · class:community-wiki]

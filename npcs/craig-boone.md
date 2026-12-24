@@ -22,7 +22,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Perks 2026-12-08 · ca
 - Companion perk Spotter: highlights hostile targets while aiming. Earned while he follows you.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strategywiki.org/wiki/Fallout:_New_Vegas/Perks 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: craig-boone · entity-status: party_ [Confirmed: 2 sources, 1 language]
 
-## Added in the second research pass
+## More details
 
 - Craig Boone is found in his room or on the sniper perch in Novac; the quest One for My Baby starts only if he is caught on the perch. (Home: `nav/novac.md`.)
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/novac.php 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes · entity: craig-boone · entity-status: party_ [Single source -- verify · class:editorial-en]

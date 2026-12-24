@@ -29,7 +29,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strat
 - The quest I Could Make You Care decides which further perk she gives: if she stays with the Brotherhood of Steel, Bonds of Steel (+4 DT); if she leaves, Causeless Rebel (+30% unarmed attack rate).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: veronica-santangelo · entity-status: party_ [Single source -- verify · class:community-wiki]
 
-## Added in the second research pass
+## More details
 
 - With Veronica in the party, Hidden Valley's bunker door opens and the player moves freely. (Home: `nav/hidden-valley.md`.)
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/hiddenvalley.php 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: veronica-santangelo · entity-status: party_ [Single source -- verify · class:editorial-en]

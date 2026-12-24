@@ -20,7 +20,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-
 - Putting White Glove Society attire (or Formal wear) in Veronica Santangelo's inventory unlocks the unarmed move Scribe Counter.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strategywiki.org/wiki/Fallout:_New_Vegas/Perks 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · entity: white-glove-society · entity-status: unspecified_ [Confirmed: 2 sources, 1 language]
 
-## Added in the gear research pass (2026-12-09)
+## Gear and reputation details
 
 - Infamy: tattling to Heck Gunderson -12.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: white-glove-society · entity-status: unspecified_ [Single source -- verify · class:community-wiki]

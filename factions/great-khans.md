@@ -25,7 +25,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strat
 - The Great Khans have an ending slide; its conditions were not read.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_endings 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: great-khans · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 
-## Added in the gear research pass (2026-12-09)
+## Gear and reputation details
 
 - Fame: Accepted or better, Jerry the Punk reacts negatively; Smiling Troublemaker or better, the armory master sells weapons.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: great-khans · entity-status: unspecified_ [Single source -- verify · class:community-wiki]

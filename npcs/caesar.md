@@ -26,7 +26,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strat
 - Letting Caesar die is a point of no return.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_endings 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: caesar · entity-status: unspecified · missable: yes_ [Single source -- verify · class:community-wiki]
 
-## Added in the second research pass
+## More details
 
 - Render Unto Caesar (the arc Et Tumor, Brute?; Arizona Killer; Veni, Vidi, Vici) is given by Caesar at the Fort. It permanently fails The House Always Wins after neutralizing House, fails Don't Tread on the Bear! after dealing with the White Glove Society, and needs the Brotherhood destroyed. (Home: `sections/achievement_quests.md`.)
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_quests 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · missable: yes · entity: caesar · entity-status: unspecified_ [Single source -- verify · class:community-wiki]

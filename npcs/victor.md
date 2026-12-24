@@ -23,7 +23,7 @@ _source: https://www.gamebanshee.com/falloutnewvegas/locations/goodsprings.php, 
 - No page says where the player first meets him; Goodsprings first is the reading the order of places points to.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_quests 2026-12-08 · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: victor · entity-status: friendly_ [Hypothesis -- unverified]
 
-## Added in the second research pass
+## More details
 
 - Victor stands in Novac, "on his way to New Vegas" (GameBanshee's Novac page, first pin). (Home: `nav/novac.md`.)
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/novac.php 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: victor · entity-status: friendly_ [Single source -- verify · class:editorial-en]

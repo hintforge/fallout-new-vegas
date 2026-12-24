@@ -26,7 +26,7 @@ _source: https://fallout.fandom.com/wiki/Hardcore_mode, https://fallout.fandom.c
 
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, https://game8.co/games/Fallout-New-Vegas/archives/454153, https://fallout.fandom.com/wiki/Snow_globe_(Fallout:_New_Vegas) 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes_ [Single source -- verify · class:community-wiki]
 
-## Added in the second research pass (progression tier and below)
+## More missables (progression tier and below)
 
 | Missable | What is lost and when | Home claim |
 |---|---|---|
