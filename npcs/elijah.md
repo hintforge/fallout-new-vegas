@@ -27,7 +27,7 @@ _source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/
 ## Achievements
 
 - Trap him in the vault for Safety Deposit Box; kill him for Cash Out. The two exclude each other (`achievements.md`).
-_source: https://fallout.fandom.com/wiki/Dead_Money 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:dead-money · missable: yes · entity: elijah · entity-status: hostile · entity-hidden: yes · achievement: cash-out, safety-deposit-box · achievement-hidden: no, unknown · trigger_type: branch, branch_ [Single source -- verify · class:community-wiki]
+_source: https://fallout.fandom.com/wiki/Dead_Money 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:dead-money · missable: yes · entity: elijah · entity-status: hostile · entity-hidden: yes · achievement: cash-out, safety-deposit-box · achievement-hidden: no, no · trigger_type: branch, branch_ [Single source -- verify · class:community-wiki]
 
 ## Combat
 

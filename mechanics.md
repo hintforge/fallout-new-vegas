@@ -169,7 +169,7 @@ _source: https://fallout.fandom.com/wiki/Fast_travel, https://www.speedrun.com/f
 
 ## Achievement triggers (counters and flags)
 
-Triggers are paraphrased, never copied from the platform. The quest-named achievements are in `achievements.md`; this section holds the 29 that were resolved here. None has a missable window except Hardcore. Hidden status is unknown for all of them.
+Triggers are paraphrased, never copied from the platform. The quest-named achievements are in `achievements.md`; this section holds the 29 that were resolved here. None has a missable window except Hardcore. None of them is hidden on Steam.
 
 - New Kid: reach level 10.
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_trophies, https://www.trueachievements.com/game/Fallout-New-Vegas/achievements 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: new-kid · achievement-hidden: no · trigger_type: progression_ [Confirmed: 2 sources, 1 language]
