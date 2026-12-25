@@ -58,7 +58,7 @@ _source: https://www.gamebanshee.com/falloutnewvegas/locations/newvegasstrip.php
 | The Tops | 10,000 | none |
 | Ultra-Luxe | 15,000 | none |
 
-_source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Gambling, https://mlwgames.com/news/443/how-to-win-the-who-broke-the-bank-achievement-in-fallout-new-vegas 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: the-courier-who-broke-the-bank · achievement-hidden: unknown · trigger_type: collection · missable: yes_ [Confirmed: 2 sources, 1 language]
+_source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Gambling, https://mlwgames.com/news/443/how-to-win-the-who-broke-the-bank-achievement-in-fallout-new-vegas 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: the-courier-who-broke-the-bank · achievement-hidden: no · trigger_type: collection · missable: yes_ [Confirmed: 2 sources, 1 language]
 
 - After a casino loss, loading a save triggers a 60-second anti-cheat wait. A banned player can still use the casino's other facilities. The pages read describe no in-game way to undo a ban.
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Gambling, https://mlwgames.com/news/443/how-to-win-the-who-broke-the-bank-achievement-in-fallout-new-vegas, https://www.gamerguides.com/fallout-new-vegas/psn-trophies/the-courier-who-broke-the-bank 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 3 sources, 1 language]

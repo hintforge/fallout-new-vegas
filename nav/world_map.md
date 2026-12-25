@@ -234,7 +234,7 @@ Every map marker of the base game's main map, in the same frame as the skill boo
 | wrecked-highwayman | Wrecked Highwayman | 243 | 664 | none |
 | yangtze-memorial | Yangtze Memorial | 449 | 413 | none |
 
-_source: Data/FalloutNV.esm (installed game files), https://github.com/srt4rulez/fallout-new-vegas-interactive-map 2026-12-24 · capture: derived · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: optional · spoiler: progression_ [Single source -- verify · class:datamining]
+_source: Data/FalloutNV.esm (installed game files), https://github.com/srt4rulez/fallout-new-vegas-interactive-map 2026-12-24 · capture: derived · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:datamining]
 
 ## GameBanshee pin inventory
 

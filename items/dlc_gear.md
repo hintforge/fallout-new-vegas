@@ -58,7 +58,7 @@ _source: https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-09 · captu
 | armor named for a tribe or person | Chalk's headdress, Daniel's hat and outfit, Dead Horses stalker armor, Sorrows outfits, White Legs hide armor and outfit, Desert Ranger combat armor and helmet, Salt-Upon-Wounds' helmet, four gecko-backed armors (leather, metal, and reinforced versions; need tanned green gecko hides; Zion only) | not stated per item; some end up in the footlocker (see the chains below) | dlc:honest-hearts |
 | sold | one of the Daniel-side characters sells a limited stock, with Speech | in Zion | story |
 
-_source: https://fallout.fandom.com/wiki/Honest_Hearts, https://fallout.fandom.com/de/wiki/Honest_Hearts 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:honest-hearts_ [Single source -- verify · class:community-wiki]
+_source: https://fallout.fandom.com/wiki/Honest_Hearts, https://fallout.fandom.com/de/wiki/Honest_Hearts 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:honest-hearts_ [Single source -- verify · class:community-wiki]
 
 - Joshua Graham's armor is one of the add-on's armor sets and Joshua Graham is the only major merchant in Zion.
 _source: https://fallout.fandom.com/wiki/Honest_Hearts 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:honest-hearts · entity: joshua-graham · entity-status: friendly · entity-hidden: yes_ [Single source -- verify · class:community-wiki]

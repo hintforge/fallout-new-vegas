@@ -5,7 +5,7 @@
 **research_run:** first pass 2026-12-08, second pass 2026-12-08, gear pass 2026-12-09 (one researcher each)
 <!-- zipper 2026-12-09: accepted as design -- this file deliberately mirrors the `missable: yes` claims that live in their home files (and the missability sections of the npcs and factions pages) so one page answers "what am I about to lose"; each row points back to its home. Do not merge or remove the home claims. -->
 
-Aggregated catalog of missable items, achievements and windows found in the first two research passes -- the cross-cutting summary a player consults to answer "what am I about to lose if I leave this section?" Each entry points back to the claim in its home file. Only what the first two research passes read is here; per-quest windows are mostly "none stated in pages read" because only one quest page was read in full.
+Aggregated catalog of missable items, achievements and windows found in the first two research passes -- the cross-cutting summary a player consults to answer "what am I about to lose if I leave this section?" Each entry points back to the claim in its home file. What can fail a quest that carries an achievement has its own tables, read from the game's quest scripts. For other quests the pages read mostly state no window.
 
 ## Whole game or character creation
 
@@ -41,6 +41,29 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, http
 | Hidden Valley virus mini-game | save when its timer starts and reload to keep the terminals already found | `nav/hidden-valley.md` |
 
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Gambling, https://www.gamebanshee.com/falloutnewvegas/locations/novac.php, https://www.gamebanshee.com/falloutnewvegas/locations/primm.php, https://www.gamebanshee.com/falloutnewvegas/locations/freeside.php, https://fallout.fandom.com/wiki/Gobi_Campaign_scout_rifle, https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-nw.php, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_magazines, https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-ne.php, https://www.gamebanshee.com/falloutnewvegas/locations/hiddenvalley.php 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes_ [Single source -- verify · class:editorial-en]
+
+## Quests that carry an achievement
+
+Each of these quests can fail, and its achievement is then lost for the playthrough.
+
+| Missable | What is lost and when | Home claim |
+|---|---|---|
+| Come Fly With Me | fails if Jason Bright dies before the quest is finished, or if Chris Haversam dies before Bright's people move down to the rockets | `achievements.md` |
+| Talent Pool | until it is finished, fails if Tommy Torini or any of the four performers dies (one of them is the Lonesome Drifter, who carries the Mysterious Magnum), or if the Chairmen turn on you at The Tops' entrance | `achievements.md` |
+| Return to Sender | fails if Sergeant Reyes dies before you are sent to Chief Hanlon, or if Hanlon dies after that and before you have dealt with him | `achievements.md` |
+| G.I. Blues | fails if the King or Pacer dies before it is finished, or if one of the beaten locals dies before he has told you what he knows | `achievements.md` |
+| That Lucky Old Sun | fails if Fantastic dies before you have talked to him | `achievements.md` |
+
+_source: Data/FalloutNV.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes_ [Single source -- verify · class:datamining]
+
+## Story-tier quests that carry an achievement
+
+| Missable | What is lost and when | Home claim |
+|---|---|---|
+| Arizona Killer | fails if the president leaves the dam alive, if you leave or wait too long, if you kill a Ranger near the visitor center, if Cato Hostilius dies too early, or if the Legion has turned on you; if Colonel Moore was killed before, it fails the moment it starts | `achievements.md` |
+| You'll Know It When It Happens | fails if the president dies; on Mr. House's or the Independent path it can also fail before it starts, because the NCR must see you as Accepted or better | `achievements.md` |
+
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Arizona_Killer, https://fallout.fandom.com/wiki/You'll_Know_It_When_It_Happens 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · missable: yes_ [Single source -- verify · class:datamining]
 
 ## Story-tier missables
 

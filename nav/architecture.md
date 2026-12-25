@@ -345,7 +345,7 @@ _source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/
 | Divide sets: warheads (30) | the Laser Detonator | before the final choice is the safe reading; the Divide can be re-entered | lonesome-road | not stated | late-game |
 | Gun Runners' Arsenal weapons | vendors | a bug can block three weapons from the Vendortron if a vendor turned hostile after a base quest | Freeside, Novac, Hidden Valley | missable (bug) | dlc:gun-runners-arsenal |
 
-_source: https://fallout.fandom.com/wiki/Dead_Money_endings, https://fallout.fandom.com/wiki/Honest_Hearts, https://fallout.fandom.com/wiki/Old_World_Blues_(add-on), https://fallout.fandom.com/wiki/Lonesome_Road_(add-on), https://fallout.fandom.com/wiki/Gun_Runners'_Arsenal, https://fallout.fandom.com/wiki/Snow_globe_(Fallout:_New_Vegas) 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:unspecified · missable: yes_ [Single source -- verify · class:community-wiki]
+_source: https://fallout.fandom.com/wiki/Dead_Money_endings, https://fallout.fandom.com/wiki/Honest_Hearts, https://fallout.fandom.com/wiki/Old_World_Blues_(add-on), https://fallout.fandom.com/wiki/Lonesome_Road_(add-on), https://fallout.fandom.com/wiki/Gun_Runners'_Arsenal, https://fallout.fandom.com/wiki/Snow_globe_(Fallout:_New_Vegas) 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:unspecified · missable: yes_ [Single source -- verify · class:community-wiki]
 
 ### Add-on locks and keys
 

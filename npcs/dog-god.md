@@ -34,7 +34,7 @@ _source: https://fallout.fandom.com/wiki/Dead_Money_endings, https://segmentnext
 ## Achievements
 
 - Recruiting this companion counts toward Assemble Your Crew (the body counts as the third recruit); see `achievements.md`.
-_source: https://fallout.fandom.com/wiki/Dead_Money 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:dead-money · entity: dog-god · entity-status: party · entity-hidden: yes_ · achievement: assemble-your-crew · achievement-hidden: unknown · trigger_type: progression_ [Single source -- verify · class:community-wiki]
+_source: https://fallout.fandom.com/wiki/Dead_Money 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:dead-money · entity: dog-god · entity-status: party · entity-hidden: yes_ · achievement: assemble-your-crew · achievement-hidden: no · trigger_type: progression_ [Single source -- verify · class:community-wiki]
 
 ## See also
 

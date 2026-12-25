@@ -27,8 +27,10 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_endings 2026-12-08 �
 
 ## Gear and reputation details
 
-- Fame: Smiling Troublemaker or better, Julie Farkas gives a discount on supplies; Good-Natured Rascal or better, Dr. Usanagi gives 5% discounts and Arcade joins without persuasion; Idolized, the quest Friend of the Followers (Followers lab coat and safehouse key).
+- Fame: Smiling Troublemaker or better, Julie Farkas gives a discount on supplies; Good-Natured Rascal or better, Dr. Usanagi gives 5% discounts and Arcade joins without persuasion.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: followers-of-the-apocalypse · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
+- Joining the Followers (quest Friend of the Followers: Followers lab coat and safehouse key) opens once you have settled the Old Mormon Fort's supply shortage and speak to Julie Farkas. The wiki also asks for Idolized; the conversation in the game files checks the supply work and not a reputation level (`items/armor.md`).
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: followers-of-the-apocalypse · entity-status: unspecified_ [Contradicted across sources -- see notes]
 - Fame: Idolized, medical support at the Second Battle of Hoover Dam if siding with the NCR.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: followers-of-the-apocalypse · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 - Infamy: Sneering Punk or worse, Arcade refuses to join or leaves; after Merciful Thug he never joins by reputation alone.

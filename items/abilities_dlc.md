@@ -43,7 +43,7 @@ _source: https://fallout.fandom.com/wiki/Old_World_Blues_(add-on), https://segme
 
 - Names and effects are confirmed by two publications; the Form IDs rest on the Fandom page alone. The Sink Auto-Doc (Old World Blues) lets you change traits one time only.
 _source: https://fallout.fandom.com/wiki/Old_World_Blues_(add-on) 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:old-world-blues_ [Single source -- verify · class:community-wiki]
-- Not verified by any page read: that the Skilled trait stacks its +5 each time it is picked again, and that the Wild Wasteland trait can be re-assigned at the Auto-Doc. `items/abilities.md` states the stacking as a claim from an earlier page; treat it as unconfirmed.
+- Not verified by any page read: that the Skilled trait stacks its +5 each time it is picked again, and that the Wild Wasteland trait can be re-assigned at the Auto-Doc. `items/abilities.md` states the stacking as a claim from an earlier page; the trait's script in the game files fits it, but it was not tried in play.
 _source: https://fallout.fandom.com/wiki/Old_World_Blues_(add-on) 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:old-world-blues_ [Hypothesis -- unverified]
 
 ## Regular perks (chosen at level-up)

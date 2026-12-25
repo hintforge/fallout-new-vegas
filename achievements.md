@@ -559,7 +559,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_trophies, https://www.trueachievements.com/game/Fallout-New-Vegas/achievements 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-The 24 entries in this section are all resolved. None is missable and none has a window (ponr-window n/a); hidden is unknown; enemy-tier 0, puzzle-tier 0, spoiler none; vector-binding is `mechanics.md` (Achievement triggers). The trigger is paraphrased from the two lists.
+The 24 entries in this section are all resolved. None is missable and none has a window (ponr-window n/a); hidden is no; enemy-tier 0, puzzle-tier 0, spoiler none; vector-binding is `mechanics.md` (Achievement triggers). The trigger is paraphrased from the two lists.
 
 ### Up and Comer
 
@@ -991,7 +991,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_trophies, https://www.trueachievements.com/game/Fallout-New-Vegas/achievements 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
 
-Entries in this section are quest-named achievements classed as discovery (the residual bucket). The second research pass read their start, giver and zones from the Fallout wiki's quest table and resolved all but one of them; the page states no window for these quests, so missable is "unknown" and a window is given only where a page states one. Steam page names verified for Ol' Buddy Ol' Pal, Come Fly With Me, That Lucky Old Sun, G.I. Blues and Volare!.
+Entries in this section are quest-named achievements classed as discovery (the residual bucket). The second research pass read their start, giver and zones from the Fallout wiki's quest table. What makes each quest fail was then read from the game's own quest scripts: missable is "yes" where something can fail it, and ponr-window says what. Only Volare! stays "unknown". Steam page names verified for Ol' Buddy Ol' Pal, Come Fly With Me, That Lucky Old Sun, G.I. Blues and Volare!.
 
 ### Ol' Buddy Ol' Pal
 

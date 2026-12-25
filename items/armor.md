@@ -26,7 +26,7 @@ Game8's legend counts 23 unique armor pieces; its table lists 25 entries coverin
 | Ambassador Crocker's Suit | the ambassador, at the NCR Embassy | progression |
 | Benny's Suit | taken by killing Benny | story |
 | Brotherhood Elder's Robe | taken by killing the Brotherhood's elder | story |
-| Follower's Lab Coat | the Followers' lead doctor, when the Followers like you | progression |
+| Follower's Lab Coat | the Followers' lead doctor gives it when you join them, after you settle the Old Mormon Fort's supply shortage | progression |
 | General Oliver's Uniform and Cap | from the general's corpse at Hoover Dam | story |
 | Naughty Nightwear | Mick, at Mick & Ralph's, through dialogue | progression |
 | President Kimball's Suit | from the president's corpse | story |
@@ -116,7 +116,7 @@ _source: model analysis of the gear research pass 2026-12-09 · capture: derived
 | Enclave officer uniform | 1 | 3 | 8 | 100 | Energy Weapons +5 | none | 1 (late-game, story) | story |
 | Enclave scientist outfit | 4 | 2 | 8 | 100 | Science +5 | none | 1 (late-game, story) | story |
 | Followers doctor coat | 0 | 2 | 8 | 100 | Science +5 | none | 3+ | progression |
-| Followers lab coat | 0 | 2 | 16 | 95 | Medicine +10, Science +10 | none | 1 (a reward of the Followers at Idolized) | progression |
+| Followers lab coat | 0 | 2 | 16 | 95 | Medicine +10, Science +10 | none | 1 (given when you join the Followers; see the note under this table) | progression |
 | Formal wear | 0 | 1 | 120 | 25 | none | none | no limit | none |
 | General Oliver's uniform | 0 | 1 | 0 | 100 | CHR +2, AP +20 | none | 1 | story |
 | Handyman jumpsuit | 0 | 1 | 6 | 100 | Repair +5 | none | 3 | none |

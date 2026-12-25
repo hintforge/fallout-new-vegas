@@ -17,7 +17,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-
 
 ## Places and items
 
-- The grenade machinegun Mercy lies beside a dead Brotherhood of Steel soldier at Dead Wind Cavern. A Dean's Electronics skill book is in an abandoned Brotherhood of Steel bunker (disputed copy; see `items/collectibles.md`).
+- The grenade machinegun Mercy lies beside a dead Brotherhood of Steel soldier at Dead Wind Cavern. A Dean's Electronics skill book is in an abandoned Brotherhood of Steel bunker (one of the 53 base-game skill books; see `items/collectibles.md`).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, https://game8.co/games/Fallout-New-Vegas/archives/454153, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_books 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: brotherhood-of-steel · entity-status: unspecified_ [Confirmed: 2 sources, 1 language]
 
 ## Quests

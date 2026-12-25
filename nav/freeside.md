@@ -53,12 +53,12 @@ _source: https://www.gamebanshee.com/falloutnewvegas/locations/freeside.php, htt
 | 7 | Atomic Wrangler: gambling needs its own chips; a player who has won 5,000 chips is banned. | none |
 | 8 | Cerulean Robotics: a key and a tool cabinet. | none |
 
-_source: https://www.gamebanshee.com/falloutnewvegas/locations/freeside.php, https://fallout.fandom.com/wiki/Ring-a-Ding-Ding!, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_keys, https://strategywiki.org/wiki/Fallout:_New_Vegas/Gambling 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: gi-blues · achievement-hidden: unknown · trigger_type: discovery_ [Single source -- verify · class:editorial-en]
+_source: https://www.gamebanshee.com/falloutnewvegas/locations/freeside.php, https://fallout.fandom.com/wiki/Ring-a-Ding-Ding!, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_keys, https://strategywiki.org/wiki/Fallout:_New_Vegas/Gambling 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: gi-blues · achievement-hidden: no · trigger_type: discovery_ [Single source -- verify · class:editorial-en]
 
 - The Securitron gate: the credit check, the Counterfeit Passport, Science 80 and the Vegas Gate Key are all stated by GameBanshee and the Fallout wiki; the passport prices and the Silver Rush frisk are GameBanshee only.
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/freeside.php, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_keys 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
 - The Atomic Wrangler casino ban at 5,000 chips counts toward the casino-ban achievement.
-_source: https://www.gamebanshee.com/falloutnewvegas/locations/freeside.php, https://strategywiki.org/wiki/Fallout:_New_Vegas/Gambling 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: the-courier-who-broke-the-bank · achievement-hidden: unknown · trigger_type: collection · missable: yes_ [Confirmed: 2 sources, 1 language]
+_source: https://www.gamebanshee.com/falloutnewvegas/locations/freeside.php, https://strategywiki.org/wiki/Fallout:_New_Vegas/Gambling 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: the-courier-who-broke-the-bank · achievement-hidden: no · trigger_type: collection · missable: yes_ [Confirmed: 2 sources, 1 language]
 
 ## Optional branches / shortcuts
 

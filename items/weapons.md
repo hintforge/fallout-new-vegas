@@ -58,7 +58,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, http
 | Compliance Regulator (laser pistol; an Honest Hearts item) | Fallen Rock Cave, in the room with the reloading bench and terminal, behind an open wooden box | none | dlc:honest-hearts |
 | Red Victory (grenade rifle; a Lonesome Road item) | gun case at Dry Wells, on the cliff overlooking the camp | none | story |
 
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
+_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 | Weapon (type) | Where (checked in the game files) |
 |---|---|
@@ -104,11 +104,11 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, http
 |---|---|---|---|
 | Greased Lightning (power fist; a Gun Runners' Arsenal item) | bought from Torres at Hidden Valley | the Gun Runners Vendortron sells it if Torres is dead (DLC route) | dlc:gun-runners-arsenal |
 | Survivalist's rifle (service rifle; an Honest Hearts item) | Red Gate, duffle bag "The Survivalist's Duffle Bag" next to Randall Clark's skeleton | none | story |
-| Missing laser pistol | Scorpion Gulch, on a large rock beside a wastelander's corpse; unmarked quest Pistol Packing | none | |
-| Van Graff laser rifle or plasma rifle | Silver Rush during the quest Birds of a Feather; the player chooses one | one row for both rifles | |
+| Missing laser pistol | Scorpion Gulch, on a large rock beside a wastelander's corpse; unmarked quest Pistol Packing | none | progression |
+| Van Graff laser rifle or plasma rifle | Silver Rush during the quest Birds of a Feather; the player chooses one | one row for both rifles | progression |
 | Great Bear (grenade rifle; a Lonesome Road item) | gun case near Colonel Royez in the Long 15 | none | story |
 
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:community-wiki]
+_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 | Weapon (type) | Where (checked in the game files) |
 |---|---|
@@ -396,7 +396,7 @@ _source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/w
 | Ammunition and mods vendors | see topic 5 and the ammo vendor list in topic 6 | none |
 
 Statements about vendors and placement come from SegmentNext, a page that says it takes damage figures from the Fallout wiki and Game8 and has visible errors (it lists the lever-action shotgun as 12 gauge while the Fallout wiki and Game8 say 20 gauge). No leveled-list level is stated on any page read, except "sold from level 16" for the minigun at the Vendortron. All other weapon rows: first sold unknown, other placements unknown. The Vendortron is shown here as a base-game vendor; the guide's unique list calls it a route for an item-pack weapon, so its Gun Runners' Arsenal stock stays outside this table.
-_source: https://segmentnext.com/fallout-new-vegas/items/weapons 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+_source: https://segmentnext.com/fallout-new-vegas/items/weapons 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:editorial-en]
 
 ### Unique weapons: stat columns
 

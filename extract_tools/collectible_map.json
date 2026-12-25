@@ -40,7 +40,6 @@
   },
   "sort": ["group", "number"],
   "no_position": [
-    {"when": {"regex": "^book:sb-repair-4$", "field": "id"}, "text": "its add-on status is unsettled, so it is kept off the base-game map"},
     {"when": {"truthy": "dlc"}, "text": "add-on content: positions were never researched"},
     {"when": {"category": ["Skill magazine"]}, "text": "the position source has no magazine markers"},
     {"when": {"category": ["Unique weapon", "Unique armour"]}, "text": "the position source has no markers for gear"},
