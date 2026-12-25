@@ -26,7 +26,7 @@ Fetch the map picture once, then open the page in any browser:
 python extract_tools/fetch_fnv_map_image.py
 ```
 
-Then open `artifacts/full_map.html`. It shows the 7 base-game snow globes and 52 base-game skill books as dots on the Mojave map, with filters, search and tick boxes. Skill magazines, unique weapons, unique armour and every add-on item are listed without a position, because the position source has none for them.
+Then open `artifacts/full_map.html`. It shows the 7 base-game snow globes and 52 base-game skill books as icons on the Mojave map, with filters, search and tick boxes. Skill magazines, unique weapons, unique armour and every add-on item are listed without a position, because the position source has none for them.
 
 The map picture is the game's own artwork, so it is not stored in this repository; the script downloads it onto your machine and checks its hash. Marker positions come from the MIT-licensed [srt4rulez map](https://github.com/srt4rulez/fallout-new-vegas-interactive-map); the location wording is adapted from the Fallout Wiki on Fandom (CC BY-SA 3.0). Credits and licence text: `extract_tools/THIRD_PARTY_NOTICES.md`.
 

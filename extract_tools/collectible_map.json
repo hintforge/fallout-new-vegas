@@ -9,11 +9,11 @@
   "grid": {"x0": 0, "y0": 0, "cell": 128, "cols": "ABCDEFGH", "rows": 8},
   "numbering": {"mode": "source"},
   "categories": [
-    {"category": "Snow globe", "letter": "G", "name": "Snow globes", "title": "Snow globe", "color": [120, 200, 255], "shape": "square"},
-    {"category": "Skill book", "letter": "B", "name": "Skill books", "title": "Skill book", "color": [240, 190, 60], "shape": "circle"},
-    {"category": "Skill magazine", "letter": "M", "name": "Skill magazines", "title": "Skill magazine", "color": [235, 130, 70], "shape": "circle"},
-    {"category": "Unique weapon", "letter": "W", "name": "Unique weapons", "title": "Unique weapon", "color": [225, 90, 90], "shape": "square"},
-    {"category": "Unique armour", "letter": "A", "name": "Unique armour", "title": "Unique armour", "color": [100, 205, 165], "shape": "circle"}
+    {"category": "Snow globe", "letter": "G", "icon": "snow-globe", "name": "Snow globes", "title": "Snow globe", "color": [120, 200, 255]},
+    {"category": "Skill book", "letter": "B", "icon": "book", "name": "Skill books", "title": "Skill book", "color": [240, 190, 60]},
+    {"category": "Skill magazine", "letter": "M", "icon": "magazine", "name": "Skill magazines", "title": "Skill magazine", "color": [235, 130, 70]},
+    {"category": "Unique weapon", "letter": "W", "icon": "revolver", "name": "Unique weapons", "title": "Unique weapon", "color": [225, 90, 90]},
+    {"category": "Unique armour", "letter": "A", "icon": "armor", "name": "Unique armour", "title": "Unique armour", "color": [100, 205, 165]}
   ],
   "fields": {"source_url": "source_url"},
   "spoilers": [
@@ -56,7 +56,7 @@
   "style": {"sidebar_width": 360, "map_bg": "#101010"},
   "text": {
     "title": "Fallout: New Vegas collectible map",
-    "subtitle": "Skill books, snow globes, skill magazines, unique weapons and unique armour. A dot appears only where a source gave a position.",
+    "subtitle": "Skill books, snow globes, skill magazines, unique weapons and unique armour. An icon appears only where a source gave a position.",
     "credit": "Positions: srt4rulez/fallout-new-vegas-interactive-map (MIT License, Copyright (c) 2020 Jake Dennison), github.com/srt4rulez/fallout-new-vegas-interactive-map. Location wording: adapted from the Fallout Wiki on Fandom (fallout.fandom.com), licensed CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0/); the map's location text here is shared under the same licence. Base picture: the game's world-map artwork as used there, fetched onto this machine by extract_tools/fetch_fnv_map_image.py and not shipped with the guide.",
     "source_link": "Fallout wiki page"
   },
