@@ -31,7 +31,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-
 | Caesar's Legion | 15 / 50 / 100 |
 | Followers of the Apocalypse | 8 / 25 / 50 |
 | Great Khans | 5 / 15 / 30 |
-| Powder Gangers | 5 / 15 / 50 |
+| Powder Gangers | 5 / 15 / 30 |
 | NCR | 12 / 40 / 80 |
 | White Glove Society | 2 / 5 / 10 |
 | Freeside | 11 / 35 / 70 |
@@ -115,8 +115,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · missable: yes · entity: fame-infamy · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 - Goodsprings deeds: Ghost Town Gunfight +12; Run Goodsprings Run -12.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: fame-infamy · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
-- Novac fame: Smiling Troublemaker or better, Jeannie May or Cliff Briscoe gives the free motel key (the guide's earlier text says Accepted: both kept); Good-Natured Rascal or better, Briscoe is 30% cheaper.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: fame-infamy · entity-status: unspecified_ [Contradicted across sources -- see notes]
+- Novac fame: Smiling Troublemaker or anything better (Accepted counts too), Cliff Briscoe gives the free motel key once Jeannie May is dead (the Fallout wiki names Jeannie May as a giver too); Good-Natured Rascal or better, Briscoe is 30% cheaper.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: fame-infamy · entity-status: unspecified_ [Single source -- verify · class:datamining]
 - Novac: a 10% discount at Mixed and Unpredictable or higher (the vendor is not named; the cell reads as garbled). Deeds: Andy and Charlie +4 (truth) or -4 (lie, Speech 60); The Screams of Brahmin +2 or +4; Come Fly With Me +12.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: fame-infamy · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 - The Strip fame: Smiling Troublemaker, Mr. Holdout charges inflated prices; Good-Natured Rascal or better, Mr. Holdout will not trade, and Chauncey or Marjorie sponsor an honorary White Glove Society membership (the quest Beyond the Beef).

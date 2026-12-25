@@ -87,13 +87,13 @@ _source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/
 - Counts: 7 Dead Money, 6 Honest Hearts, 4 Old World Blues and 13 Lonesome Road regular perks; German and Polish wiki pages copy the English requirements and are the same publication.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks 2026-12-09 · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:unspecified_
 
-### Regular perks with a source disagreement
+### Eye for Eye
 
-| Perk | DLC | Lvl | Requirements | Effect (both values) | tier |
+| Perk | DLC | Lvl | Requirements | Effect | tier |
 |---|---|---|---|---|---|
-| Eye for Eye | Honest Hearts | 20 | none | +10% damage per crippled limb (English page) against +25% per limb (German page) | dlc:honest-hearts |
+| Eye for Eye | Honest Hearts | 20 | none | +10% damage per crippled limb | dlc:honest-hearts |
 
-_source: https://fallout.fandom.com/wiki/Honest_Hearts, https://fallout.fandom.com/de/wiki/Honest_Hearts 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:honest-hearts_ [Contradicted across sources -- see notes]
+_source: Data/HonestHearts.esm (installed game files), https://fallout.fandom.com/wiki/Honest_Hearts, https://fallout.fandom.com/de/wiki/Honest_Hearts 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:honest-hearts_ [Single source -- verify · class:datamining]
 
 ## Companion perks (earned while the companion is in the party)
 
@@ -109,10 +109,10 @@ _source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/
 
 - Two companion perks name a story character or a twist and carry the story tier: Dead Money's companion perk In My Footsteps (companion God, xx013B26: traps do not trigger, stealth bonus) and Honest Hearts' Way of the Canaanite (companion Joshua Graham, xx00B2F5: lower spread and double critical chance with .45 Auto pistols).
 _source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/wiki/Honest_Hearts 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:dead-money_ [Single source -- verify · class:community-wiki]
-- Signal Interference (Dead Money, companion Christine, xx008A2E) raises the time you can stay in the signal fields by 50% on the English page and by 25% on the Polish page; both values are kept.
-_source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/pl/wiki/Krwawa_Forsa 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:dead-money_ [Contradicted across sources -- see notes]
-- ED-E repairs weapons "once per 13 hours" in SegmentNext's text, while the Camarader-E row above says once a day; these may be two different features and nothing settles it.
-_source: https://segmentnext.com/fallout-new-vegas/dlc-guide, https://fallout.fandom.com/wiki/Lonesome_Road_(add-on) 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:lonesome-road · entity: ed-e · entity-status: party_ [Contradicted across sources -- see notes]
+- Signal Interference (Dead Money, companion Christine, xx008A2E) raises the time before the collar goes off near a signal by 50% and gives a short grace period before it starts.
+_source: Data/DeadMoney.esm (installed game files), https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/pl/wiki/Krwawa_Forsa 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:dead-money_ [Single source -- verify · class:datamining]
+- ED-E's weapon repair is once a day and restores 25% of the condition (the Camarader-E perk text). The perk text calls the energy-cell option daily too, but the game's own timer for it is written as an hourly one, so it may come back sooner; not tried in play. SegmentNext's "once per 13 hours" is not in the perk.
+_source: Data/LonesomeRoad.esm (installed game files), https://segmentnext.com/fallout-new-vegas/dlc-guide, https://fallout.fandom.com/wiki/Lonesome_Road_(add-on) 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:lonesome-road · entity: ed-e · entity-status: party_ [Single source -- verify · class:datamining]
 > see npcs/ed-e.md for full summary
 
 ## Special and challenge perks
@@ -147,10 +147,10 @@ _source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/
 
 _source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/wiki/Lonesome_Road_(add-on), https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On) 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:lonesome-road_ [Single source -- verify · class:community-wiki]
 
-- Elijah's Ramblings (Dead Money, xx00D4A9; keep the holomessage after Veronica unlocks the perk) gives +50% melee critical damage on the English page; the in-game text wrongly says 150%, and the German page says +150%. Both values are kept.
-_source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/de/wiki/Dead_Money 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:dead-money_ [Contradicted across sources -- see notes]
-- Sierra Madre Martini (Dead Money, xx01039E; talk to Dean; recipe: 2 junk food, 1 tin can and 1 jar of Cloud residue) is described on the German page as a campfire item with +75 health, +4 EN, +2 ST and a 15% addiction chance. The result marked this Contradicted across sources, but the English value was not captured, so only the German value is held.
-_source: https://fallout.fandom.com/de/wiki/Dead_Money 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:dead-money_ [Contradicted across sources -- see notes]
+- Elijah's Ramblings (Dead Money, xx00D4A9; keep the holomessage after Veronica unlocks the perk) gives +50% melee critical damage: the perk multiplies it by 1.5, although its own text says 150% more.
+_source: Data/DeadMoney.esm (installed game files), https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/de/wiki/Dead_Money 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:dead-money_ [Single source -- verify · class:datamining]
+- Sierra Madre Martini (Dead Money, xx01039E; talk to Dean; recipe: 2 junk food, 1 tin can and 1 jar of Cloud residue) is a campfire item with +75 health, +4 EN and +2 ST for 240 s, and a 15% addiction chance (alcohol).
+_source: Data/DeadMoney.esm (installed game files), https://fallout.fandom.com/de/wiki/Dead_Money 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:dead-money_ [Single source -- verify · class:datamining]
 
 ## Implant perks (Old World Blues, bought at the Sink Auto-Doc)
 

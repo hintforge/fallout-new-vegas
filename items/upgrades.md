@@ -1,7 +1,7 @@
 # Fallout: New Vegas -- Upgrades
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** first pass 2026-12-08, gear pass 2026-12-09 (single researcher each)
 
 Level progression and the permanent upgrades the player can buy or find. Weapon mods are in the gear section below. **Not yet covered:** the experience table (no page was read and no research on it is scheduled).
@@ -25,7 +25,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapon_mods 2026-12-
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapon_mods 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 - Mods never spawn as loot in the base game and are not on NPCs or in merchants' weapons; the only source is purchase from stationary or traveling merchants (the page notes an exception in the last expansion's locations).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapon_mods 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
-- The Mod Machine achievement (attach 20 mods) counts attachments (installs), not distinct mods, by the page's wording; the page spells it "Mod Machine".
+- The Mod Master achievement (attach 20 mods) counts attachments (installs), not distinct mods, by the page's wording; some pages spell it "Mod Machine".
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapon_mods 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 ### Mods by weapon (the cross-table: weapon, then the mods that fit it)

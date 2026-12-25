@@ -1,11 +1,11 @@
 # Sections -- Quests behind the quest-named achievements
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** second pass 2026-12-08 (single researcher; most rows rest on the Fallout wiki's quest table, one publication)
 <!-- zipper 2026-12-09: accepted as design -- this file is the quest axis for the quest-named achievements; `achievements.md` is the achievement axis and holds the trigger entries. Do not merge. -->
 
-Navigation facts only: who starts each quest, which zones it passes through, and any access window the pages state. The first zone the Fallout wiki's quest table names is read as the start unless a note says otherwise. Point-of-no-return windows are given only where a page states one; for 18 of the 21 quests "none stated in pages read" is the honest answer because only one quest page (Ring-a-Ding-Ding!) was read in full. Solutions are not given. Achievement entries are in `achievements.md`.
+Navigation facts only: who starts each quest, which zones it passes through, and any access window the pages state. The first zone the Fallout wiki's quest table names is read as the start unless a note says otherwise. What makes a quest fail is stated in each achievement's `ponr-window` line in `achievements.md`; since 2026-12-24 those of the side quests and the president's visit come from the installed game's own quest scripts. Solutions are not given. Achievement entries are in `achievements.md`.
 
 ## Opening quests
 
@@ -77,7 +77,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_quests 2026-12-08 ·
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_quests 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · achievement: wild-card · achievement-hidden: unknown · trigger_type: branch · missable: yes_ [Single source -- verify · class:community-wiki]
 - **You'll Know It When It Happens** -- the giver depends on the arc (Yes Man, Ranger Grant or Mr. House); it takes place at Hoover Dam. No window is stated.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_quests 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · achievement: youll-know-it-when-it-happens · achievement-hidden: unknown · trigger_type: discovery_ [Single source -- verify · class:community-wiki]
-- **All or Nothing, Veni, Vidi, Vici, Eureka! and No Gods, No Masters** -- the four final quests, set at Hoover Dam (the general's compound), the Legate's camp and Lucky 38; the Legate's camp is reachable only while these quests are open. The page lists their givers positionally only (Mr. House, the Legate, the general, Yes Man), so All or Nothing and No Gods, No Masters stay unmatched to a giver or an arc (see `achievements.md`).
+- **All or Nothing, Veni, Vidi, Vici, Eureka! and No Gods, No Masters** -- the four final quests, set at Hoover Dam (the general's compound), the Legate's camp and Lucky 38; the Legate's camp is reachable only while these quests are open. Mr. House gives All or Nothing, Yes Man gives No Gods, No Masters, the Legion's line ends in Veni, Vidi, Vici and the NCR's in Eureka! (see `achievements.md`).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_quests, https://steamcommunity.com/sharedfiles/filedetails/?id=200499325 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · achievement: all-or-nothing, no-gods-no-masters, veni-vidi-vici, eureka · achievement-hidden: unknown, unknown, unknown, unknown · trigger_type: branch, branch, branch, branch · missable: yes_ [Confirmed: 2 sources, 1 language]
-- **Arizona Killer** sits inside the Legion arc; the Hoover Dam key may come from "the NCR engineer assassin" during it. Its own giver, zones and window were not read.
+- **Arizona Killer** sits inside the Legion arc; the Hoover Dam key may come from "the NCR engineer assassin" during it. Caesar gives it, or Lucius if Caesar is dead; it plays at the dam's visitor center. What fails it: `achievements.md`.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_keys 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · achievement: arizona-killer · achievement-hidden: unknown · trigger_type: discovery_ [Single source -- verify · class:community-wiki]

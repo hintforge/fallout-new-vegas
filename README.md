@@ -56,7 +56,6 @@ Lines that rest on one publication say so.
 
 ## What is not here
 
-- 25 add-on achievement names were not checked against the live Steam list, and 5 add-on and 3 base-game achievements are deferred (no resolved trigger yet).
 - One conflict is open: whether the Ring-a-Ding-Ding reset also clears fame.
 - Not covered: support items, quest walkthroughs, build guides, the experience table and add-on gear stats.
 

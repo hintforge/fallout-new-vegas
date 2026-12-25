@@ -1,7 +1,7 @@
 # Nav -- Old World Blues (add-on)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** 2026-12-09 (one researcher; the Fallout wiki family counts as one publication and SegmentNext adds a second for some rows; the German page was read truncated)
 
 **Type:** paid add-on, a walled region (Big MT) entered from the base-game map
@@ -60,8 +60,8 @@ Main chain, then the research-site quests. The order of the three X quests is no
 
 _source: https://fallout.fandom.com/wiki/Old_World_Blues_(add-on), https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On) 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:old-world-blues_ [Single source -- verify · class:community-wiki]
 
-- Each Think Tank doctor's quest counts as "1 of 3 required votes" for the peaceful route to the finale. The page lists four doctors with that note but says three votes are needed. SegmentNext says the Think Tank can be talked down (Speech 75, or high Medicine or Science), bypassed by finishing the four doctors' side quests, or fought. The counts disagree and both are kept.
-_source: https://fallout.fandom.com/wiki/Old_World_Blues_(add-on), https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:old-world-blues_ [Contradicted across sources -- see notes]
+- Four Think Tank doctors can speak up for you at the end (O, 8, Borous, Dala), and the game counts them: with one or two Klein silences them, with three or more he meets a mutiny. So three of the four are enough. SegmentNext adds that the Think Tank can also be talked down (Speech 75, or high Medicine or Science) or fought.
+_source: Data/OldWorldBlues.esm (installed game files), https://fallout.fandom.com/wiki/Old_World_Blues_(add-on), https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:old-world-blues_ [Single source -- verify · class:datamining]
 
 ## Zones
 
@@ -90,7 +90,7 @@ _source: https://fallout.fandom.com/wiki/Old_World_Blues_(add-on) 2026-12-09 · 
 | 4 | Optional: the Sink upgrade quests, Higgs Village, Little Yangtze, Cuckoo's Nest and other sites. | dlc:old-world-blues |
 | 5 | A pylon fence around Big MT blocks leaving until the main quest is done. | dlc:old-world-blues |
 | 6 | Dome inhabitant: Repair 75, Science 50 or Speech 65 gets him to listen; taking down the force field needs the Sonic Emitter Upgrade quest. | story |
-| 7 | Sink upgrades come from personality and appliance holotapes; where they are was not read. | dlc:old-world-blues |
+| 7 | Sink upgrades come from personality and appliance holotapes; the ten personality holotapes are listed in `items/collectibles.md`, the upgrade holotapes were not read. | dlc:old-world-blues |
 
 _source: https://fallout.fandom.com/wiki/Old_World_Blues_(add-on), https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:old-world-blues_ [Confirmed: 2 sources, 1 language]
 

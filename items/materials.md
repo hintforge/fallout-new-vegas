@@ -186,9 +186,9 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_crafting, https://ww
 | Weapon repair kit | scrap electronics 1, scrap metal 2, wonderglue 1, wrench 1 | scrap electronics 3, scrap metal 3, wrench 2, wonderglue 2 | none |
 | .357 breakdown lead | 14 | 15 | none |
 
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_crafting, https://www.supercheats.com/guides/fallout-new-vegas/recipes 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
-- Both values are kept: the first column is the Fallout wiki, the second SuperCheats, a 2010-era user-submitted guide. SuperCheats may label skills differently ("MED" and "Survival" for rows the wiki gives as Science). The base-game patch (1.4.0.525) values were not checked against game data.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_crafting, https://www.supercheats.com/guides/fallout-new-vegas/recipes 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_crafting, https://www.supercheats.com/guides/fallout-new-vegas/recipes 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
+- The installed game has the first column (the Fallout wiki's) in every row: the skills and the component counts. SuperCheats is a 2010-era user-submitted guide. The weapon repair kit also needs 1 duct tape, and one Atomic cocktail recipe yields 4.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_crafting, https://www.supercheats.com/guides/fallout-new-vegas/recipes 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 
 ### DLC and item-pack recipes seen (names only, not researched)
 

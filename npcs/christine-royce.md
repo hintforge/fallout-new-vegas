@@ -20,8 +20,8 @@ _source: https://fallout.fandom.com/wiki/Dead_Money 2026-12-09 · capture: brows
 
 ## Capabilities
 
-- Companion perk Signal Interference raises the time you can stay in the signal fields by 50% (English page) or 25% (Polish page); the special perk Coin Operator comes from talking to her (a chip recipe: 1 fission battery and 2 scrap metal make 50 chips). Rows: `items/abilities_dlc.md`.
-_source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/pl/wiki/Krwawa_Forsa 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:dead-money · entity: christine-royce · entity-status: party_ [Contradicted across sources -- see notes]
+- Companion perk Signal Interference raises the time before the collar goes off near a signal by 50% and gives a short grace period before it starts; the special perk Coin Operator comes from talking to her (a chip recipe: 1 fission battery and 2 scrap metal make 50 chips). Rows: `items/abilities_dlc.md`.
+_source: Data/DeadMoney.esm (installed game files), https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/pl/wiki/Krwawa_Forsa 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:dead-money · entity: christine-royce · entity-status: party_ [Single source -- verify · class:datamining]
 
 ## Ending
 

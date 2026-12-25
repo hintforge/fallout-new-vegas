@@ -27,8 +27,8 @@ _source: https://fallout.fandom.com/wiki/Karma_(Fallout:_New_Vegas), https://fal
 
 ## Missability
 
-- Cass leaves the party at Evil Karma; the warning rule is disputed (see `npcs/cass.md`).
-_source: https://fallout.fandom.com/wiki/Karma_(Fallout:_New_Vegas) 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: karma · entity-status: unspecified_ [Contradicted across sources -- see notes]
+- Cass leaves the party over bad Karma at -250, after warnings at -100 and -175 (see `npcs/cass.md`).
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Karma_(Fallout:_New_Vegas) 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: karma · entity-status: unspecified_ [Single source -- verify · class:datamining]
 
 ## See also
 

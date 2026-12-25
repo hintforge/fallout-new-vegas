@@ -65,7 +65,7 @@ _source: https://www.gamebanshee.com/falloutnewvegas/locations/goodsprings.php, 
 
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, https://steamcommunity.com/sharedfiles/filedetails/?id=200499325, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_endings 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · missable: yes_ [Single source -- verify · class:community-wiki]
 
-Also noted but not yet a full entry: Cass leaves the party at Evil Karma (`npcs/cass.md`; the warning rule is disputed), and companions can die in Hardcore mode (`mechanics.md`).
+Also noted but not yet a full entry: Cass leaves the party at -250 Karma, after warnings at -100 and -175 (`npcs/cass.md`), and companions can die in Hardcore mode (`mechanics.md`).
 
 ## Add-on missables
 

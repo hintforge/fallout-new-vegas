@@ -36,8 +36,8 @@ _source: https://fallout.fandom.com/wiki/Courier's_Stash, https://segmentnext.co
 
 _source: https://fallout.fandom.com/wiki/Courier's_Stash, https://store.steampowered.com/api/appdetails?appids=22470 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: dlc:item-packs_ [Confirmed: 2 sources, 1 language]
 
-- Which pack holds which gun is contested. The Courier's Stash page and the Steam description give: Caravan = Sturdy caravan shotgun, Classic = Weathered 10mm pistol, Mercenary = Mercenary's grenade rifle, Tribal = Broad machete (as the table above). The Fallout wiki's unique-weapons page says instead that the shotgun, machete and grenade rifle come "with Courier's Stash or the Classic Pack". Both are kept; the table matches the Steam text.
-_source: https://fallout.fandom.com/wiki/Courier's_Stash, https://store.steampowered.com/api/appdetails?appids=22470, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: dlc:item-packs_ [Contradicted across sources -- see notes]
+- Which pack holds which gun, from the pack files themselves: Caravan = Sturdy caravan shotgun, Classic = Weathered 10mm pistol, Mercenary = Mercenary's grenade rifle, Tribal = Broad machete (as the table above). The Fallout wiki's unique-weapons page gives a different split; it does not match the game.
+_source: Data/CaravanPack.esm, ClassicPack.esm, MercenaryPack.esm, TribalPack.esm (installed game files), https://fallout.fandom.com/wiki/Courier's_Stash, https://store.steampowered.com/api/appdetails?appids=22470, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: dlc:item-packs_ [Single source -- verify · class:datamining]
 - The Weathered 10mm pistol takes the generic 10mm pistol's mods; the Mercenary's grenade rifle takes only the long-barrel mod.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: dlc:item-packs_ [Single source -- verify · class:community-wiki]
 
@@ -58,22 +58,22 @@ _source: https://fallout.fandom.com/wiki/Gun_Runners'_Arsenal 2026-12-09 · capt
 
 ### Counts that differ between pages
 
-| Measure | Steam | Fallout wiki | SegmentNext |
+| Measure | Game files | Steam | Fallout wiki | SegmentNext |
 |---|---|---|---|
-| new weapons | 27 | 38 weapon entries, of which 12 are variants of base weapons (38 minus 12 is 26) | not stated |
-| weapon mods | 40 | 40 | not stated |
-| ammo types | 29 | 27 | not stated |
-| recipes | 18 | not read | not stated |
-| challenges | "over twenty" | 21 | 25 |
-| achievements | 5 | 5 | not stated |
+| new weapons | 38 named (12 of them versions of base weapons, 26 new) | 27 | 38 weapon entries, of which 12 are variants of base weapons (38 minus 12 is 26) | not stated |
+| weapon mods | not counted | 40 | 40 | not stated |
+| ammo types | 27 | 29 | 27 | not stated |
+| recipes | 18 | 18 | not read | not stated |
+| challenges | 21 | "over twenty" | 21 | 25 |
+| achievements | not counted | 5 | 5 | not stated |
 
-_source: https://store.steampowered.com/api/appdetails?appids=72840, https://fallout.fandom.com/wiki/Gun_Runners'_Arsenal, https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:gun-runners-arsenal_ [Contradicted across sources -- see notes]
+_source: Data/GunRunnersArsenal.esm (installed game files), https://store.steampowered.com/api/appdetails?appids=72840, https://fallout.fandom.com/wiki/Gun_Runners'_Arsenal, https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:gun-runners-arsenal_ [Single source -- verify · class:datamining]
 
 ### Arsenal ammunition (the Fandom page lists 27 entries)
 
 - .50 MG explosive; 12 gauge 4/0 buck, 4/0 buck magnum (hand load), Dragon's Breath, flechette, pulse slug; 12.7mm (hand load); 20 gauge 3/0 buck, 3/0 buck magnum (hand load), pulse slug; 25mm grenade plasma, pulse and timed; 40mm grenade plasma and pulse; 5.56mm match (hand load); 5mm JSP (hand load); 9mm JHP (hand load); optimized electron charge pack, energy cell, flamer fuel and microfusion cell; mini nukes (Big Kid, low yield, timed, Tiny Tots); hive missile. The page lists a 9mm JHP hand load and no 10mm JHP, so the 10mm JHP hand load an earlier page showed with an add-on ID is probably this 9mm load (unverified). Vendors, recipes, bench and component lists, and Hardcore effects were not read. The developer is quoted saying the ammo subtypes are not dropped in the world, so the subsystem stays optional.
 _source: https://fallout.fandom.com/wiki/Gun_Runners'_Arsenal 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:gun-runners-arsenal_ [Single source -- verify · class:community-wiki]
-- What the Arsenal changes in the base game: new vendor stock, 18 recipes (Steam only), one perk and 21 challenges (the Fandom figure).
-_source: https://fallout.fandom.com/wiki/Gun_Runners'_Arsenal, https://store.steampowered.com/api/appdetails?appids=72840 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:gun-runners-arsenal_ [Contradicted across sources -- see notes]
+- What the Arsenal changes in the base game: new vendor stock, 18 recipes, one perk (Mad Bomber) and 21 challenges.
+_source: Data/GunRunnersArsenal.esm (installed game files), https://fallout.fandom.com/wiki/Gun_Runners'_Arsenal, https://store.steampowered.com/api/appdetails?appids=72840 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:gun-runners-arsenal_ [Single source -- verify · class:datamining]
 
 The five Arsenal achievements are in `achievements.md`.

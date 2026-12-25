@@ -60,12 +60,12 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, http
 
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-| Weapon (type) | Sources disagree on |
+| Weapon (type) | Where (checked in the game files) |
 |---|---|
-| Lucky (.357 revolver) | the Fallout wiki, GameBanshee, the Steam guide and a speedrun route put it in a locked floor safe (Hard, Lockpick 75) behind the counter of the Bison Steve Hotel gift shop in Primm; Game8, StrategyWiki and the official guide transcript put it in the Vikki and Vance Casino cashier floor safe (the Fallout wiki's page says that placement is wrong) |
-| Gobi Campaign scout rifle | at the Sniper's Nest north-west of Cottonwood Cove; the container is called a gun case (Fallout wiki), a footlocker (StrategyWiki, the Steam guide, a speedrun route) or a weapon box (the Fallout wiki's housing page); all agree on Very Hard, Lockpick 100, no key; failing a Force Lock on it loses the rifle unless an earlier save is loaded |
+| Lucky (.357 revolver) | in the floor safe (Hard, Lockpick 75) of the Bison Steve Hotel in Primm, behind the gift shop counter; it is not in the Vikki and Vance casino |
+| Gobi Campaign scout rifle | in the Gun Case at the Sniper's Nest north-west of Cottonwood Cove; Very Hard, Lockpick 100, no key; failing a Force Lock on it loses the rifle unless an earlier save is loaded |
 
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, https://game8.co/games/Fallout-New-Vegas/archives/454153, https://steamcommunity.com/sharedfiles/filedetails/?id=200499325, https://fallout.fandom.com/wiki/Lucky_(Fallout:_New_Vegas), https://fallout.fandom.com/wiki/Gobi_Campaign_scout_rifle, https://www.gamebanshee.com/falloutnewvegas/locations/primm.php, https://www.speedrun.com/fallout_nv/guides/40hhg, https://strategywiki.org/wiki/Fallout:_New_Vegas/Unique_Weapons 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, https://game8.co/games/Fallout-New-Vegas/archives/454153, https://steamcommunity.com/sharedfiles/filedetails/?id=200499325, https://fallout.fandom.com/wiki/Lucky_(Fallout:_New_Vegas), https://fallout.fandom.com/wiki/Gobi_Campaign_scout_rifle, https://www.gamebanshee.com/falloutnewvegas/locations/primm.php, https://www.speedrun.com/fallout_nv/guides/40hhg, https://strategywiki.org/wiki/Fallout:_New_Vegas/Unique_Weapons 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:datamining]
 
 ### Mention a quest, character or foe (spoiler: progression)
 
@@ -110,13 +110,13 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, http
 
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-| Weapon (type) | Sources disagree on |
+| Weapon (type) | Where (checked in the game files) |
 |---|---|
-| Dinner Bell (hunting shotgun) | the Fallout wiki, the Steam guide, StrategyWiki and a speedrun route say a reward from Red Lucy in The Thorn after the quest Bleed Me Dry (Deathclaw eggs); Game8 (read in the first research pass) says inside the shack at the Old Nuclear Test Site; the second research pass could not re-read the Game8 page (HTTP 403), so the disagreement stands |
-| YCS/186 (Gauss rifle) | carried by a mercenary at the camp east of Brooks tumbleweed ranch per the Fallout wiki, north per Game8 and the Steam guide; impossible with the Wild Wasteland trait (the alien blaster replaces it) |
-| Ranger Sequoia | Chief Hanlon at Camp Golf (steal his ammo, wait about 24 hours, pickpocket him; or it drops if he dies in the quest Return to Sender); NCR Veteran Rangers also carry it from level 16. The Fallout wiki has a page for it as a normal weapon, the Steam guide lists it among the unique weapons, and StrategyWiki's unique list and the Fallout wiki's unique-weapons list do not; whether it counts as unique is the open point | 
+| Dinner Bell (hunting shotgun) | Red Lucy in The Thorn gives it as the last reward of the quest Bleed Me Dry; no copy is placed anywhere in the world |
+| YCS/186 (Gauss rifle) | carried by a mercenary leader in a camp due east of Brooks tumbleweed ranch; impossible with the Wild Wasteland trait (the alien blaster replaces it) |
+| Ranger Sequoia | Chief Hanlon at Camp Golf carries one (steal his ammo, wait about 24 hours, pickpocket him; or it drops if he dies in the quest Return to Sender); NCR Veteran Rangers also carry it from level 16. It is a normal weapon, not a unique one: the rangers' ordinary weapon lists hand it out |
 
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, https://game8.co/games/Fallout-New-Vegas/archives/454153, https://steamcommunity.com/sharedfiles/filedetails/?id=200499325, https://fallout.fandom.com/wiki/Ranger_Sequoia, https://strategywiki.org/wiki/Fallout:_New_Vegas/Unique_Weapons 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Contradicted across sources -- see notes]
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, https://game8.co/games/Fallout-New-Vegas/archives/454153, https://steamcommunity.com/sharedfiles/filedetails/?id=200499325, https://fallout.fandom.com/wiki/Ranger_Sequoia, https://strategywiki.org/wiki/Fallout:_New_Vegas/Unique_Weapons 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:datamining]
 
 ### Tied to a story character or the final stage (spoiler: story)
 
@@ -196,7 +196,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons 2026-12-09 �
 | Name | Dmg | DPS | AP | ST | Skill | Ammo | Wt | Val | Cond | Crit | Spread | RoF | Cap |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 9mm SMG | 14 | 154 | 20 | 3 | 25 | 9mm | 4 | 850 | 2745 | x0.06 / 14 | 1.5 | 11 | 30 |
-| 10mm SMG | 19 | 171 | 22 | 5 | 50 | 10mm | 5 | 2370 | 2495 | x0.08 / 19 | 2.2 | 9 | 30 |
+| 10mm SMG | 19 | 171 | 22 | 5 | 50 | 10mm | 5 | 2375 | 2495 | x0.08 / 19 | 2.2 | 9 | 30 |
 | 12.7mm SMG (base; a GRA variant exists) | 36 | 324 | 24 | 6 | 100 | 12.7mm | 5 | 5100 | 2495 | x0.08 / 36 | 2.0 | 9 | 21 |
 | Silenced .22 SMG | 10 | 110 | 19 | 2 | 50 | .22LR | 8 | 1850 | 4995 | x0.23 / 20 | 2.0 | 11 | 180 |
 
@@ -211,7 +211,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons 2026-12-09 �
 | Lever-action shotgun | 48 (6.9x7) | 84.9 | 25 | 4 | 50 | 20 gauge | 3 | 2000 | 495 | x1 / 7 | 1.9 | 1.8 | 5 |
 | Riot shotgun | 67 (9.5x7) | 268 | 17 | 7 | 100 | 12 gauge | 5 | 5500 | 870 | x1 / 10 | 2.5 | 4.0 | 12 |
 | Sawed-off shotgun (improved holdout) | 100 (7.1x14) | 28.2 | 37 | 4 | 50 | 12 gauge | 4 | 1950 | 395 | x1 / 7 | 4.0 | 2.34 | 2 (1) |
-| Single shotgun | 50 (7.1x7) | 20.9 | 50 | 5 | 0 | 20 gauge | 7 | 175 | 995 | x1 / 7 | 1.4 | 2.6 | 1 |
+| Single shotgun | 50 (7.1x7) | 20.9 | 45 | 5 | 0 | 20 gauge | 7 | 175 | 995 | x1 / 7 | 1.4 | 2.6 | 1 |
 
 Damage is shown as total (per-pellet x pellets), as the page prints it.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
@@ -296,7 +296,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons 2026-12-09 �
 
 | Name | Type | Dmg | DPS | AP | ST | Skill | Wt | Val | Cond | Crit | RoF |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Bumper sword | bladed | 32 | 45.5 | 38 | 8 | 50 | 12 | 2500 | 1495 | x1 / 32 | 1.42 |
+| Bumper sword | bladed | 32 | 45.5 | 38 | 8 | 50 | 12 | 2500 | 1495 | x1 / 32 | 1.35 |
 | Chainsaw (page: ignores DR/DT) | bladed | 80 | 80 | 65 | 7 | 75 | 20 | 2800 | 7995 | x1 / 83 | 1 |
 | Cleaver (improved holdout) | bladed | 7 | 17.8 | 22 | 2 | 0 | 2 | 20 | 1245 | x1 / 7 | 2.54 |
 | Combat knife (improved holdout) | bladed | 15 | 48.5 | 17 | 3 | 50 | 1 | 500 | 445 | x2 / 15 | 3.23 |
@@ -310,7 +310,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons 2026-12-09 �
 | Straight razor (normal holdout) | bladed | 5 | 18.5 | 18 | 1 | 0 | 1 | 35 | 370 | x2 / 10 | 3.69 |
 | Switchblade (normal holdout) | bladed | 7 | 14 | 18 | 1 | 25 | 1 | 35 | 495 | x2 / 11 | 2 |
 | Thermic lance (ignores DR/DT) | bladed | 100 | 100 | 65 | 7 | 100 | 20 | 5500 | 9995 | x1 / 103 | 1 |
-| 9 iron | blunt | 17 | 40.3 | 22 | 2 | 25 | 3 | 55 | 295 | x1 / 17 | 2.37 |
+| 9 iron | blunt | 17 | 40.3 | 22 | 2 | 25 | 3 | 55 | 295 | x1 / 17 | 2.25 |
 | Baseball bat (a GRA variant exists) | blunt | 22 | 36.3 | 25 | 4 | 25 | 3 | 250 | 1995 | x1 / 22 | 1.65 |
 | Cattle prod | blunt | 5 | 11.5 | 28 | 4 | 75 | 3 | 450 | 2495 | x2 / 5 | 2.3 |
 | Dress cane | blunt | 22 | 50.8 | 27 | 2 | 50 | 3 | 40 | 245 | x1 / 35 | 2.3 |
@@ -321,8 +321,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons 2026-12-09 �
 | Rebar club | blunt | 42 | 50.4 | 40 | 9 | 50 | 9 | 500 | 1245 | x0.5 / 24 | 1.2 |
 | Rolling pin | blunt | 3 | 5.2 | 24 | 2 | 0 | 1 | 10 | 495 | x0 / 8 | 1.7 |
 | Shovel | blunt | 12 | 20.8 | 28 | 3 | 0 | 3 | 55 | 1495 | x3 / 20 | 1.7 |
-| Sledgehammer | blunt | 24 | 45.5 | 38 | 7 | 50 | 12 | 130 | 745 | x1 / 24 | 1.9 |
-| Super sledge | blunt | 70 | 105 | 38 | 8 | 100 | 20 | 5800 | 495 | x1 / 35 | 1.5 |
+| Sledgehammer | blunt | 24 | 45.5 | 38 | 7 | 50 | 12 | 130 | 745 | x1 / 24 | 1.8 |
+| Super sledge | blunt | 70 | 105 | 38 | 8 | 100 | 20 | 5800 | 495 | x1 / 35 | 1.58 |
 | Tire iron (improved holdout) | blunt | 15 | 34.6 | 27 | 3 | 0 | 3 | 40 | 995 | x1 / 15 | 2.3 |
 | Throwing hatchet | thrown | 20 | 17.6 | 22 | 1 | 25 | 2 | 20 | 0 | x1 / 20 | 0.88 |
 | Throwing knife (normal holdout) | thrown | 15 | 48.2 | 20 | 1 | 0 | 0.5 | 20 | 0 | x2 / 15 | 3.2 |
@@ -378,8 +378,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons, https://gam
 | Lever-action shotgun | ammo | 20 gauge | SegmentNext: 12 gauge; Game8: 20ga | none |
 | Gauss rifle | cells per shot | page capacity "5 (1)" | SegmentNext: "5 per shot" | none |
 
-Values are the Fallout wiki first, then Game8 (and SegmentNext where noted). Both values are kept; the conflict is unresolved. Likely cause: Game8 appears to list values for different base or add-on versions (its Plasma pistol 22 and Laser rifle 15 equal vanilla pre-patch or per-shot values); not resolved. For the Fat Man and Missile launcher the Game8 figures are a different field, not like-for-like.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons, https://game8.co/games/Fallout-New-Vegas/archives/453933, https://segmentnext.com/fallout-new-vegas/items/weapons 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+The installed game has the Fallout wiki's value in every row checked here (damage, critical multiplier, ammo and cells per shot; the unique weapons too), so use the first column. Game8's list does not match the patched game. For the Fat Man and Missile launcher the Game8 figures are a different field.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_weapons, https://game8.co/games/Fallout-New-Vegas/archives/453933, https://segmentnext.com/fallout-new-vegas/items/weapons 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 
 ### Where base weapons are sold or carried (what the pages gave)
 
@@ -421,7 +421,7 @@ Names are the guide's unique weapons (locations are in the tables above and not 
 | CZ57 Avenger | 13 | 390 | 25 | 10 | 100 | 5mm | 18 | 8500 | 7995 | progression |
 | Alien blaster (Wild Wasteland) | 75 | 131.3 | 20 | 1 | 75 | alien power cell | 2 | 4000 | 2495 | progression |
 | Euclid's C-Finder | 0 + 150 | 20.6 | 50 | 1 | 0 | ARCHIMEDES II charge | 15 | 1 | 3995 | progression |
-| Pew Pew | 75 | 150 | 35 | 1 | 0 | SEC | 3 | 2498 | 395 | progression |
+| Pew Pew | 75 | 150 | 35 | 1 | 0 | SEC | 3 | 2500 | 395 | progression |
 | Missing laser pistol (quest item) | 11 | 41.3 | 15 | 1 | 0 | SEC | 3 | 175 | 995 | progression |
 | Pulse gun | 5 + 250/+110 | 5.17 | 20 | 2 | 25 | SEC | 2 | 1800 | 495 | progression |
 | AER14 prototype | 35 | 105 | 20 | 3 | 25 | MFC | 8.5 | 2200 | 495 | none |

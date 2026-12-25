@@ -113,7 +113,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_traits 2026-12-08 ·
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_traits 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 - Fast Shot and Trigger Discipline together multiply to 0.8 x 1.2 = 0.96 on accuracy and speed (a 4% net loss). This is the guide's arithmetic from the two listed modifiers.
 _source: model analysis 2026-12-08 · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-- Traits are fixed after creation unless the Old World Blues Auto-Doc (DLC) re-assigns them once; the Fallout wiki traits page says the Skilled trait (DLC) stacks its +5 if re-picked, but no add-on source confirms it (see `items/abilities_dlc.md`). The six Old World Blues traits, with their effects, are in `items/abilities_dlc.md`.
+- Traits are fixed after creation unless the Old World Blues Auto-Doc (DLC) re-assigns them once; the Fallout wiki traits page says the Skilled trait (DLC) stacks its +5 if re-picked. The trait's own script adds the points and holds no step that takes them away again, which fits (read in the game files, not tried in play). The six Old World Blues traits, with their effects, are in `items/abilities_dlc.md`.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_traits 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:old-world-blues_ [Single source -- verify · class:community-wiki]
 
 ## Regular perks (base game)
@@ -216,21 +216,21 @@ _source: https://shazoo.ru/2010/10/16/2712/fallout-new-vegas-gajd-po-perkam 2026
 
 ### Perks with a source disagreement
 
-Where the Fallout wiki ("Nukapedia") and StrategyWiki differ on a detail, both values are kept.
+Where the Fallout wiki ("Nukapedia") and StrategyWiki differ, the installed game decided (read 2026-12-24).
 
 | Perk | Lvl | Ranks | Detail in dispute |
 |---|---|---|---|
-| Black Widow (female) / Lady Killer (male) | 2 | 1 | +10% damage against the opposite sex and special dialogue; StrategyWiki cross-assigns the pair, the Fallout wiki pairing is used here |
-| Cherchez La Femme (female) / Confirmed Bachelor (male) | 2 | 1 | +10% damage against the same sex and special dialogue; same cross-assignment issue |
-| Comprehension | 4 | 1 | requires IN 4; the Fallout wiki says +1 point per skill book and double for magazines; StrategyWiki says double for both |
-| Lead Belly | 6 | 1 | -50% radiation from food and water; the Fallout wiki requires EN 5 or Survival 40, StrategyWiki requires EN 5 |
-| Slayer | 24 | 1 | +30% melee and unarmed speed; the Fallout wiki requires AG 7 and Unarmed 90, StrategyWiki requires ST 7, AG 7 and Unarmed 90 |
-| Paralyzing Palm | 18 | 1 | requires Unarmed 70; paralyses for 30 s with a VATS unarmed attack (the Fallout wiki) or on a 30% chance (StrategyWiki) |
-| Laser Commander | 22 | 1 | requires Energy Weapons 90; +15% damage and +10% critical chance with lasers (the Fallout wiki); the Russian guide prints +15 |
+| Black Widow (female) / Lady Killer (male) | 2 | 1 | +10% damage against the opposite sex and special dialogue |
+| Cherchez La Femme (female) / Confirmed Bachelor (male) | 2 | 1 | +10% damage against the same sex and special dialogue |
+| Comprehension | 4 | 1 | requires IN 4; double the bonus from skill magazines and one extra point per skill book |
+| Lead Belly | 6 | 1 | requires EN 5 or Survival 40; -50% radiation from food and water |
+| Slayer | 24 | 1 | requires AG 7 and Unarmed 90 (no Strength needed); +30% melee and unarmed speed |
+| Paralyzing Palm | 18 | 1 | requires Unarmed 70; a V.A.T.S. unarmed attack with bare hands has a 30% chance to paralyse for 30 s |
+| Laser Commander | 22 | 1 | requires Energy Weapons 90; +15% damage and +10% critical chance with lasers |
 
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strategywiki.org/wiki/Fallout:_New_Vegas/Perks 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strategywiki.org/wiki/Fallout:_New_Vegas/Perks 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
-The Comprehension disagreement is logged in `limitations.md`. Machine Head's third rank cannot be reached (a game glitch), per both wikis.
+Machine Head's third rank cannot be reached (a game glitch), per both wikis.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strategywiki.org/wiki/Fallout:_New_Vegas/Perks 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
 Perks that add attack damage apply after the target's Damage Threshold, per the Fallout wiki.

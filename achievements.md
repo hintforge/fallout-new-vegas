@@ -1,14 +1,14 @@
 # Fallout: New Vegas -- Achievements
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **stub_source:** Steam
 **stub_fetched:** 2026-12-08
 **stub_count:** 75
-**recount:** partial -- 16 of 75 names seen on the live Steam page (2026-12-08); the other 59 names are `unverified against live platform list`.
-**coverage:** 75 achievements total. Base game 50: 47 resolved, 3 deferred (to a quest-page pass; named in their own entries), 0 unreachable. Add-ons 25 (including the 5 Gun Runners' Arsenal): 20 resolved, 5 deferred (3 with the trigger captured and the member list unread: Making Friends, ED-Ecated, Warhead Hunter; 2 with no resolved trigger: Restore Our Fortunes, In a Foreign Land), 0 unreachable. All 75: 67 resolved, 8 deferred, 0 unreachable. Coverage line: partially verified against live platform list (16 of 75); the 25 add-on names come from the Stage 0 stub list and agree with the Fandom wiki's list, but no live platform recount reached them.
+**recount:** complete -- all 75 names, their descriptions and hidden flags read 2026-12-24 from Steam's own achievement list for the game (local copy, app 22380).
+**coverage:** 75 achievements total, 75 resolved, 0 deferred, 0 unreachable (base game 50; add-ons 25, including the 5 of Gun Runners' Arsenal).
 <!-- zipper 2026-12-09: accepted as design -- entries here are the achievement axis (trigger type, condition); `sections/achievement_quests.md` is the quest axis (who starts the quest, zones, access window) for the quest-named entries and points back here. Do not merge. -->
-**hidden flag:** `unknown` for every entry (neither the Steam page nor the two achievement lists show hidden markers); the reader treats `unknown` as hidden. Trigger text is paraphrased, never copied from the platform.
+**hidden flag:** `no` for every entry: Steam marks none of the 75 as hidden (read 2026-12-24). A name can still be a spoiler, so each entry's `spoiler` line decides what is shown. Trigger text is paraphrased, never copied from the platform.
 
 ## Why this file exists
 
@@ -16,7 +16,7 @@ This file is the corpus's single source of truth for "what achievements does thi
 
 ## Notes on names
 
-- Two names differ between the Stage 0 stub list and the two achievement lists read in the first research pass (StrategyWiki and TrueAchievements): the stub's "Mod Master" is "Mod Machine" in both lists, and one quest-named achievement differs in capitalization (its entry, in the Branch section, records the stub spelling as an alias). Neither name appeared on the 16-name part of the Steam page that rendered, so the platform's own spelling is unverified; this file uses the lists' spelling.
+- Steam's own names are Mod Master and Render Unto Caesar (read 2026-12-24). StrategyWiki and TrueAchievements write "Mod Machine" for the first; this file kept that as the entry's id.
 - The stub list says 50 base-game names (worth 1,000 points) and 25 DLC names (worth 655).
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_trophies, https://www.trueachievements.com/game/Fallout-New-Vegas/achievements 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
@@ -27,7 +27,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### New Kid
 
 - **id:** new-kid
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** reach level 10
 - **missable:** no
@@ -41,7 +41,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Ain't That a Kick in the Head
 
 - **id:** aint-that-a-kick-in-the-head
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** finish the quest of the same name, the opening main quest; it starts in the Doc Mitchell house and runs through Goodsprings
 - **missable:** no
@@ -55,7 +55,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### They Went That-a-Way
 
 - **id:** they-went-that-a-way
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** finish the quest of the same name; given by Doc Mitchell, it passes through Primm, Nipton, Novac and Boulder City
 - **missable:** no (the quest can be skipped by walking straight to the Strip; the page does not say whether skipping it loses the achievement)
@@ -69,7 +69,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Ring-a-Ding-Ding
 
 - **id:** ring-a-ding-ding
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** finish the quest of the same name; it is given by a Great Khan named Jessup in Boulder City and passes through Boulder City and The Tops
 - **missable:** no for the achievement; the window below affects reputation and a unique pistol (story-tier)
@@ -83,7 +83,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### When We Remembered Zion
 
 - **id:** when-we-remembered-zion
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** arrive at Zion (the quest Arrival at Zion); 20 points
 - **missable:** unknown (no window stated)
@@ -98,7 +98,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Assemble Your Crew
 
 - **id:** assemble-your-crew
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** recruit all three companions of the add-on (the three Find Collar quests); 20 points
 - **missable:** unknown (a companion can die later; the window is not stated)
@@ -113,7 +113,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Having a Ball
 
 - **id:** having-a-ball
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** complete the gala event (the quest Trigger the Gala Event, at Campanas del Sol); 20 points
 - **missable:** unknown
@@ -128,22 +128,21 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### In a Foreign Land
 
 - **id:** in-a-foreign-land
-- **hidden:** unknown
-- **trigger_type:** progression (provisional)
-- **deferred-to:** a later pass
-- **trigger:** the page's description speaks of scouting the valley for signs of the White Legs; the place and quest were not read; 20 points
-- **missable:** unknown
+- **hidden:** no
+- **trigger_type:** progression
+- **trigger:** finish Daniel's four jobs in Zion (River Monsters, The Advance Scouts, The Grand Staircase, The Treacherous Road); it unlocks when the next quest, Gathering Storms, moves on; 20 points
+- **missable:** no (part of the add-on's main story)
 - **ponr-window:** not stated
 - **vector-binding:** `nav/honest-hearts.md`
-- **source:** https://fallout.fandom.com/wiki/Honest_Hearts 2026-12-09 [Single source -- verify · class:community-wiki]
+- **source:** installed game files (HonestHearts.esm), https://fallout.fandom.com/wiki/Gathering_Storms 2026-12-24 [Single source -- verify · class:datamining]
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
 - **spoiler:** dlc:honest-hearts
-- **notes:** deferred: the trigger container is unknown, and the trigger type is a placeholder.
+- **notes:** resolved 2026-12-24 from the quest script.
 ### Spinal-Tapped
 
 - **id:** spinal-tapped
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** acquire the X-8 audio sample during the quest X-8: High School Horror!; 20 points
 - **missable:** unknown (whether the X-8 quest is optional is not stated)
@@ -158,7 +157,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Cardiac Arrest!
 
 - **id:** cardiac-arrest
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** assemble and take the Stealth suit Mk II during the quest X-13: Attack of the Infiltrator!; 20 points
 - **missable:** unknown
@@ -173,7 +172,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Make Up Your Mind
 
 - **id:** make-up-your-mind
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** decide whether to recover or leave the courier's brain in the Forbidden Zone; both choices unlock it; 20 points
 - **missable:** no
@@ -188,7 +187,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Outsmarted
 
 - **id:** outsmarted
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** complete the add-on's main quest, Old World Blues; 35 points
 - **missable:** no
@@ -203,7 +202,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Hometown Hero
 
 - **id:** hometown-hero
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** progression
 - **trigger:** complete Lonesome Road; 30 points
 - **missable:** no
@@ -222,7 +221,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### The House Always Wins
 
 - **id:** the-house-always-wins
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** finish the quest of the same name, the Mr. House endgame
 - **missable:** yes
@@ -237,7 +236,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### For the Republic
 
 - **id:** for-the-republic
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** finish the quest of the same name; given by Dennis Crocker at the NCR Embassy, it passes through the NCR Embassy, Nellis, the Freeside King's School, the Hoover Dam offices, Red Rock Canyon, Gomorrah, Lucky 38 and Hidden Valley
 - **missable:** yes
@@ -252,7 +251,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Render Unto Caesar
 
 - **id:** render-unto-caesar
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** finish the quest of the same name; given by Caesar at the Fort, it passes through the Fort, Lucky 38, Nellis, Ultra-Luxe, the Hidden Valley bunker, Hoover Dam and the Legate's camp
 - **missable:** yes
@@ -267,7 +266,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Wild Card
 
 - **id:** wild-card
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** finish the quest of the same name; given through Yes Man at The Tops, it passes through The Tops, Lucky 38, the Fort, Gomorrah, Ultra-Luxe, Nellis, Red Rock Canyon, Hidden Valley and the El Dorado substation
 - **missable:** yes
@@ -282,21 +281,22 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### All or Nothing
 
 - **id:** all-or-nothing
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
-- **trigger:** finish the quest of the same name
+- **trigger:** finish the quest of the same name, Mr. House's version of the final battle; it follows part VIII of The House Always Wins
 - **missable:** yes
-- **ponr-window:** the Legate's camp is reachable only while the four final quests are open (the window is shared and was not tied to this quest)
+- **ponr-window:** the Legate's camp is reachable only while the four final quests are open; finishing one of the four ends the game, so each needs its own save from before the battle; everything that fails The House Always Wins closes it too
 - **vector-binding:** `sections/achievement_quests.md` (Faction-fork and Hoover Dam quests); `paths/faction_endgame.md`
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
 - **spoiler:** story
-- **notes:** deferred-to: a quest-page pass (the add-on pass did not cover base-game quests) (the page lists the four final quests' givers positionally only, so the quest's own giver, arc and zones are inference, not read).
+- **notes:** resolved 2026-12-24.
+- **source:** https://fallout.fandom.com/wiki/All_or_Nothing 2026-12-24 [Single source -- verify · class:community-wiki]
 
 ### Veni, Vidi, Vici
 
 - **id:** veni-vidi-vici
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** finish the quest of the same name, the Caesar's Legion endgame; it sits inside the Render Unto Caesar arc and ends at the Legate's camp
 - **missable:** yes
@@ -310,7 +310,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Eureka!
 
 - **id:** eureka
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** finish the quest of the same name, the NCR endgame; it is named inside the For the Republic arc and ends at the Legate's camp
 - **missable:** yes
@@ -324,21 +324,22 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### No Gods, No Masters
 
 - **id:** no-gods-no-masters
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
-- **trigger:** finish the quest of the same name
+- **trigger:** finish the quest of the same name, the Independent version of the final battle; Yes Man gives it after Wild Card: Finishing Touches
 - **missable:** yes
-- **ponr-window:** the Legate's camp is reachable only while the four final quests are open (the window is shared and was not tied to this quest)
+- **ponr-window:** the Legate's camp is reachable only while the four final quests are open; finishing one of the four ends the game, so each needs its own save from before the battle
 - **vector-binding:** `sections/achievement_quests.md` (Faction-fork and Hoover Dam quests); `paths/faction_endgame.md`
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
 - **spoiler:** story
-- **notes:** deferred-to: a quest-page pass (the add-on pass did not cover base-game quests) (the quest is not named inside the Independent arc row, which is cut off, and its giver is positional only).
+- **notes:** resolved 2026-12-24. Whether the president's visit went well does not matter for it.
+- **source:** https://fallout.fandom.com/wiki/No_Gods,_No_Masters 2026-12-24 [Single source -- verify · class:community-wiki]
 
 ### Cash Out
 
 - **id:** cash-out
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** kill the add-on's antagonist in the vault during the quest Heist of the Centuries (the Fandom wording of the achievement is "confront" him; the challenge version requires killing him); 30 points
 - **missable:** yes
@@ -354,7 +355,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Safety Deposit Box
 
 - **id:** safety-deposit-box
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** leave the antagonist alive and trapped in the vault; 40 points
 - **missable:** yes
@@ -370,7 +371,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### O Daughter of Babylon
 
 - **id:** o-daughter-of-babylon
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** crush the White Legs (the quest Crush the White Legs, with Three Marys); 30 points
 - **missable:** yes
@@ -386,7 +387,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### May My Hand Forget Its Skill
 
 - **id:** may-my-hand-forget-its-skill
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** evacuate Zion (the quest Flight from Zion, the Daniel side); 40 points
 - **missable:** yes
@@ -402,7 +403,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Condemned to Repeat It
 
 - **id:** condemned-to-repeat-it
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** branch
 - **trigger:** launch the missile from the Ashton silo in the quest The Launch; 20 points (the Fandom page shows a masked in-game description)
 - **missable:** yes
@@ -418,18 +419,17 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Restore Our Fortunes
 
 - **id:** restore-our-fortunes
-- **hidden:** unknown
-- **trigger_type:** branch (provisional)
-- **deferred-to:** a later pass
-- **trigger:** the page's description speaks of resupplying the Daniel side and the Sorrows tribe; the quest that does it was not read; 30 points
-- **missable:** unknown
+- **hidden:** no
+- **trigger_type:** progression
+- **trigger:** bring Daniel the supplies in the quest Deliverer of Sorrows, after Gone Fishin', Roadside Attraction and Tourist Trap; 30 points
+- **missable:** no (part of the add-on's main story)
 - **ponr-window:** not stated
 - **vector-binding:** `nav/honest-hearts.md`
-- **source:** https://fallout.fandom.com/wiki/Honest_Hearts 2026-12-09 [Single source -- verify · class:community-wiki]
+- **source:** installed game files (HonestHearts.esm), https://fallout.fandom.com/wiki/Deliverer_of_Sorrows 2026-12-24 [Single source -- verify · class:datamining]
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
 - **spoiler:** dlc:honest-hearts
-- **notes:** deferred: no resolved trigger. The branch type is a placeholder.
+- **notes:** resolved 2026-12-24 from the quest script. A second quest that fires it, Supply Train, was cut from the game.
 
 ## Mastery
 
@@ -438,7 +438,7 @@ _source: https://fallout.fandom.com/wiki/Hardcore_mode, https://strategywiki.org
 ### Hardcore
 
 - **id:** hardcore
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** mastery
 - **trigger:** finish the game from start to finish in Hardcore mode
 - **missable:** yes
@@ -456,7 +456,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Globe Trotter
 
 - **id:** globe-trotter
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** collection
 - **trigger:** find all seven base-game snow globes
 - **missable:** no
@@ -470,7 +470,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### The Whole Gang's Here
 
 - **id:** the-whole-gangs-here
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** collection
 - **trigger:** recruit every companion (the eight base-game companions)
 - **missable:** yes (inferred)
@@ -484,7 +484,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### The Courier Who Broke the Bank
 
 - **id:** the-courier-who-broke-the-bank
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** collection
 - **trigger:** get banned from the Strip's casinos by winning past each casino's chip threshold (Gomorrah 9,000, The Tops 10,000, Ultra-Luxe 15,000; the Primm and Freeside casinos have their own thresholds, 2,500 and 5,000)
 - **missable:** no (a ban only closes that casino's gambling; the pages read describe no in-game undo)
@@ -498,9 +498,8 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### Making Friends
 
 - **id:** making-friends
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** collection
-- **deferred-to:** a later pass (the member list)
 - **trigger:** reactivate all of the Sink's robotic assistants (a challenge counts 10) during the quest All My Friends Have Off Switches; 30 points
 - **missable:** unknown
 - **ponr-window:** not stated
@@ -509,12 +508,12 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
 - **spoiler:** dlc:old-world-blues
-- **notes:** trigger resolved; the member set is incomplete: the endings page names nine installable personalities and the tenth is not identified. [location inventory incomplete]
+- **notes:** resolved 2026-12-24: the tenth is the Central Intelligence Unit. All ten places: `items/collectibles.md` "Where the add-on achievement sets are".
 
 ### Rocket's Red Glare
 
 - **id:** rockets-red-glare
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** collection
 - **trigger:** buy all three upgrades for Red Glare (alpha strike, auto launcher, far sighting) at the Divide commissary terminals; 25 points
 - **missable:** unknown
@@ -529,9 +528,8 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 ### ED-Ecated
 
 - **id:** ed-ecated
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** collection
-- **deferred-to:** a later pass (board locations)
 - **trigger:** find all five eyebot upgrade circuit boards in the Divide (they raise the duplicate ED-E's companion perk); 20 points
 - **missable:** unknown
 - **ponr-window:** not stated
@@ -540,14 +538,13 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
 - **spoiler:** dlc:lonesome-road
-- **notes:** trigger resolved; where the five boards are was not read. [location inventory incomplete] The name is a spoiler (it names the companion).
+- **notes:** resolved 2026-12-24; one board needs Science 75. All five places: `items/collectibles.md` "Where the add-on achievement sets are". The name is a spoiler (it names the companion).
 
 ### Warhead Hunter
 
 - **id:** warhead-hunter
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** collection
-- **deferred-to:** a later pass (warhead positions)
 - **trigger:** detonate all 30 warheads in the Divide with the Laser Detonator; 30 points
 - **missable:** unknown
 - **ponr-window:** not stated
@@ -556,7 +553,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 - **enemy-tier:** 0
 - **puzzle-tier:** 0
 - **spoiler:** dlc:lonesome-road
-- **notes:** trigger resolved; the 30 positions were not read. [location inventory incomplete] A finite set, so collection and not threshold.
+- **notes:** resolved 2026-12-24; the installed game holds exactly 30. Places: `items/collectibles.md` "Where the add-on achievement sets are". A finite set, so collection and not threshold.
 
 ## Threshold
 
@@ -567,7 +564,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Up and Comer
 
 - **id:** up-and-comer
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** reach level 20
 - **missable:** no
@@ -581,7 +578,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### The Boss
 
 - **id:** the-boss
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** reach the base-game level cap, 30
 - **missable:** no
@@ -595,7 +592,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Crafty
 
 - **id:** crafty
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** craft 20 items
 - **missable:** no
@@ -606,10 +603,10 @@ The 24 entries in this section are all resolved. None is missable and none has a
 - **spoiler:** none
 - **notes:** resolved. Steam page name verified.
 
-### Mod Machine
+### Mod Master
 
 - **id:** mod-machine
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** install 20 weapon mods
 - **missable:** no
@@ -623,7 +620,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Walker of the Mojave
 
 - **id:** walker-of-the-mojave
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** discover 50 locations
 - **missable:** no
@@ -637,7 +634,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Master of the Mojave
 
 - **id:** master-of-the-mojave
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** discover 125 locations
 - **missable:** no
@@ -651,7 +648,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### You Run Barter Town
 
 - **id:** you-run-barter-town
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** sell goods worth 10,000 caps in total
 - **missable:** no
@@ -665,7 +662,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Blast Mastery
 
 - **id:** blast-mastery
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** deal 10,000 damage with energy weapons
 - **missable:** no
@@ -679,7 +676,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Love the Bomb
 
 - **id:** love-the-bomb
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** deal 10,000 damage with explosives
 - **missable:** no
@@ -693,7 +690,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Lead Dealer
 
 - **id:** lead-dealer
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** deal 10,000 damage with guns
 - **missable:** no
@@ -707,7 +704,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### No Tumbler Fumbler
 
 - **id:** no-tumbler-fumbler
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** pick 25 locks
 - **missable:** no
@@ -721,7 +718,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Stim-ply Amazing
 
 - **id:** stim-ply-amazing
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** heal 10,000 HP using stimpaks
 - **missable:** no
@@ -735,7 +732,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### New Vegas Samurai
 
 - **id:** new-vegas-samurai
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** deal 10,000 melee damage
 - **missable:** no
@@ -749,7 +746,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Jury Rigger
 
 - **id:** jury-rigger
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** repair 30 items
 - **missable:** no
@@ -763,7 +760,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Hack the Mojave
 
 - **id:** hack-the-mojave
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** hack 25 terminals
 - **missable:** no
@@ -777,7 +774,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Artful Pocketer
 
 - **id:** artful-pocketer
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** make 50 successful pickpockets
 - **missable:** no
@@ -791,7 +788,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Outstanding Orator
 
 - **id:** outstanding-orator
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** pass 50 speech challenges
 - **missable:** no
@@ -805,7 +802,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Desert Survivalist
 
 - **id:** desert-survivalist
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** heal 10,000 HP with food
 - **missable:** no
@@ -819,7 +816,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Old-Tyme Brawler
 
 - **id:** old-tyme-brawler
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** deal 10,000 unarmed damage
 - **missable:** no
@@ -833,7 +830,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Know When to Fold Them
 
 - **id:** know-when-to-fold-them
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** win 3 Caravan games
 - **missable:** no
@@ -847,7 +844,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### One Armed Bandit
 
 - **id:** one-armed-bandit
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** make 10 slot-machine spins
 - **missable:** no
@@ -861,7 +858,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Little Wheel
 
 - **id:** little-wheel
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** make 10 roulette spins
 - **missable:** no
@@ -875,7 +872,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Double Down
 
 - **id:** double-down
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** play 10 blackjack hands
 - **missable:** no
@@ -889,7 +886,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Caravan Master
 
 - **id:** caravan-master
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** win 30 Caravan games
 - **missable:** no
@@ -903,7 +900,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Sierra Souvenir Aficionado
 
 - **id:** sierra-souvenir-aficionado
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** accrue 500 Sierra Madre chips; 30 points on the English and German pages, 40 on the Polish page
 - **missable:** no (not missable if you stay until the end)
@@ -918,7 +915,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Curios and Relics
 
 - **id:** curios-and-relics
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** deal 10,000 damage with unique Mojave weapons (cumulative; any unique weapon); 15 points
 - **missable:** no
@@ -933,7 +930,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Master of the Arsenal
 
 - **id:** master-of-the-arsenal
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** deal 10,000 damage with Gun Runners' Arsenal weapons; 25 points
 - **missable:** no
@@ -948,7 +945,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Up to the Challenge
 
 - **id:** up-to-the-challenge
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** complete any three one-star Gun Runners' Arsenal challenges (six are listed); 20 points
 - **missable:** no
@@ -963,7 +960,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Combat Veteran
 
 - **id:** combat-veteran
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** complete any three two-star Gun Runners' Arsenal challenges (eight are listed); 25 points
 - **missable:** no
@@ -978,7 +975,7 @@ The 24 entries in this section are all resolved. None is missable and none has a
 ### Pros Only
 
 - **id:** pros-only
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** threshold
 - **trigger:** complete any three three-star Gun Runners' Arsenal challenges (five are listed); 40 points
 - **missable:** no
@@ -999,7 +996,7 @@ Entries in this section are quest-named achievements classed as discovery (the r
 ### Ol' Buddy Ol' Pal
 
 - **id:** ol-buddy-ol-pal
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** recruit one companion
 - **missable:** yes (inferred; a companion can be lost or never met)
@@ -1013,11 +1010,11 @@ Entries in this section are quest-named achievements classed as discovery (the r
 ### Come Fly With Me
 
 - **id:** come-fly-with-me
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** finish the quest of the same name; it starts in Novac with Manny Vargas and passes through the REPCONN Test Site, the Gibson scrap yard and Clark Field
-- **missable:** unknown (no window stated)
-- **ponr-window:** none stated in pages read
+- **missable:** yes
+- **ponr-window:** fails if Jason Bright dies before the quest is finished, or if Chris Haversam dies before Bright's people move down to the rockets (read in the installed game's quest scripts, 2026-12-24)
 - **vector-binding:** `sections/achievement_quests.md` (Quests that need no faction choice); `nav/novac.md`; `nav/repconn.md`
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
@@ -1027,11 +1024,11 @@ Entries in this section are quest-named achievements classed as discovery (the r
 ### Talent Pool
 
 - **id:** talent-pool
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** finish the quest of the same name (Tommy Torini at the Aces Theater, The Tops)
-- **missable:** unknown (no window stated)
-- **ponr-window:** none stated; the Drifter gives the Mysterious Magnum after a Barter 50 dialogue check, and killing and looting him also works
+- **missable:** yes
+- **ponr-window:** until it is finished, it fails if Tommy Torini or any of the four performers dies (so killing the Lonesome Drifter for the Mysterious Magnum costs the achievement if the quest is still open), or if the Chairmen turn on you at The Tops' entrance (read in the installed game's quest scripts, 2026-12-24)
 - **vector-binding:** `sections/achievement_quests.md` (Quests that need no faction choice); `items/weapons.md` (Mysterious Magnum, Barter 50 check)
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
@@ -1041,11 +1038,11 @@ Entries in this section are quest-named achievements classed as discovery (the r
 ### Return to Sender
 
 - **id:** return-to-sender
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** finish the quest of the same name; it starts at Camp Forlorn Hope with Reyes and passes through the Ranger Stations A to F and Camp Golf
-- **missable:** unknown (the missable item is a unique rifle, not the achievement)
-- **ponr-window:** none stated for the achievement; the rifle drops from Chief Hanlon in this quest
+- **missable:** yes
+- **ponr-window:** fails if Sergeant Reyes dies before you are sent to Chief Hanlon, or if Hanlon dies after that and before you have dealt with him; the rifle Ranger Sequoia drops from Hanlon in this quest (read in the installed game's quest scripts, 2026-12-24)
 - **vector-binding:** `sections/achievement_quests.md` (Quests that need no faction choice); `items/weapons.md` (Ranger Sequoia)
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
@@ -1055,39 +1052,41 @@ Entries in this section are quest-named achievements classed as discovery (the r
 ### Arizona Killer
 
 - **id:** arizona-killer
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** finish the quest of the same name; the quest sits inside the Legion arc of the faction fork, and the Hoover Dam key may come from "the NCR engineer assassin" during it
-- **missable:** unknown
-- **ponr-window:** none stated; arc-level data only
+- **missable:** yes
+- **ponr-window:** fails if the president leaves the dam alive, if you leave or wait too long, if you kill a Ranger near the visitor center, if Cato Hostilius dies too early, or if the Legion has turned on you; if Colonel Moore was killed before, it fails the moment it starts
 - **vector-binding:** `sections/achievement_quests.md` (Faction-fork and Hoover Dam quests)
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
 - **spoiler:** story
-- **notes:** deferred-to: a quest-page pass (the add-on pass did not cover base-game quests) (the quest's own giver, zones and window were not read; the second research pass raised the tier from progression to story because the quest list places it in the Legion arc).
+- **notes:** resolved 2026-12-24 (the second research pass raised the tier from progression to story because the quest list places it in the Legion arc).
+- **source:** installed game files (FalloutNV.esm), https://fallout.fandom.com/wiki/Arizona_Killer 2026-12-24 [Single source -- verify · class:datamining]
 
 ### You'll Know It When It Happens
 
 - **id:** youll-know-it-when-it-happens
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** finish the quest of the same name
-- **missable:** unknown (no window stated)
-- **ponr-window:** none stated; the giver depends on the arc (Yes Man, Ranger Grant or Mr. House) and the quest takes place at Hoover Dam
+- **missable:** yes
+- **ponr-window:** fails if the president dies. On Mr. House's or the Independent path it can also fail before it starts: the NCR must see you as Accepted or better, or you are never let in to help. That does not cost you the ending, only this achievement. It takes place at Hoover Dam; Colonel Moore, Mr. House or Yes Man gives it
 - **vector-binding:** `sections/achievement_quests.md` (Faction-fork and Hoover Dam quests)
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
 - **spoiler:** story
 - **notes:** resolved in part (second pass, one publication: the arc-dependent giver and the place are read, the rest is not). It appears in several arcs and excludes nothing, so it stays discovery rather than branch.
+- **source:** installed game files (FalloutNV.esm), https://fallout.fandom.com/wiki/You'll_Know_It_When_It_Happens 2026-12-24 [Single source -- verify · class:datamining]
 
 ### G.I. Blues
 
 - **id:** gi-blues
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** finish the quest of the same name
-- **missable:** unknown (no window stated)
-- **ponr-window:** none stated; the quest opens the Ruined Store, and a Counterfeit Passport can be taken as the reward
+- **missable:** yes
+- **ponr-window:** fails if the King or Pacer dies before it is finished, or if one of the beaten locals dies before he has told you what he knows; the quest opens the Ruined Store, and a Counterfeit Passport can be taken as the reward (read in the installed game's quest scripts, 2026-12-24)
 - **vector-binding:** `sections/achievement_quests.md` (Quests that need no faction choice); `nav/freeside.md`
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
@@ -1097,11 +1096,11 @@ Entries in this section are quest-named achievements classed as discovery (the r
 ### That Lucky Old Sun
 
 - **id:** that-lucky-old-sun
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** finish the quest of the same name (HELIOS One, Ignacio Rivas)
-- **missable:** unknown (no window stated)
-- **ponr-window:** none stated; the outcome sets NCR or Followers fame (a story-tier claim)
+- **missable:** yes
+- **ponr-window:** fails if Fantastic dies before you have talked to him; the outcome sets NCR or Followers fame (a story-tier claim) (read in the installed game's quest scripts, 2026-12-24)
 - **vector-binding:** `sections/achievement_quests.md` (Quests that need no faction choice); `items/collectibles.md` (Big Book of Science reward, sb-science-3)
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
@@ -1111,11 +1110,11 @@ Entries in this section are quest-named achievements classed as discovery (the r
 ### Volare!
 
 - **id:** volare
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** finish the quest of the same name
 - **missable:** unknown (no window stated)
-- **ponr-window:** none stated; a rebreather is optional for the Lake Mead cave
+- **ponr-window:** the quest itself has no way to fail in the game's files, but it needs the people at Nellis on speaking terms with you; a rebreather is optional for the Lake Mead cave (read in the installed game's quest scripts, 2026-12-24)
 - **vector-binding:** `sections/achievement_quests.md` (Quests that need no faction choice); `nav/nellis-afb.md`
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
@@ -1125,11 +1124,11 @@ Entries in this section are quest-named achievements classed as discovery (the r
 ### The Legend of the Star
 
 - **id:** the-legend-of-the-star
-- **hidden:** unknown
+- **hidden:** no
 - **trigger_type:** discovery
 - **trigger:** finish the quest of the same name (Sunset Sarsaparilla headquarters, Festus, 50 star bottle caps)
-- **missable:** unknown (no window stated)
-- **ponr-window:** none stated; it needs 50 Star Bottle Caps and triggers the quest A Valuable Lesson
+- **missable:** no
+- **ponr-window:** nothing fails it in the game's files; it needs 50 Star Bottle Caps and triggers the quest A Valuable Lesson (read in the installed game's quest scripts, 2026-12-24)
 - **vector-binding:** `sections/achievement_quests.md` (Quests that need no faction choice); `items/collectibles.md` (Star Bottle Caps); `items/weapons.md` (Pew Pew)
 - **enemy-tier:** 1
 - **puzzle-tier:** 1

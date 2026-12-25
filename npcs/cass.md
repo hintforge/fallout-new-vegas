@@ -24,8 +24,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks, https://strat
 
 ## Missability
 
-- Cass leaves the party permanently at Evil Karma; whether there is a warning grace period is disputed (one passage says none, the karma page says warnings come at -100 and -150), so both are low confidence. See `mechanics.md` (Karma).
-_source: https://fallout.fandom.com/wiki/Karma_(Fallout:_New_Vegas) 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: cass · entity-status: party_ [Contradicted across sources -- see notes]
+- Cass leaves the party for good over bad Karma, after two warnings: the first at -100, the second at -175, and she goes at -250. See `mechanics.md` (Karma).
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Karma_(Fallout:_New_Vegas) 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: cass · entity-status: party_ [Single source -- verify · class:datamining]
 
 ## Quests
 

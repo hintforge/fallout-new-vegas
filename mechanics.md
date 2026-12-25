@@ -1,7 +1,7 @@
 # Fallout: New Vegas -- Mechanics Reference
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** first pass 2026-12-08, gear pass 2026-12-09 (single researcher each)
 <!-- zipper 2026-12-09: accepted as design -- the fame, infamy and karma sections here hold the full rules and tables; `reputation/fame-infamy.md` and `reputation/karma.md` are the reputation-class entity summaries that point back here. Both ways are cross-referenced; do not merge. -->
 
@@ -65,7 +65,7 @@ Fame and Infamy are separate pools per faction or town, each with levels 0 to 3.
 | Caesar's Legion | 15 / 50 / 100 |
 | Followers of the Apocalypse | 8 / 25 / 50 |
 | Great Khans | 5 / 15 / 30 |
-| Powder Gangers | 5 / 15 / 50 |
+| Powder Gangers | 5 / 15 / 30 |
 | NCR | 12 / 40 / 80 |
 | White Glove Society | 2 / 5 / 10 |
 | Freeside | 11 / 35 / 70 |
@@ -141,8 +141,8 @@ _source: https://fallout.fandom.com/wiki/Karma_(Fallout:_New_Vegas), https://fal
 > see reputation/karma.md for full summary
 > see npcs/mr-house.md for full summary
 
-- Cass leaves the party permanently at Evil Karma. The sources read disagree on the warning: one passage says there is no grace period, the karma page says warnings come at -100 and -150. Both statements are low confidence until the karma page is re-read in full.
-_source: https://fallout.fandom.com/wiki/Karma_(Fallout:_New_Vegas) 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: cass · entity-status: party_ [Contradicted across sources -- see notes]
+- Cass leaves the party for good over bad Karma, after two warnings: the first at -100, the second at -175, and she goes at -250.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Karma_(Fallout:_New_Vegas) 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: cass · entity-status: party_ [Single source -- verify · class:datamining]
 > see npcs/cass.md for full summary
 > see reputation/karma.md for full summary
 
@@ -183,7 +183,7 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_troph
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_trophies, https://www.trueachievements.com/game/Fallout-New-Vegas/achievements, https://strategywiki.org/wiki/Fallout:_New_Vegas/Perks 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: the-whole-gangs-here · achievement-hidden: unknown · trigger_type: collection_ [Confirmed: 2 sources, 1 language]
 - Crafty: craft 20 items.
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_trophies, https://www.trueachievements.com/game/Fallout-New-Vegas/achievements 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: crafty · achievement-hidden: unknown · trigger_type: threshold_ [Confirmed: 2 sources, 1 language]
-- Mod Machine (some lists call it Mod Master): install 20 weapon mods.
+- Mod Master (some lists call it Mod Machine): install 20 weapon mods.
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_trophies, https://www.trueachievements.com/game/Fallout-New-Vegas/achievements 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: mod-machine · achievement-hidden: unknown · trigger_type: threshold_ [Confirmed: 2 sources, 1 language]
 - Walker of the Mojave: discover 50 locations.
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Achievements_and_trophies, https://www.trueachievements.com/game/Fallout-New-Vegas/achievements 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: walker-of-the-mojave · achievement-hidden: unknown · trigger_type: threshold_ [Confirmed: 2 sources, 1 language]
@@ -254,8 +254,8 @@ _source: https://fallout.fandom.com/wiki/V.A.T.S. 2026-12-09 · capture: browser
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_combat 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 - A Strength shortfall widens the spread of firearms, with no penalty for melee or unarmed weapons; the Weapon Handling perk lowers Strength requirements by 2.
 _source: https://segmentnext.com/fallout-new-vegas/items/weapons, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_perks 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
-- SegmentNext says a skill shortfall does nothing in the unmodified game, while the guide's earlier text says skill minimums also penalize VATS accuracy and sway; both kept, unresolved.
-_source: https://segmentnext.com/fallout-new-vegas/items/weapons 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+- A skill below a weapon's requirement has a penalty setting of its own in the game (0.01 per point, next to 0.025 per missing Strength point), so SegmentNext's statement that a shortfall does nothing does not fit the game files. How the game applies it (sway, spread or V.A.T.S.) is not written there.
+_source: Data/FalloutNV.esm (installed game files), https://segmentnext.com/fallout-new-vegas/items/weapons 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 - Not covered by any page read: the AP pool formula, AP regeneration, range and cover effects, crippling numbers, the critical meter and Luck, and the hit-chance cap for this game.
 
 ### Damage, Damage Threshold and Damage Resistance
@@ -281,8 +281,8 @@ _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Gameplay, https://www.
 
 - Hardcore is chosen at the last prompt just before the player leaves Doc Mitchell's house for the first time (PC Gamer calls it a character-creation question).
 _source: https://fallout.fandom.com/wiki/Hardcore_mode, https://www.gamerguides.com/fallout-new-vegas/guide/introduction/guide-information/hardcore-mode-blues, https://strategywiki.org/wiki/Fallout:_New_Vegas/Gameplay 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 1 language]
-- Turning Hardcore off and on: the Fallout wiki says it can be toggled off at any time in the options menu and turned back on, but the achievement becomes unobtainable; SuperCheats says it can be turned off at any time but "you can not turn it back on again". Unresolved; neither is datamined.
-_source: https://fallout.fandom.com/wiki/Hardcore_mode, https://www.supercheats.com/guides/fallout-new-vegas/game-difficulty-hardcore-mode 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+- Turning Hardcore off and on: the game's own message says you may turn Hardcore mode on or off at any time in the Gameplay menu, and that the special reward needs it active from the start through the end of the main storyline.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Hardcore_mode, https://www.supercheats.com/guides/fallout-new-vegas/game-difficulty-hardcore-mode 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 - Stimpaks, super stimpaks and RadAway heal over time; stimpaks take several seconds and cannot heal crippled limbs.
 _source: https://fallout.fandom.com/wiki/Hardcore_mode, https://www.pcgamer.com/fallout-new-vegas-hardcore-mode-survival-guide/, https://www.gamerguides.com/fallout-new-vegas/guide/introduction/guide-information/hardcore-mode-blues 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 3 sources, 1 language]
 - Doctor's bags heal all limbs partially or individual limbs fully. Limbs otherwise heal at a doctor (50 to 100 caps at Goodsprings per PC Gamer; 50 caps for a full healing per Gamer Guides), in an owned bed with the Well Rested perk, with a healing poultice or the weapon binding ritual (expansion items), at the Auto-Doc (expansion) or with Hydra.
@@ -299,8 +299,8 @@ _source: https://fallout.fandom.com/wiki/Hardcore_mode, https://www.gamestar.de/
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Gameplay 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 - Pip-Boy radiation penalties: 200 -1 END; 400 -2 END, -1 AGL; 600 -3 END, -2 AGL, -1 ST; 800 -3 END, -2 AGL, -2 ST; 1000 death.
 _source: https://www.gamerguides.com/fallout-new-vegas/guide/introduction/guide-information/hardcore-mode-blues 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:editorial-en]
-- Fast travel is allowed but raises dehydration, starvation and sleep deprivation; "it's possible to arrive at one's destination and die immediately" (Fallout wiki). Gamer Guides says fast travel also heals; both can hold if the heal is hit points and the cost is needs.
-_source: https://fallout.fandom.com/wiki/Hardcore_mode, https://www.gamerguides.com/fallout-new-vegas/guide/introduction/guide-information/hardcore-mode-blues 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+- Fast travel is allowed but raises dehydration, starvation and sleep deprivation, as waiting and sleeping do. The game's help text says it stops you if the trip would kill you. Gamer Guides says fast travel also heals hit points.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Hardcore_mode, https://www.gamerguides.com/fallout-new-vegas/guide/introduction/guide-information/hardcore-mode-blues 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 - Raw meat applies debuffs; cooking at a campfire removes them; drinking at a water source satisfies thirst; dirty water adds radiation. The electric hot plate is an expansion-area station.
 _source: https://fallout.fandom.com/wiki/Hardcore_mode, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 - Items that change under Hardcore: Them's Good Eatin' (food drops that heal instantly); the Survival skill (food and water effects); Hydra heals limbs over time.

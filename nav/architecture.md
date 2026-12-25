@@ -1,7 +1,7 @@
 # Fallout: New Vegas -- Architecture
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** first pass 2026-12-08, second pass 2026-12-08, add-on pass 2026-12-09 (one researcher each; zone graph still partial, see "Coverage" below)
 
 Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning -- lookahead warnings (Rule 2), backtrack queries (Rule 3), reachability checks (Rule 4), locks-and-keys notifications (Rule 5). Per-zone gate lists live in `nav/<zone>.md` and reference this file's graph by edge ID. Drift between this file and per-zone files is a bug; run a consistency pass after each ingestion.
@@ -321,8 +321,8 @@ _source: https://fallout.fandom.com/wiki/Old_World_Blues_(add-on), https://fallo
 
 _source: https://fallout.fandom.com/wiki/Lonesome_Road_(add-on), https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:lonesome-road · missable: yes_ [Single source -- verify · class:community-wiki]
 
-- LR-E03: lonesome-road.ulysses-temple to mojave.dry-wells or mojave.long-15, conditional, out, point of divergence; the choice of launch target decides which. The pages disagree on the effect: they say both sites newly appear, and also that the Legion target destroys Dry Wells and the NCR target the Long 15. Whether the sites overlay the base-game places of the same name is unverified.
-_source: https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On), https://segmentnext.com/fallout-new-vegas/dlc-guide, https://fallout.fandom.com/wiki/Lonesome_Road_endings 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:lonesome-road · missable: yes_ [Contradicted across sources -- see notes]
+- LR-E03: lonesome-road.ulysses-temple to mojave.dry-wells or mojave.long-15, conditional, out, point of divergence; the choice of launch target decides which. The game's own message: the launch devastates the target, and the ruined place then opens as a new, highly irradiated area. NCR target: Long 15, through the western gate at the Mojave Outpost. Legion target: Dry Wells, by boat from Cottonwood Cove. Both targets: both places.
+_source: Data/LonesomeRoad.esm (installed game files), https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On), https://segmentnext.com/fallout-new-vegas/dlc-guide, https://fallout.fandom.com/wiki/Lonesome_Road_endings 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:lonesome-road · missable: yes_ [Single source -- verify · class:datamining]
 
 ### Add-on support topology
 
@@ -361,7 +361,7 @@ Each row names its key or condition, or records "key: unknown" with its gap.
 | Zion workbench crates (Honest Hearts) | access conditions not read | Angel Cave, Cueva Guarache, Fallen Rock Cave, Stone Bones Cave | yes | four crates that place random books | dlc:honest-hearts |
 | Fallen Rock Cave reloading room (Honest Hearts) | behind an open wooden box | the cave | yes | holds a unique rifle (see `items/dlc_gear.md`) | dlc:honest-hearts |
 | Big MT barrier (Old World Blues) | the pylon fence blocks leaving until the main quest is done | the add-on's main quest | yes | | dlc:old-world-blues |
-| Sink upgrades (Old World Blues) | personality and appliance holotapes unlock Sink services | holotape locations not read | unknown (not stated) | key: unknown | dlc:old-world-blues |
+| Sink upgrades (Old World Blues) | personality and appliance holotapes unlock Sink services | places of the ten personality holotapes: `items/collectibles.md`; the upgrade holotapes were not read | unknown (not stated) | key: unknown | dlc:old-world-blues |
 | Forbidden Zone dome (Old World Blues) | Repair 75, Science 50 or Speech 65 gets the dome's inhabitant to listen; the force field comes down only after the Sonic Emitter Upgrade quest | the add-on's quests | yes | | story |
 | Divide warheads (Lonesome Road) | the Laser Detonator opens the warheads | the add-on's quests | yes | key: unknown beyond the detonator | late-game |
 | Sunstone Tower bookshelf (Lonesome Road) | explosives | not stated | yes | holds a skill book | dlc:lonesome-road |
@@ -522,8 +522,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_player_character_hou
 
 - A location becomes eligible once discovered and visited; there is no fast travel to undiscovered places. Over-encumbered blocks it unless the Long Haul perk is taken; sneaking lengthens the trip. The page says New Vegas is "identical" to Fallout 3 apart from time, and the Fallout 3 section lists blocks for being inside a location, in the air or near enemies; that transferred list is kept medium. Hardcore mode adds hunger, thirst and sleep cost to a trip. The Explorer perk marks all locations on the map.
 _source: https://fallout.fandom.com/wiki/Fast_travel, https://www.speedrun.com/fallout_nv/guides/6q5d0 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
-- Location counts differ by source: 190 marked locations (Fallout wiki), 184 fast-travel points (Game8), 189 numbered pins with 5 not shown on the world map (GameBanshee), 195 legend pins with 5 unmarked (Gamestegy). Pin sets were not matched one to one; the fast-travel set reads as about 184 to 190.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_locations, https://game8.co/games/Fallout-New-Vegas/archives/455442, https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-ne.php, https://gamestegy.com/fallout-new-vegas/maps/mojave-wasteland 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+- Location counts: the installed game holds 189 map markers in the base game: 186 on the main map, three of which are switched off until later in the game (Goodsprings Cemetery, Jimmy's Well, a ranger's corpse), and three outside it (the Strip's north gate, Vault 3, Miguel's Pawn Shop). Published counts: 190 marked locations (Fallout wiki), 184 fast-travel points (Game8), 189 numbered pins with 5 not shown on the world map (GameBanshee), 195 legend pins with 5 unmarked (Gamestegy).
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_locations, https://game8.co/games/Fallout-New-Vegas/archives/455442, https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-ne.php, https://gamestegy.com/fallout-new-vegas/maps/mojave-wasteland 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 - Two speedrun routes name these fast-travel targets: Goodsprings, Hidden Valley, Black Mountain, REPCONN, Aerotech, Primm, Nipton, Strip North Gate, Freeside North Gate, El Rey Hotel, North Vegas Square, Sunset Sarsaparilla HQ, The Thorn, Westside West Entrance, Camp Searchlight, Wolfhorn Ranch, Red Rock Canyon, Jacobstown, Toxic Dump Site, Gibson Scrap Yard, Black Rock Cave, El Dorado Substation and El Dorado Dry Lake.
 _source: https://www.speedrun.com/fallout_nv/guides/40hhg, https://www.speedrun.com/fallout_nv/guides/6q5d0 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
 - The monorail to the Strip needs NCR approval.
@@ -615,10 +615,10 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_keys, https://www.ga
 
 | Lock location | Key or condition | Key source | Notes | tier |
 |---|---|---|---|---|
-| primm: Lucky's floor safe (Hard) | Lockpick 75 | none | four publications (GameBanshee, the Fallout wiki, a Steam guide, a speedrun route) put it in the Bison Steve gift shop; StrategyWiki and the official guide transcript put it in the Vikki and Vance cashier area | none |
-| sniper's-nest (Cottonwood Cove area) Gobi Campaign rifle case (Very Hard) | Lockpick 100; no key; failing Force Lock removes the rifle | none | the container is a gun case (Fallout wiki), a footlocker (StrategyWiki, Steam guide, speedrun route) or a weapon box (Fallout wiki housing page); all agree on Very Hard | none |
+| primm: Lucky's floor safe (Hard) | Lockpick 75 | none | in the Bison Steve Hotel, behind the gift shop counter | none |
+| sniper's-nest (Cottonwood Cove area) Gobi Campaign rifle case (Very Hard) | Lockpick 100; no key; failing Force Lock removes the rifle | none | the container is named Gun Case | none |
 
-_source: https://fallout.fandom.com/wiki/Lucky_(Fallout:_New_Vegas), https://www.gamebanshee.com/falloutnewvegas/locations/primm.php, https://steamcommunity.com/sharedfiles/filedetails/?id=200499325, https://www.speedrun.com/fallout_nv/guides/40hhg, https://strategywiki.org/wiki/Fallout:_New_Vegas/Unique_Weapons, https://fallout.fandom.com/wiki/Gobi_Campaign_scout_rifle 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Lucky_(Fallout:_New_Vegas), https://www.gamebanshee.com/falloutnewvegas/locations/primm.php, https://steamcommunity.com/sharedfiles/filedetails/?id=200499325, https://www.speedrun.com/fallout_nv/guides/40hhg, https://strategywiki.org/wiki/Fallout:_New_Vegas/Unique_Weapons, https://fallout.fandom.com/wiki/Gobi_Campaign_scout_rifle 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 Keycards on the keys page: the Elder's, Head Scribe's and Head Paladin's (self-destruct), Jenny Millet's, REPCONN second and third floor, Lucky 38 VIP, the Blue and Red sector cards, and the Vault 22 cave door card.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_keys 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]

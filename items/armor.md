@@ -1,7 +1,7 @@
 # Fallout: New Vegas -- Armor
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** first pass 2026-12-08, second pass 2026-12-08, gear pass 2026-12-09 (one researcher each)
 
 The gear research pass added the armour and apparel stat tables, the faction outfits and disguise rules, and a spot check against a second page (all below the unique lists). The second research pass located the unique armor and the power-armor sets; both lists follow.
@@ -38,7 +38,7 @@ Game8's legend counts 23 unique armor pieces; its table lists 25 entries coverin
 | Destroyed Collar | a dead man in Freeside | none |
 | Jessup's Bandana | taken by killing a Great Khan named Jessup at the Great Khan hideout in Boulder City | progression |
 | Legate Helmet | the Legion's field commander | story |
-| Papa Khan Helmet (add-on status unsettled) | no source detail | progression |
+| Papa Khan Helmet (cannot be obtained) | only on an unused character record that is placed nowhere in the game | progression |
 | Party Hat | a prospector's body in a container truck at The Devil's Throat | progression |
 | Rebreather | a man named Jack, in the quest Volare!, with a pressure cooker | progression |
 | Vance's Lucky Hat and Vikki's Bonnet | taken by killing two people named Sammy and Pauline at Wins Hideout | progression |
@@ -55,7 +55,7 @@ _source: https://www.gamebanshee.com/falloutnewvegas/locations/hiddenvalley.php,
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-010.
 
-Game8's legend counts 13 power-armor pins and five sets; the text lists about 20 location mentions across the sets, and the two are not reconciled. Pin-by-pin map positions are not in the Game8 page text (a gap). Sets from the expansions are tagged as expansion content and are not listed here.
+Game8's legend counts 13 power-armor pins and five sets; the text lists about 20 location mentions across the sets, and the two are not reconciled. The game itself places only these pieces openly: six T-45d suits (five in the Hidden Valley bunker, one in the Brotherhood of Steel Safehouse) and six helmets (four in Hidden Valley, one in the safehouse, one in the abandoned Brotherhood bunker), one T-51b suit and helmet in the safehouse, one salvaged suit and helmet in the NCR Ranger Safehouse and one Remnants helmet in the Silver Peak Mine (read in the installed game 2026-12-24); all others are worn, sold or given. Sets from the expansions are tagged as expansion content and are not listed here.
 
 | Set | Where | tier |
 |---|---|---|
@@ -76,8 +76,8 @@ _source: https://www.gamebanshee.com/falloutnewvegas/locations/hiddenvalley.php,
 
 Every non-add-on armour and apparel row the Fallout wiki armour and clothing page prints, by type. Columns: DT = Damage Threshold as printed (the page calls it the gear's DT when in full condition; it does not say how DT falls with condition); Wt = weight; Val = base value in caps (vendor price scales with Barter); HP = condition hit points (the page's Health); Effects; Faction = the page's Faction column (disguise); Power armour = the page's column (Yes rows are power armour); Limit = how many exist in the game as the page prints it (a number, "no limit", or "+" for at least). Equipment slot effects (hides hair, covers head and body) and where the item is first sold are not on the page: unknown for every row. Rows are tagged by the unique-gear tier of this file where the item is also a unique piece.
 
-- The Damage Resistance column is "-" on all rows but three: Scientist outfit DR 3 (DT 0), Vault 11 jumpsuit DR 1 (DT 0) and the Rebreather DR 3 (DT 0). SuperCheats prints the same numbers for the first two as DT (Scientist outfit DT 3, Vault 11 jumpsuit DT 1); the Fallout wiki may have put a DT in the DR column. Unresolved; both values kept.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing, https://www.supercheats.com/guides/fallout-new-vegas/armor 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+- Damage Resistance is 0 on almost every piece. In the game files these obtainable or named pieces carry a little: Trenchcoat 5, Arcade's lab coat 3, Scientist outfit 3, Rebreather 3, Tenpenny's suit 2, Wasteland scout uniform 2, Vault 11 jumpsuit 1. All of them have DT 0; SuperCheats prints some of these numbers as DT.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing, https://www.supercheats.com/guides/fallout-new-vegas/armor 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 - Wearing any armour makes the wearer louder by weight, about 4.17% per point of weight; light armour (clothing included) has no penalty; medium armour moves 7.5% slower and lowers effective Sneak by 10; heavy armour moves 15% slower and lowers effective Sneak by 20.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 - Most clothing (hats and eyewear) cannot be repaired by repair merchants; repairing it needs compatible clothing of the same class or the Jury Rigging perk.
@@ -114,7 +114,7 @@ _source: model analysis of the gear research pass 2026-12-09 · capture: derived
 | Dirty pre-War casualwear / relaxedwear / spring outfit / parkstroller outfit | 0 | 2 / 5 / 2 / 10 | 6 / 6 / 5 / 5 | 100 | AGL +1 | none | no limit | none |
 | Pre-War casualwear / parkstroller / relaxedwear / spring outfit | 0 | 2 | 8 | 100 | AGL +1 | none | no limit | none |
 | Enclave officer uniform | 1 | 3 | 8 | 100 | Energy Weapons +5 | none | 1 (late-game, story) | story |
-| Enclave scientist outfit | 3 | 2 | 8 | 100 | Science +5 | none | 1 (late-game, story) | story |
+| Enclave scientist outfit | 4 | 2 | 8 | 100 | Science +5 | none | 1 (late-game, story) | story |
 | Followers doctor coat | 0 | 2 | 8 | 100 | Science +5 | none | 3+ | progression |
 | Followers lab coat | 0 | 2 | 16 | 95 | Medicine +10, Science +10 | none | 1 (a reward of the Followers at Idolized) | progression |
 | Formal wear | 0 | 1 | 120 | 25 | none | none | no limit | none |
@@ -129,7 +129,7 @@ _source: model analysis of the gear research pass 2026-12-09 · capture: derived
 | Naughty nightwear | 0 | 1 | 200 | 100 | Speech +10, LCK +1 | none | 1 | progression |
 | NCR engineer jumpsuit | 0 | 1 | 6 | 100 | Repair +5 | NCR | no limit | progression |
 | Powder Gang plain / simple / soldier outfit | 0 | 3 | 15 | 100 | none | Powder Gangers | no limit | progression |
-| President Kimball's suit | 0 | 2 | 8 | 100 | Speech +5 | none | 1 | story |
+| President Kimball's suit | 0 | 2 | 6 | 100 | Speech +5 | none | 1 | story |
 | Repconn jumpsuit | 0 | 1 | 6 | 100 | Repair +5 | none | no limit | none |
 | RobCo jumpsuit | 0 | 1 | 6 | 100 | Repair +5 | none | 1 | none |
 | Roving trader outfit | 0 | 2 | 6 | 100 | Barter +5 | none | no limit | none |
@@ -145,11 +145,11 @@ _source: model analysis of the gear research pass 2026-12-09 · capture: derived
 | Viva Las Vegas | 5 | 1 | 6 | 100 | none | none | 1 | story |
 | Wasteland doctor fatigues; Wasteland surgeon outfit | 0 | 2 | 6 | 100 | Medicine +5 | none | no limit | none |
 | Wasteland legend / settler / wanderer outfit | 2 | 2 | 6 | 100 | AGL +1, END +1 (legend: 1 limit) | none | no limit | none |
-| Wasteland scout uniform | 2 | 2 | 30 | 100 | none | none | 1 | none |
+| Wasteland scout uniform | 0 | 2 | 30 | 100 | none | none | 1 | none |
 | White Glove Society attire | 0 | 1 | 120 | 25 | none | White Glove Society (only if both attire and mask are worn) | no limit | progression |
 
-Add-on clothing rows are in the names-only list at the end of this section. The Followers lab coat limit reads "a reward of the Followers at Idolized" here while the unique-armour table above says the Followers' lead doctor gives it when the Followers like you; both kept (conflict logged).
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
+Add-on clothing rows are in the names-only list at the end of this section. The Followers lab coat comes with joining the Followers: once you have settled the Old Mormon Fort's supply shortage, their lead doctor invites you, and accepting gives the coat and the safehouse key (that conversation in the game files checks the supply work, not a reputation level).
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:datamining]
 
 ### Light armour (non-add-on rows)
 
@@ -208,7 +208,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing 2
 |---|---|---|---|---|---|---|---|---|---|
 | Brotherhood T-45d power armor | 22 | 45 | 4500 | 1000 | STR +2, AGL -2, Rad. Res. +10 | yes | Brotherhood of Steel | 3; quest item | progression |
 | Brotherhood T-51b power armor | 25 | 40 | 5200 | 2000 | STR +1, Rad. Res. +25 | yes | Brotherhood of Steel | no limit | progression |
-| Enclave Shocktrooper armor | 35 | 45 | 899 | 1500 | STR +1, AGL -1, Rad. Res. +15 | yes | none | no limit (late-game, story: Enclave remnants gear) | story |
+| Enclave Shocktrooper armor | 35 | 45 | 900 | 1500 | STR +1, AGL -1, Rad. Res. +15 | yes | none | no limit (late-game, story: Enclave remnants gear) | story |
 | Legate's armor | 15 | 45 | 250 | 100 | none | no | none (not marked Legion) | 1 (story) | story |
 | Metal armor | 12 | 30 | 1100 | 100 | AGL -1 | no | none | no limit | none |
 | Metal armor, reinforced (upgraded metal armor) | 16 | 30 | 3500 | 250 | AGL -1 | no | none | no limit | none |
@@ -234,12 +234,12 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing 2
 | Gannon family Tesla helmet | 6 | 5 | 120 | 100 | CHR -1, Rad. Res. +5 | yes | 1; quest item | story |
 | Goggles helmet | 2 | 3 | 50 | 50 | none | no | no limit | none |
 | Great Khan spike helmet | 2 | 1 | 8 | 15 | none | no | 3+ | progression |
-| Kid's police hat | 1 | 1 | 40 | 150 | PER +1 | no | no limit | none |
+| Kid's police hat | 0 | 1 | 40 | 150 | PER +1 | no | no limit | none |
 | Legate helmet | 4 | 2 | 250 | 100 | none | no | 1 | story |
 | MP trooper helmet | 2 | 3 | 50 | 50 | none | no | no limit | progression |
 | Metal helmet | 3 | 3 | 200 | 50 | none | no | no limit | none |
 | Metal helmet, reinforced | 4 | 3 | 280 | 150 | none | no | no limit | none |
-| Motor-Runner's helmet | 2 | 1 | 8 | 15 | Melee Weapons +5, PER +1 | no | 1; quest item | progression |
+| Motor-Runner's helmet | 2 | 0 | 8 | 15 | Melee Weapons +5, PER +1 | no | 1; quest item | progression |
 | Motorcycle helmet | 2 | 1 | 6 | 10 | none | no | no limit | none |
 | Prime decanus helmet; Prime helmet | 2 | 3 | 110 / 80 | 50 | none | no | no limit | progression |
 | Raider arclight / psycho-tic / wastehound helmet | 1 | 3 | 20 | 15 | none | no | no limit | none |
@@ -248,8 +248,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing 2
 | Recon armor helmet | 2 | 3 | 40 | 40 | none | no | no limit | none |
 | Recruit decanus helmet; Recruit helmet | 2 | 3 | 90 / 70 | 50 | none | no | no limit | progression |
 | Remnants power helmet | 8 | 5 | 2800 | 75 | CHR -1, Rad. Res. +5 | yes | 3 | story |
-| Remnants Tesla helmet | 6 | 5 | 2800 | 100 | CHR -1, Rad. Res. +5 | yes | no limit | story |
-| Salvaged power helmet | 4 | 5 | 1200 | 50 | none | no | no limit | none |
+| Remnants Tesla helmet | 6 | 5 | 0 | 100 | CHR -1, Rad. Res. +5 | yes | no limit | story |
+| Salvaged power helmet | 4 | 5 | 1200 | 75 | none | no | no limit | none |
 | Slave scarf | 0 | 1 | 8 | 15 | PER +1 | no | no limit | none |
 | Space suit helmet | 4 | 0 | 200 | 10 | none | no | 6 | progression |
 | T-45d power helmet | 5 | 5 | 1300 | 75 | Rad. Res. +3 | yes | no limit | progression |
@@ -330,7 +330,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing, 
 
 | Item | Fallout wiki | SuperCheats | tier |
 |---|---|---|---|
-| Gladiator armor | DT 12, AGL +1 | DT 19, AGL -1 | none |
+| Gladiator armor | DT 12, no Agility effect (the wiki's AGL +1 is not in the game) | DT 19, AGL -1 (that is the Apocalypse gladiator armor) | none |
 | Gannon family Tesla armor | wt 35; Energy Weapons +10, Rad. Res. +20 | wt 45; Melee Weapons +2, Guns +2 | story |
 | Great Khan armored leather | no effects | Energy Weapons +10, Rad. Res. +20 | progression |
 | Great Khan suit armor | 100 HP | 450 HP | progression |
@@ -340,8 +340,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing, 
 | Vault 11 jumpsuit | DT 0, DR 1 | DT 1 | none |
 | Formal wear | value 120, 25 HP | value 16 (misaligned) | none |
 
-Both values are kept; the Fallout wiki values are used in the tables above. Several SuperCheats rows look shifted between columns.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing, https://www.supercheats.com/guides/fallout-new-vegas/armor 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Contradicted across sources -- see notes]
+The installed game settles these: the first column is right (with the gladiator armor corrected as shown), and the tables above use it. Several SuperCheats rows are shifted between columns.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_armor_and_clothing, https://www.supercheats.com/guides/fallout-new-vegas/armor 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:datamining]
 
 ### Name pairs (same words, different things)
 

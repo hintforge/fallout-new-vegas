@@ -34,8 +34,8 @@ _source: https://www.gamebanshee.com/falloutnewvegas/locations/newvegasstrip.php
 
 - Fame: Smiling Troublemaker or better, an Emergency Radio Ranger approaches, HELIOS One opens without skill checks, and Silus can be interrogated; Idolized, Unfriendly Persuasion needs no payment.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: ncr · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
-- Fame: Good-Natured Rascal or better, the Ranger safehouse key, trade with Quartermaster Bardon (Speech 50), reinforcements at Bitter Springs and a monorail ride.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: ncr · entity-status: unspecified_ [Contradicted across sources -- see notes]
+- Fame: Liked or Idolized, Colonel Hsu gives the Ranger safehouse key, and the military police let you ride the monorail armed or not without a warning (an NCR disguise or having Boone along also works).
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: ncr · entity-status: unspecified_ [Single source -- verify · class:datamining]
 - Fame: Good-Natured Rascal or better, weapons can stay drawn at Kimball's visit.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · entity: ncr · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 - Infamy: Shunned to Merciful Thug, the Most Wanted event sends Ranger hit squads (3-day warning); Sneering Punk or worse, Cass and Boone refuse to join.

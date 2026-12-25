@@ -41,7 +41,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables, https:/
 | Hydra | 0 | 55 | restores limb condition +10 for 60 s | Hydra 10%; -3 END | craftable; heals limbs in Hardcore | none |
 | Jet | 0 | 20 | +15 AP (240 s) | Jet 20%; "+30 UMON (30 h)"; -1 AGL, -1 CHR | - | none |
 | Med-X | 0 | 20 | +25 damage resistance (240 s) | Med-X 10%; "+30 UMON (30 h)"; -1 AGL, -1 INT | - | none |
-| Medical supplies | 10 | 0 | restores all limbs | none | - | none |
+| Medical supplies | 10 | 55 | restores all limbs | none | - | none |
 | Mentats | 0 | 20 | +2 INT, +2 PER, +1 CHR (240 s) | Mentats 5%; "+30 UMON (30 h)"; -1 INT, -1 PER | - | none |
 | Party Time Mentats | 0 | 20 | +2 INT, +2 PER, +5 CHR (60 s) | Mentats 15%; same withdrawal | craftable | none |
 | Psycho | 0 | 20 | +25% damage (240 s) | Psycho 20%; "+30 UMON (30 h)"; -1 END, -1 PER | - | none |
@@ -57,8 +57,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables, https:/
 | Ultrajet | 0 | 50 | +40 AP (240 s) | Ultrajet 20%; "+12 UMON (48 m)"; -2 AGL, -1 PER, -2 ST | - | none |
 
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
-- Stimpak shows +5 HP (6 s) and Super stimpak +20 HP (3 s) as printed; healing scales with Medicine. SuperCheats prints 129 and 259 HP for crafted stimpaks; the in-game HP per stimpak is not otherwise stated, and the difference is unresolved (likely Medicine scaling). "UMON" in the addiction column is an undefined abbreviation on the page and was not resolved.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables, https://www.supercheats.com/guides/fallout-new-vegas/recipes 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+- Stimpak gives 5 HP a second for 6 s and Super stimpak 20 HP a second for 3 s, before the Medicine bonus (6 and 24 with the better healing perk). Outside Hardcore mode the game uses a one-time heal instead: 30 HP (36) and 60 HP (72). SuperCheats' 129 and 259 HP are not in the game files as such. "UMON" in the addiction column is an undefined abbreviation on the page and was not resolved.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables, https://www.supercheats.com/guides/fallout-new-vegas/recipes 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 - Withdrawn together (same addiction pool, from the page): Jet, Dixon's Jet, Rebound and Rocket share "Jet"; Psycho and Slasher share "Psycho"; Mentats and Party Time Mentats share "Mentats"; all alcohols share "Alcohol addiction" with the same withdrawal (-1 AGL, -1 CHR). Cures: the page lists only Fixer (temporary, 120 s); a doctor, Addictol and time are not stated on any page read (the Chem Resistant perk, held above, halves addiction).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
@@ -106,7 +106,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-
 | Bighorner meat | 1 | 5 | +1 HP (15 s), +3 RAD | -50 FOD | progression |
 | Bighorner steak | 0.8 | 5 | +2 HP (10 s), +2 RAD, +1 ST (120 s) | -75 FOD | progression |
 | BlamCo Mac & Cheese | 1 | 5 | +1 HP, +3 RAD | -20 FOD | none |
-| Bloatfly meat | 1 | 4 | +1 HP, +3 RAD | -25 FOD, -1 ST (120 s) | progression |
+| Bloatfly meat | 0.25 | 4 | +1 HP, +3 RAD | -25 FOD, -1 ST (120 s) | progression |
 | Bloatfly slider | 0.5 | 4 | +3 HP (15 s), +1 RAD | -75 FOD, -30 H2O | progression |
 | Brahmin meat | 1 | 5 | +1 HP (15 s), +3 RAD | -50 FOD, -1 ST (120 s) | progression |
 | Brahmin steak | 0.8 | 5 | +2 HP (15 s), +2 RAD, +1 ST (120 s) | -50 FOD | progression |
@@ -126,7 +126,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-
 | Dandy Boy Apples | 1 | 5 | +1 HP, +3 RAD | -15 FOD | none |
 | Fancy Lads Snack Cakes | 1 | 5 | same | -15 FOD | none |
 | Desert Salad | 0.2 | 5 | +7 HP (15 s) | -80 FOD, -40 H2O | none |
-| Dog meat | 1 | 1 | +1 HP (8 s), +3 RAD | -35 FOD, -1 ST (120 s) | none |
+| Dog meat | 1 | 4 | +1 HP (8 s), +3 RAD | -35 FOD, -1 ST (120 s) | none |
 | Dog steak | 1 | 4 | +2 HP (10 s), +3 RAD | -35 FOD | none |
 | Fire ant egg | 1 | 4 | +1 HP, +3 RAD | -15 FOD | progression |
 | Fire ant fricassee | 1 | 30 | +1 HP (60 s) | -80 FOD | progression |
@@ -139,7 +139,7 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-
 | Grilled mantis | 1 | 8 | +1 HP (30 s), +1 RAD | -75 FOD | progression |
 | Gum drops | 1 | 2 | +1 HP, +1 RAD | none | none |
 | Honey mesquite pod | 0.1 | 5 | +1 HP (4 s) | -10 FOD, -10 H2O | none |
-| Human flesh | 1 | 0 | +1 HP, +10 RAD | -60 FOD | none |
+| Human flesh | 1 | 1 | +1 HP, +10 RAD | -60 FOD | none |
 | Human remains | 1 | 2 | +2 HP (5 s) | -45 FOD | none |
 | Iguana bits | 1 | 5 | +1 HP, +3 RAD | -25 FOD | none |
 | Iguana-on-a-stick | 1 | 5 | +1 HP (12 s), +3 RAD | -75 FOD | none |
@@ -185,8 +185,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 - Irradiated variants (banana yucca, barrel cactus, Mac & Cheese, Cram, crunchy mutfruit, Dandy Boy Apples, Fancy Lads, gecko meat, InstaMash, mutfruit, Pork n' Beans, potato, Potato Crisps, Salisbury Steak, Sugar Bombs, YumYum Deviled Eggs): 16 rows, weight 1, value 2 to 3; effect as the base item plus 10 RAD (plus 2 HP for the potato, plus 5 AP for Sugar Bombs); Hardcore as the base item.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
-- Raw meat applies a Hardcore debuff (for example -1 ST for 120 s on most raw meats) that campfire cooking removes; drinking at a water source satisfies thirst; dirty water adds radiation. Healing in these tables is small in total HP; Gamer Guides says Bighorner steak heals "about 50 Hit Points per steak" and that Them's Good Eatin' drops "heal more Hit Points than a Stimpak", while the Fallout wiki prints "+2 HP (10 s)". The difference is likely the Survival multiplier against the page's unscaled print; unresolved.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables, https://fallout.fandom.com/wiki/Hardcore_mode, https://www.gamerguides.com/fallout-new-vegas/guide/introduction/guide-information/hardcore-mode-blues 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+- Raw meat applies a Hardcore debuff (for example -1 ST for 120 s on most raw meats) that campfire cooking removes; drinking at a water source satisfies thirst; dirty water adds radiation. The healing printed here is the game's base value before the Survival bonus: a Bighorner steak is 2 HP a second for 10 s, so 20 HP at base. Gamer Guides reports about 50 HP per steak in play, which a high Survival skill may explain.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables, https://fallout.fandom.com/wiki/Hardcore_mode, https://www.gamerguides.com/fallout-new-vegas/guide/introduction/guide-information/hardcore-mode-blues 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 
 ### Poisons (4 rows) and miscellaneous aid items
 
@@ -210,8 +210,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-
 | Weapon repair kit | 1 | 20 | repairs the equipped weapon by Repair skill | none |
 
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
-- Spot check against Gamer Guides and SuperCheats (14 rows): the Doctor's bag recipe (Medicine 40) and the effects of Party Time Mentats, Slasher, Rocket and Ice cold Nuka-Cola agree on the fields compared. Disagreements, both values kept: Nuka-Cola Quartz DT +2 for 120 s (Fallout wiki) against DT 6 (SuperCheats); Nuka-Cola Victory +10 AP and -1 PER (Fallout wiki) against AP 30 and PER -3 (SuperCheats); SuperCheats may print Medicine- or Survival-scaled values. Gamer Guides adds that a doctor clears 600+ radiation for 100 caps.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables, https://www.gamerguides.com/fallout-new-vegas/guide/introduction/guide-information/hardcore-mode-blues, https://www.supercheats.com/guides/fallout-new-vegas/recipes 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+- Spot check against Gamer Guides and SuperCheats (14 rows): the Doctor's bag recipe (Medicine 40) and the effects of Party Time Mentats, Slasher, Rocket and Ice cold Nuka-Cola agree on the fields compared. Where SuperCheats differs, the installed game has the values in the tables: Nuka-Cola Quartz DT +2 for 120 s, Nuka-Cola Victory +10 AP and -1 PER for 120 s. Gamer Guides adds that a doctor clears 600+ radiation for 100 caps.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_consumables, https://www.gamerguides.com/fallout-new-vegas/guide/introduction/guide-information/hardcore-mode-blues, https://www.supercheats.com/guides/fallout-new-vegas/recipes 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ### DLC and item-pack consumables seen (names only, not researched)
 

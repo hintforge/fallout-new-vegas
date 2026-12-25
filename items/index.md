@@ -1,7 +1,7 @@
 # Items -- Index
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 
 Lookup hub for things the player carries or uses. Files exist only for categories Stage 0 marked present. The first research pass filled most of them; the gaps are named per file.
 
@@ -19,4 +19,4 @@ Lookup hub for things the player carries or uses. Files exist only for categorie
 | `upgrades.md` | Level progression, weapon mods with the weapon-to-mods table and vendors, pointers to implants, books, magazines | weapon mods read in the gear research pass (vendor grid and prices lost); XP table not read |
 | `support_items.md` | Repair items, lockpick-related items, deployables | scaffold; nothing read |
 | `builds.md` | Skill thresholds that open perks, what cannot be undone | derived only; no build guide read |
-| `collectibles.md` | Skill books, magazines, snow globes, star bottle caps, hollowed-out rocks, keys | all 14 magazine titles read (row totals unreconciled with the 236 placements); caps stashes not located |
+| `collectibles.md` | Skill books, magazines, snow globes, star bottle caps, hollowed-out rocks, keys | all 14 magazine titles, star bottle caps and hollowed-out rocks located |

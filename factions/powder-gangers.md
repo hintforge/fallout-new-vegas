@@ -12,8 +12,8 @@ Reputation thresholds and ending slides, plus the gear research pass reputation 
 
 ## Reputation
 
-- Fame and Infamy levels 1 / 2 / 3 need 5 / 15 / 50 reputation points.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · entity: powder-gangers · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
+- Fame and Infamy levels 1 / 2 / 3 need 5 / 15 / 30 reputation points (the top level read in the installed game).
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · entity: powder-gangers · entity-status: unspecified_ [Single source -- verify · class:datamining]
 
 ## Ending
 
@@ -35,8 +35,8 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: powder-gangers · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 - Deeds: Run Goodsprings Run +12; Ghost Town Gunfight -12.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: powder-gangers · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
-- Level 3 needs 50 points in the page's summary table and 30 in its per-group table (the same page); the guide holds 50 above and both are kept.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · entity: powder-gangers · entity-status: unspecified_ [Contradicted across sources -- see notes]
+- Level 3 needs 30 points. The 50 in the Fallout wiki's summary table is wrong; its per-group table and the game both have 30.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_reputations 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · entity: powder-gangers · entity-status: unspecified_ [Single source -- verify · class:datamining]
 
 ## See also
 

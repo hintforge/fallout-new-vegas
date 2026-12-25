@@ -1,23 +1,23 @@
 # Fallout: New Vegas -- Collectibles
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** first pass 2026-12-08, second pass 2026-12-08, add-on pass 2026-12-09 (one researcher each)
 
 Skill books, skill magazines, snow globes and other found items, each with an expected total, a container-level location and its access conditions. A later interactive-map tool will read these rows: every book and globe has a stable id, a named in-game location and map coordinates where a source gave them. Add-on collectibles are in the sections "Add-on snow globes", "Skill books and magazines placed by the add-ons" and "Other finite sets the add-ons track". Unique weapons are in `items/weapons.md`.
 
-**Coverage at the end of the second research pass:** skill books 53 rows (52 plus one disputed copy) located; snow globes 7 of 7 located; skill magazines: all 14 titles read (about 260 rows against 236 permanent placements, not reconciled; the row-level data for eight titles is below, for the other six in the raw capture); unique armor and power armor are in `items/armor.md`; star bottle caps partly located (counts below), hollowed-out rocks 41 listed with 14 named, caps stashes not located. Expected totals and counts are in the claims below. Map positions exist only for skill books and snow globes (frame in `nav/world_map.md`).
+**Coverage at the end of the second research pass:** skill books 53 rows (52 plus one disputed copy) located; snow globes 7 of 7 located; skill magazines: all 14 titles read (about 260 rows against 236 permanent placements, not reconciled; the row-level data for eight titles is below, the other six were read from the game files on 2026-12-24); unique armor and power armor are in `items/armor.md`; star bottle caps 99 of 99 and hollowed-out rocks 42 of 42 located from the game files; caps stashes do not exist as an object of their own in the base game. Expected totals and counts are in the claims below. Map positions exist only for skill books and snow globes (frame in `nav/world_map.md`).
 
 ## Skill books
 
 Each skill has one book title (names in `items/abilities.md`). Reading a book permanently raises that skill by 3 (4 with the Comprehension perk; sources disagree on Comprehension, see `items/abilities.md`).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_books, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skills 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-**Expected total (sources disagree):** the Fallout wiki says 52 books in the base game, two maps (srt4rulez and Gamestegy) count 53, and Game8's map counter shows 51. The 52-versus-53 gap is one Dean's Electronics copy at the Abandoned Brotherhood of Steel bunker, which the Fallout wiki counts as locked behind Dead Money (sealed by a keyless lock, but open on an unpatched game); Game8's 51 is partly explained by the second research pass (next claim). This file lists 52 undisputed rows plus that one disputed copy.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_books, https://github.com/srt4rulez/fallout-new-vegas-interactive-map, https://gamestegy.com/fallout-new-vegas/maps/mojave-wasteland, https://game8.co/games/Fallout-New-Vegas/archives/454153 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+**Total: 53 in the base game.** The game files hold 52 placed copies, four of each of the 13 titles, plus one Big Book of Science that Ignacio Rivas gives as a quest reward at HELIOS One (row sb-science-3). That is why lists differ: the Fallout wiki's 52 and the maps' 53 (srt4rulez, Gamestegy) count one copy differently, and Game8's 51 misses one more. The Dean's Electronics copy in the abandoned Brotherhood of Steel bunker is base-game content; Dead Money only changes the bunker around it.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_books, https://github.com/srt4rulez/fallout-new-vegas-interactive-map, https://gamestegy.com/fallout-new-vegas/maps/mojave-wasteland, https://game8.co/games/Fallout-New-Vegas/archives/454153 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
-Second-pass count notes. Duck and Cover! has four copies in the srt4rulez marker file and the Fallout wiki list (the fourth at Ranger Station Foxtrot), while a 2010 Russian list (Shazoo) shows only three (Mojave Outpost, Nellis, Sloan); that explains 51 versus 52. The 53 in Gamestegy's legend and the srt4rulez file needs a fifth Big Book of Science that no page read identifies (the srt4rulez file holds only four such marker names, while this file's first-pass table lists five Big Book of Science rows), so the 53 is not explained. The quote that a Foxtrot copy is "only obtainable by disabling the table" belongs to the Lad's Life magazine copy there (below), not to the book.
-_source: https://github.com/srt4rulez/fallout-new-vegas-interactive-map, https://shazoo.ru/2010/10/24/2790/fallout-new-vegas-skill-books-knigi-umenij, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_books 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+Count notes. Duck and Cover! has four placed copies: Ranger Station Foxtrot, Mojave Outpost barracks, the Sloan worker barracks and Pearl's barracks at Nellis; a 2010 Russian list (Shazoo) misses the Foxtrot one. Big Book of Science has four placed copies (Camp Forlorn Hope, Brewer's beer bootlegging, Nipton town hall, REPCONN main floor) and the quest reward is the fifth. The quote that a Foxtrot copy is "only obtainable by disabling the table" belongs to the Lad's Life magazine copy there (below), not to the book.
+_source: Data/FalloutNV.esm (installed game files), https://github.com/srt4rulez/fallout-new-vegas-interactive-map, https://shazoo.ru/2010/10/24/2790/fallout-new-vegas-skill-books-knigi-umenij, https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_books 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 The map columns (lat, lng) are pixel positions on the image used by the srt4rulez map; the second research pass recorded that image's frame (Leaflet bounds 0 to 1024 in both axes, lat measured up from the bottom edge; conversion in `nav/world_map.md`). The srt4rulez repository copies the Fallout wiki's container text, so the two do not count as independent sources.
 
@@ -104,12 +104,12 @@ _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_books 2026-12-
 
 - Skill magazines give a temporary +10 to their skill (+20 with the Comprehension perk) for 1 minute (3 minutes with the Retention perk); they do not stack. True Police Stories gives +5% critical chance (+10% with Comprehension). They weigh 0 and are worth 20 caps. Combat magazines raise damage 5% (+10 for 10%) of base.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_magazines 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
-- 236 magazines are placed in permanent locations in the base game (63 more in the DLC); merchants also sell them, and the nine red magazine boxes on the Strip give random magazines. SegmentNext's headline says 213 instead, and its own numbered sections add to about 284 entries once add-on copies are counted; its per-type totals (Boxing Times 8, Fixin' Things 35, Future Weapons Today 13, Lad's Life 38, La Fantoma! 16, Locksmith's Reader 16, Meeting People 16, Milsurp Review 16, Patriot's Cookbook 19, Programmer's Digest 31, Salesman Weekly 20, Tales of Chivalrie 12, Today's Physician 28, True Police Stories 16, add-on copies included) also differ from the Fallout wiki's, and scope does not explain every difference. Both totals are kept.
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_magazines, https://segmentnext.com/fallout-new-vegas/items/skill-magazines 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+- 236 magazines are placed in the base game: 223 lying loose, 10 inside placed containers and 3 carried by characters (counted in the game files; the Fallout wiki has the same total). Loose copies per title: Boxing Times 11, Fixin' Things 28, Future Weapons Today 11, La Fantoma! 11, Lad's Life 31, Locksmith's Reader 12, Meeting People 13, Milsurp Review 11, Patriot's Cookbook 12, Programmer's Digest 25, Salesman Weekly 16, Tales of Chivalrie 10, Today's Physician 20, True Police Stories 12. The Fallout wiki counts 63 more in the add-ons. Merchants also sell them, and the nine red magazine boxes on the Strip give random ones. SegmentNext's figures (a 213 headline, sections that add to about 284) do not match the game.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_magazines, https://segmentnext.com/fallout-new-vegas/items/skill-magazines 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 - Random sources: three magazine vending machines on the Strip each give one random magazine the first time they are opened, nine red magazine boxes on the Strip and the mailboxes give random magazines, and merchants sell them. Magazines will not raise a skill past 100.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_magazines, https://www.gamebanshee.com/falloutnewvegas/locations/newvegasstrip.php 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
-- Located so far: all 14 titles were read in full. For six titles (Boxing Times 11 rows, Fixin' Things about 40, Future Weapons Today 14, Lad's Life about 45, La Fantoma! 16 base-area rows, Locksmith's Reader 12) the row-level locations stay on the Fallout wiki's skill-magazine page and are not copied here. The other eight titles are listed row by row below. The rows add to about 260 against the Fallout wiki's 236 permanent placements; the rows may include sold, quest-reward, vending and add-on copies, so the located total is unreconciled. [location inventory incomplete]
-_source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_magazines 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+- Located: eight titles row by row from the Fallout wiki's page, and the other six (Boxing Times, Fixin' Things, Future Weapons Today, Lad's Life, La Fantoma!, Locksmith's Reader) from the game files, below. The wiki's rows add to about 260, more than the 236 the game places, because they also hold sold, quest-reward or add-on copies.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_magazines 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 | Magazine | Location and container | tier |
 |---|---|---|
@@ -223,6 +223,27 @@ _source: https://segmentnext.com/fallout-new-vegas/items/skill-magazines 2026-12
 - Access conditions already read: the Camp McCarran copies are in the MP trunk given by Carrie Boyd as the reward for the quest The White Wash; the Lucky 38's La Fantoma! is in a Hard-locked briefcase; Locksmith's Reader is given by Cassandra Moore at Hoover Dam when the player agrees to assassinate Papa Khan, and by Sunny Smiles at the Prospector Saloon; the Ranger Station Foxtrot Lad's Life copy is only obtainable by disabling the table; at Old Mormon Fort Julie Farkas sells Lad's Life once the player has given enough supplies (Friend of the Followers).
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_skill_magazines 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
+### Six more titles, read from the game (104 loose copies)
+
+Read from the installed game. A name in brackets is the marked place the interior belongs to; a distance is measured from the nearest map marker. Copies in containers or carried by people are not in this list.
+
+| Magazine | Places | tier |
+|---|---|---|
+| Boxing Times | 100 m north of Boulder City; Goodsprings Gas Station (60 m west of Goodsprings); Jacobstown Lodge (Jacobstown); Techatticup Mine | none |
+| Boxing Times | H&H Tools Factory; House Resort (90 m north-east of Camp Golf); King's School of Impersonation (Freeside or the Strip); Lucky 38 (Freeside or the Strip); Lucky 38 Casino (Freeside or the Strip); Nellis Schoolhouse (130 m south-west of Nellis Hangars); Zapp's Neon Signs (New Vegas outskirts) | progression |
+| Fixin' Things | 110 m east of Mesquite Mountains Crater; 90 m north of Bitter Springs; Charleston Cave; East Cistern (East Pump Station); Goodsprings Home (50 m south of Goodsprings); Jacobstown Lodge (Jacobstown); Nash Residence (40 m east of Primm); New Vegas Medical Clinic; New Vegas Steel; Prospector Saloon (40 m east of Goodsprings); Solar Collection Tower (140 m north of HELIOS One); The Vikki and Vance Casino (50 m north-east of Primm); Vault 34 - 1st Floor (Vault 34) x2; Vault 34 - Reactor (Vault 34) | none |
+| Fixin' Things | Followers Safehouse; Hoover Dam Offices (70 m north-west of Hoover Dam); House Resort (90 m north-east of Camp Golf) x2; Nellis Schoolhouse (130 m south-west of Nellis Hangars); Nellis Workshop (130 m west of Nellis Hangars); Ranger Station Bravo; Vault 3 - Living Quarters (New Vegas outskirts); Vault 3 - Maintenance Wing (New Vegas outskirts); Vault 3 - Recreation Area (New Vegas outskirts); Zapp's Neon Signs (New Vegas outskirts); outdoors, New Vegas outskirts x2 | progression |
+| Future Weapons Today | 70 m south of Poseidon Gas Station; Gun Runner Headquarters (Gun Runners); Ranch House (Whittaker Farmstead); Town Hall Steyn's Office (40 m north of Nipton) | none |
+| Future Weapons Today | Cottonwood Cove Restroom (Cottonwood Cove); Followers Safehouse; House Resort (90 m north-east of Camp Golf); Lucky 38 (Freeside or the Strip); Lucky 38 Floor 22 Suite (Freeside or the Strip); Misfits' Tent (40 m west of Camp Golf); outdoors, New Vegas outskirts | progression |
+| La Fantoma! | 100 m north of Boulder City; 80 m south of Poseidon Gas Station; Bitter Springs Recreation Office (50 m west of Bitter Springs Recreation Area); Boulder City Ruins (50 m south-east of Boulder City) | none |
+| La Fantoma! | 110 m south-east of Powder Ganger Camp West; Caravaneer Barracks (New Vegas outskirts); Followers Safehouse; H&H Tools Factory; Nellis Boomer Museum (120 m west of Nellis Hangars); Zapp's Neon Signs (New Vegas outskirts); outdoors, New Vegas outskirts | progression |
+| Lad's Life | 60 m north of Red Rock Canyon; 80 m east of Mountain Shadows Campground; 90 m north of California Sunset Drive-in; Abandoned Shack (60 m north-west of Yangtze Memorial); Broc Flower Cave; Camp McCarran Concourse (140 m south-west of Aerotech Office Park); Captain Dean Boat Rentals (Callville Bay); Charleston Cave; Goodsprings Home (Goodsprings); Goodsprings Schoolhouse (120 m south-west of Goodsprings); Jacobstown Lodge (Jacobstown); Lake Mead Cave; Techatticup Mine | none |
+| Lad's Life | 120 m east of Camp Golf; 180 m south-east of Ranger Morales' Corpse; 50 m south-west of Great Khan Encampment; Camp Golf Tent (Camp Golf); Cannibal Johnson's Cave; House Resort (90 m north-east of Camp Golf); Powder Ganger Camp South; Ranger Station Alpha; Ranger Station Delta; Ranger Station Foxtrot; The Tops 13th Floor (Freeside or the Strip) x2; Westside Co-op (New Vegas outskirts); Zapp's Neon Signs (New Vegas outskirts); outdoors, New Vegas outskirts x4 | progression |
+| Locksmith's Reader | Camp McCarran Concourse (140 m south-west of Aerotech Office Park) | none |
+| Locksmith's Reader | 70 m east of Mole Rat Ranch; Casa Madrid Apartments (New Vegas outskirts); Gomorrah Suites (Freeside or the Strip); Hoover Dam Power Plant 01 (90 m south-west of Hoover Dam); House Resort (90 m north-east of Camp Golf); The Tops 13th Floor (Freeside or the Strip); Vault 3 - Living Quarters (New Vegas outskirts) x4; Vault 3 - Maintenance Wing (New Vegas outskirts) | progression |
+
+_source: Data/FalloutNV.esm (installed game files) 2026-12-24 · capture: derived · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: optional · spoiler: progression_ [Single source -- verify · class:datamining]
+
 ## Snow globes
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-002.
@@ -254,8 +275,8 @@ _source: https://fallout.fandom.com/wiki/Snow_globe_(Fallout:_New_Vegas) 2026-12
 
 _source: https://fallout.fandom.com/wiki/Snow_globe_(Fallout:_New_Vegas), https://github.com/srt4rulez/fallout-new-vegas-interactive-map, https://www.gamesradar.com/fallout-new-vegas-snow-globe-guide/ 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 1 language]
 
-The sources disagree on the Mormon Fort globe's exact container (tower shelf versus bookcase), so that detail is low confidence.
-_source: https://fallout.fandom.com/wiki/Snow_globe_(Fallout:_New_Vegas), https://www.gamesradar.com/fallout-new-vegas-snow-globe-guide/ 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+The Mormon Fort globe stands on a small wooden wall shelf inside one of the fort's tower rooms, above a door, beside a lunchbox, an office fan and a bag of pinyon nuts, with full bookshelves next to it.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.fandom.com/wiki/Snow_globe_(Fallout:_New_Vegas), https://www.gamesradar.com/fallout-new-vegas-snow-globe-guide/ 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 
 - Jane (Mr. House's staff, in the Lucky 38 presidential suite) pays 2,000 caps for each globe; she buys only while Mr. House is alive.
 _source: https://fallout.fandom.com/wiki/Snow_globe_(Fallout:_New_Vegas) 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes_ [Single source -- verify · class:community-wiki]
@@ -296,8 +317,8 @@ _source: https://fallout.fandom.com/wiki/Honest_Hearts, https://segmentnext.com/
 _source: https://segmentnext.com/fallout-new-vegas/dlc-guide, https://fallout.fandom.com/wiki/Old_World_Blues_(add-on) 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:old-world-blues_ [Confirmed: 2 sources, 1 language]
 - Lonesome Road: Guns and Bullets (Hopeville armory), Grognak the Barbarian (women's barracks), a Chinese Army manual behind the Sunstone Tower bookshelf (needs explosives), and magazines in the silo bunker and the base headquarters.
 _source: https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:lonesome-road_ [Single source -- verify · class:editorial-en]
-- Wand's checklist counts for the whole game (Skill Book 32, Skill Magazine 24, not full totals, no add-on split) disagree with the held totals above (51 to 53 books; 236 or 213 magazines); the 63 add-on magazines come from an earlier page.
-_source: https://wand.com/maps/fallout-new-vegas-ultimate-edition/mojave-wasteland/checklist 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:unspecified_ [Contradicted across sources -- see notes]
+- Wand's checklist counts for the whole game (Skill Book 32, Skill Magazine 24) are not full totals; the game places far more (above).
+_source: Data/FalloutNV.esm (installed game files), https://wand.com/maps/fallout-new-vegas-ultimate-edition/mojave-wasteland/checklist 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:unspecified_ [Single source -- verify · class:datamining]
 
 ### Other finite sets the add-ons track (counts only; member lists not read)
 
@@ -309,10 +330,10 @@ _source: https://wand.com/maps/fallout-new-vegas-ultimate-edition/mojave-wastela
 | Dead Money | 15 Dean's Secret Stashes; Ghost Eater (10 each of three ghost-people types) | | dlc:dead-money |
 | Dead Money | 4 histories (the antagonist and the companions) | | story |
 | Old World Blues | 35 locations (a challenge count; the page lists 36 places) | the ending slides use thresholds of 25 and 10 locations | story |
-| Old World Blues | 10 Sink appliances needed by an achievement; the endings page names nine installable personalities (Biological Research Station, Book Chute, Light Switch 01, Light Switch 02, Sink, Toaster, Muggy, Blind Diode Jefferson, Sink Auto-Doc); the tenth is not identified | [location inventory incomplete] | dlc:old-world-blues |
+| Old World Blues | 10 Sink appliances needed by an achievement; Central Intelligence Unit, Sink, Auto-Doc, Biological Research Station, Light Switch 01, Light Switch 02, Jukebox (Blind Diode Jefferson), Toaster, Muggy, Book Chute | places below | dlc:old-world-blues |
 | Old World Blues | 4 X-8 runs; 3 X-13 runs | | dlc:old-world-blues |
-| Lonesome Road | 5 eyebot upgrade circuit boards (achievement ED-Ecated); 20 RALPHIE posters; 10 pieces of Divide history | board and poster positions not read | dlc:lonesome-road |
-| Lonesome Road | 30 warheads (achievement Warhead Hunter); 3 Red Glare upgrades; 25 locations | positions not read | late-game |
+| Lonesome Road | 5 eyebot upgrade circuit boards (achievement ED-Ecated); 20 RALPHIE posters; 10 pieces of Divide history | boards: places below; poster positions not read | dlc:lonesome-road |
+| Lonesome Road | 30 warheads (achievement Warhead Hunter); 3 Red Glare upgrades; 25 locations | warheads: places below; the rest not read | late-game |
 | Lonesome Road | 6 logs of the add-on's antagonist; 6 memories titled "Most Likely To..." | | story |
 | Honest Hearts | no challenge table on the page | | dlc:honest-hearts |
 
@@ -322,6 +343,71 @@ _source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/
 _source: https://wand.com/maps/fallout-new-vegas-ultimate-edition/mojave-wasteland/checklist 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:unspecified_ [Single source -- verify · class:community-wiki]
 - Permanent stat items from the add-ons: four Sink implants (`items/abilities_dlc.md`), the Dead Money Agility-apparel exploit (`nav/dead-money.md`), +1 SPECIAL from Lonesome Road's final quests, and the five ED-E upgrades (the eyebot boards).
 _source: https://fallout.fandom.com/wiki/Old_World_Blues_(add-on), https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/wiki/Lonesome_Road_(add-on) 2026-12-09 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:unspecified_ [Single source -- verify · class:community-wiki]
+
+## Where the add-on achievement sets are
+
+**Making Friends (Old World Blues): ten personality holotapes.** The quest shows them in sets of three, but you can pick them up in any order.
+
+| Appliance | Holotape |
+|---|---|
+| Central Intelligence Unit | handed to you in Welcome to the Big Empty |
+| Sink | Magnetohydraulics Complex, on a desk in the smallest building |
+| Auto-Doc | Y-17 Medical Facility, on a desk on the upper level |
+| Biological Research Station | X-22 Botanical Garden, on a fallen girder in the ruined building |
+| Light Switch 01 | X-2 Transmitter Antenna Array, ground floor, by a coffee maker |
+| Light Switch 02 | Big MT North Tunnel, on a storeroom shelf just inside |
+| Jukebox | Higgs Village, house 108, desk upstairs on the left |
+| Toaster | the Cuckoo's Nest, on the toaster shrine right of the entrance |
+| Muggy | in the back of a truck before the Securitron De-Construction Plant |
+| Book Chute | Higgs Village, house 101, desk in the office upstairs |
+
+_source: Data/OldWorldBlues.esm (installed game files), https://fallout.fandom.com/wiki/All_My_Friends_Have_Off_Switches 2026-12-24 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: optional · spoiler: dlc:old-world-blues · achievement: making-friends · achievement-hidden: no · trigger_type: collection_ [Single source -- verify · class:datamining]
+
+**ED-Ecated (Lonesome Road): five circuit boards**, each inside a destroyed eyebot. Most lie behind a warhead, so get the Laser Detonator first.
+
+- Hopeville Missile Silo: through the door that opens once the power is back.
+- Hopeville Missile Base Headquarters: under a desk.
+- Municipal Sewers, a small unmarked place entered from the Third Street Municipal Building.
+- Ashton Missile Silo: on level 1, go through the medical area and out of its rear door, then right; the locked room needs Science 75 at the terminal beside the door.
+_source: Data/LonesomeRoad.esm (installed game files), https://fallout.fandom.com/wiki/Eyebot_upgrade_circuit_board 2026-12-24 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: optional · spoiler: dlc:lonesome-road · achievement: ed-ecated · achievement-hidden: no · trigger_type: collection_ [Single source -- verify · class:datamining]
+- The fifth lies outdoors, halfway between the map markers Sunstone Tower Roof and Cave of the Abaddon. Easiest from the cave: step out, look left, detonate the warhead there and walk up the ramp.
+_source: Data/LonesomeRoad.esm (installed game files), https://fallout.fandom.com/wiki/Eyebot_upgrade_circuit_board 2026-12-24 · capture: browser_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: optional · spoiler: late-game · achievement: ed-ecated · achievement-hidden: no · trigger_type: collection_ [Single source -- verify · class:datamining]
+
+**Warhead Hunter (Lonesome Road): 30 warheads**, all placed in the game's files as follows. Detonate each from a distance with the Laser Detonator.
+
+| Area | Count | Where |
+|---|---|---|
+| Hopeville | 5 | south of the marked men camp, on the army truck that blocks the way; at the women's barracks near the silo; in an army truck behind the locked gate; at the marked men supply outpost, down the first road south; in the truck before the overpass tunnel |
+| The High Road | 4 | stuck in the highway just before the Crow's Nest; in the army truck among the deathclaws after it; at the Junction 7 rest stop; behind a rock by the wrecked crane, down the small ramp at the billboard |
+| Sunstone Tower to the Cave of the Abaddon | 5 | two beside the billboard at the tower roof; one in the rocks blocking the narrow road southwest; one in the rocks right before the cave; one at the cave's entrance |
+| Boxwood Hotel to the temple | 8 | two in the small cave behind the sewage pipe (the second falls with the rubble); one blocking the path northwest of it; one up on the right in the marked men camp; one high in the rocks above the temple's entrance; one behind the sewage pipe on the left; one near the wastewater treatment plant; one wedged above a building past the rock face to the southwest |
+| The Courier's Mile | 2 | one by a ruined building right of the first large road slab; one on the rubble left of the second upright slab. The area opens only after the launch at the Ashton silo |
+| Ulysses' Temple | 6 | inside the temple, before the last talk |
+
+_source: Data/LonesomeRoad.esm (installed game files), https://fallout.fandom.com/wiki/Warhead_(Lonesome_Road), https://fallout.fandom.com/wiki/The_Courier's_Mile 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: optional · spoiler: late-game · achievement: warhead-hunter · achievement-hidden: no · trigger_type: collection_ [Single source -- verify · class:datamining]
+
+## Star bottle caps (99 placed)
+
+Read from the installed game. A name in brackets is the marked place the interior belongs to; a distance is measured from the nearest map marker. Festus needs 50. Random Sunset Sarsaparilla bottles add more.
+
+| Item | Places | tier |
+|---|---|---|
+| Star bottle cap | 110 m east of Mesquite Mountains Crater; 120 m south of Fisherman's Pride Shack; 130 m south of Fisherman's Pride Shack x2; 188 Trading Post; Allied Technologies Offices x2; Big Horn Saloon (50 m south-west of Boulder City); Bitter Springs Recreation Office (50 m west of Bitter Springs Recreation Area) x2; Bonnie Springs x2; Bradley's Shack; Brewer's Beer Bootlegging; California Sunset Drive-in x2; Cap Counterfeiting Shack x3; Captain Dean Boat Rentals (Callville Bay) x2; Cliffside Prospector Camp; El Rey Motel Room (El Rey Motel); Emergency Service Railyard x2; Fisherman's Pride Shack; Gibson Garage (Gibson Scrap Yard); Goodsprings Home (90 m south of Goodsprings); Goodsprings Home (Goodsprings); Grub n' Gulp Rest Stop; Gun Runner Headquarters (Gun Runners); Gypsum Quarry Office (Gypsum Train Yard); Harper's Shack; Hell's Motel (Mesquite Mountains Crater); Horowitz Farmstead; Hostetler Home (120 m south of New Vegas Medical Clinic); Hunter's Farmhouse (Hunter's Farm) x2; Jacobstown Bungalow (60 m north-east of Jacobstown); Jean Sky Diving; Junction 15 Railway Station; Lone Wolf Radio; Matthews Animal Husbandry Farm; Mesquite Mountains Camp Site; Mess Hall (Sloan); Motel Room (50 m north-east of Novac); Mountain Shadows Campground; Nevada Highway Patrol Station; New Vegas Steel; Nipton House (40 m south-west of Nipton); Nipton Road General Store (Nipton Road Reststop); Novac House (60 m north of Novac); Power Substation (El Dorado Substation); Primm House (100 m south of Primm); Raided Farmstead; Scavenger Platform; Searchlight Fire Station (60 m south-east of Camp Searchlight); Searchlight North Gold Mine; Silver Peak Mine Shack (Silver Peak Mine); Smith Mesa Prospector Camp; Sniper's Nest; Snyder Prospector Camp; Sunken Beach House (Blue Paradise Vacation Rentals) x2; The Bison Steve Hotel (80 m east of Primm); Tumbleweed Ranch House (Brooks Tumbleweed Ranch); Vault 19 - Living Quarters (80 m north-west of Whittaker Farmstead); Wind Farm Maintenance Shack (Southern Nevada Wind Farm); Wrecked Highwayman | none |
+| Star bottle cap | 160 m north of Caesar's Legion Safehouse; Aerotech Suite 300 (New Vegas outskirts); Camp Forlorn Hope Mess Hall (Camp Forlorn Hope); Camp McCarran Supply Shack (New Vegas outskirts); Cerulean Robotics (Freeside or the Strip); Cottonwood Cove Restroom (50 m south-east of Cottonwood Cove); Coyote Mine House (Coyote Mines); Crimson Caravan Main Office (New Vegas outskirts); El Dorado Gas & Service; Fields' Shack; Guardian Peak; Highway 95 Viper's Encampment; House Resort (90 m north-east of Camp Golf) x3; Mess Hall & Munitions Storage (50 m north-west of Nellis Hangars) x2; Mojave Outpost Barracks (Mojave Outpost); REPCONN Office 2nd Floor (REPCONN Headquarters); REPCONN Office Main Floor (REPCONN Headquarters) x2; REPCONN Office Top Floor (REPCONN Headquarters) x2; Sharecropper Barracks (70 m north-east of NCR Sharecropper Farms); Storage Building (80 m south of Black Mountain); The Devil's Gullet; The Gray (New Vegas outskirts); The Prospector's Den; Vault 3 - Living Quarters (New Vegas outskirts); Visitors Center (NCR Correctional Facility) | progression |
+
+_source: Data/FalloutNV.esm (installed game files) 2026-12-24 · capture: derived · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: optional · spoiler: progression_ [Single source -- verify · class:datamining]
+
+## Hollowed-out rocks (42 placed)
+
+Read from the installed game. A name in brackets is the marked place the interior belongs to; a distance is measured from the nearest map marker. 
+
+| Container | Places | tier |
+|---|---|---|
+| Hollowed-out rock | 100 m south of Jack Rabbit Springs; 100 m south-east of Sniper's Nest; 120 m north-west of Primm; 40 m south-east of El Dorado Dry Lake; 90 m east of Jacobstown; Black Rock Cave; Bloodborne Cave; Boulder Beach Campground; Bradley's Shack; Broc Flower Cave; Chance's Map; Charleston Cave; Crescent Canyon East; Crescent Canyon West; Fire Root Cavern; Fisherman's Pride Shack; Goodsprings Cave; Hidden Supply Cave; Lucky Jim Mine; Morning Star Cavern; Northern Passage; Primm Pass; Ruby Hill Mine; Searchlight East Gold Mine; Searchlight North Gold Mine; Silver Peak Mine; Techatticup Mine; Tribal Village; Vault 11; Vault 22; Walking Box Cavern; Yangtze Memorial | none |
+| Hollowed-out rock | Abandoned BoS Bunker; Camp Guardian; Cannibal Johnson's Cave; Cazador Nest; Dead Wind Cavern; Follower's Outpost; Hidden Valley; Makeshift Great Khan Camp; Powder Ganger Camp East | progression |
+| Hollowed-out rock | Remnants Bunker | story |
+
+_source: Data/FalloutNV.esm (installed game files) 2026-12-24 · capture: derived · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: optional · spoiler: progression_ [Single source -- verify · class:datamining]
 
 ## Other collectibles
 
@@ -342,9 +428,9 @@ _source: https://wand.com/maps/fallout-new-vegas-ultimate-edition/mojave-wastela
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-w.php, https://www.speedrun.com/fallout_nv/guides/40hhg 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:editorial-en]
 - One cap at the Gypsum train yard's quarry office "will sometimes disappear" if ants fight first.
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-ne.php 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · missable: yes_ [Single source -- verify · class:editorial-en]
-- Caps stashes: no dedicated page was found; the "Wasteland" stashes GameBanshee names are suitcases, safes and mailboxes inside the locations listed in `nav/world_map.md`. [location inventory incomplete]
+- Caps stashes: the base game's files hold no object of that name (searched 2026-12-24); the "Wasteland" stashes GameBanshee names are suitcases, safes and mailboxes inside the locations listed in `nav/world_map.md`.
 _source: https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-ne.php, https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-w.php 2026-12-08 · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Hypothesis -- unverified]
 - Hollowed-out rocks: StrategyWiki lists 41 locations (page last edited January 2011); GameBanshee names 14 of them in its sector overviews (Northern Passage, Yangtze Memorial, Goodsprings Cave, both Crescent Canyon pins, Hidden Supply Cave, Primm Pass and others).
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Hollowed_Out_Rocks, https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-nw.php, https://www.gamebanshee.com/falloutnewvegas/locations/mojavewasteland-sw.php 2026-12-08 · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
-- The other 27 hollowed-out-rock locations on the StrategyWiki list are single-source and were not matched to GameBanshee pins. [location inventory incomplete]
+- StrategyWiki's other 27 rocks were not matched to GameBanshee pins; the game itself places 42, listed under "Hollowed-out rocks".
 _source: https://strategywiki.org/wiki/Fallout:_New_Vegas/Hollowed_Out_Rocks 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]

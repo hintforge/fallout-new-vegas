@@ -28,8 +28,8 @@ _source: https://fallout.fandom.com/wiki/Honest_Hearts, https://store.steampower
 _source: https://fallout.fandom.com/wiki/Honest_Hearts, https://fallout.fandom.com/de/wiki/Honest_Hearts, https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-09 · capture: browser_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:honest-hearts_ [Confirmed: 2 sources, 1 language]
 - Which launch target opens which of the two Lonesome Road grenade rifles (and so which one a launch can lock you out of) is an inference from the cited pages, not a page statement.
 _source: https://fallout.fandom.com/wiki/Fallout:_New_Vegas_unique_weapons, https://fallout.fandom.com/wiki/Lonesome_Road_(add-on) 2026-12-09 · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: dlc:lonesome-road_ [Hypothesis -- unverified]
-- The Papa Khan helmet is NOT settled. The Fandom wiki has no helmet page. A search snippet from the independent fallout.wiki (the page itself was not read) says the Papa Khan armor and helmet are unused in the game data, while the printed guide lists the helmet as obtainable. It stays in the base list at its own tier with no add-on attribution.
-_source: https://fallout.wiki/wiki/Papa_Khan_armor 2026-12-09 · capture: manual_paste · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:unspecified_ [Hypothesis -- unverified]
+- The Papa Khan helmet cannot be obtained: in the game files it sits only on an unused character record that is placed nowhere. It is a base-game item, not an add-on one. The printed guide's listing of it as obtainable is wrong.
+_source: Data/FalloutNV.esm (installed game files), https://fallout.wiki/wiki/Papa_Khan_armor 2026-12-24 · capture: manual_paste · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:unspecified_ [Single source -- verify · class:datamining]
 
 ## Weapons, armor and apparel by add-on (names only)
 

@@ -58,8 +58,8 @@ _source: https://www.pcgamingwiki.com/wiki/Fallout:_New_Vegas 2026-12-09 · capt
 
 > **Cross-system dependency** -- see `dependencies.md` PON-014.
 
-- Entry side: the real point of no return is the radio room at the end of the bunker hall. A warning appears at the first door and you can still stay in the Mojave after it.
-_source: https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/de/wiki/Dead_Money 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:dead-money · missable: yes_ [Contradicted across sources -- see notes]
+- Entry side: the real point of no return is the radio room at the end of the bunker hall. The game warns first, calls Dead Money a one-way journey until your business there is finished (recommended from level 20), and lets you stay in the Mojave.
+_source: Data/DeadMoney.esm (installed game files), https://fallout.fandom.com/wiki/Dead_Money, https://fallout.fandom.com/de/wiki/Dead_Money 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:dead-money · missable: yes_ [Single source -- verify · class:datamining]
 - Ending side: SegmentNext places a second hard point at the vault terminal: reading the personal-accounts file there seals the doors and starts the ending. The two are read here as different points (entry versus ending) rather than a clash, but the pages disagree on which one is "the" point of no return.
 _source: https://segmentnext.com/fallout-new-vegas/dlc-guide 2026-12-09 · capture: browser_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:dead-money · missable: yes_ [Contradicted across sources -- see notes]
 
